@@ -2158,12 +2158,76 @@
       "pnl": -8.0,
       "side": "short",
       "ticker": "MU"
+    },
+    {
+      "date": "2026-11-23",
+      "ticker": "GPN",
+      "side": "long",
+      "fill": 93.0,
+      "exit": 94.88,
+      "pnl": 2.02
+    },
+    {
+      "date": "2026-11-23",
+      "ticker": "CRWD",
+      "side": "short",
+      "fill": 217.63,
+      "exit": 235.04,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "ANF",
+      "side": "long",
+      "fill": 165.58,
+      "exit": 190.42,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "SNDK",
+      "side": "long",
+      "fill": 79.92,
+      "exit": 91.91,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "COHR",
+      "side": "long",
+      "fill": 211.18,
+      "exit": 242.86,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "SLGL",
+      "side": "long",
+      "fill": 169.93,
+      "exit": 156.34,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "ZYN",
+      "side": "short",
+      "fill": 0.87,
+      "exit": 0.94,
+      "pnl": -8.05
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "POM",
+      "side": "short",
+      "fill": 2.41,
+      "exit": 2.6,
+      "pnl": -7.88
     }
   ],
-  "total_pnl": -244.81,
-  "total_pnl_pct": -244.81,
-  "total_trades": 265,
-  "updated_at": "2026-11-30 14:53 UTC",
-  "win_rate": 38.11,
-  "wins": 101
+  "total_pnl": -229.72,
+  "total_pnl_pct": -229.72,
+  "total_trades": 273,
+  "updated_at": "2026-11-30 22:17 UTC",
+  "win_rate": 38.46,
+  "wins": 105
 }

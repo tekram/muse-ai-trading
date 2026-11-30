@@ -34,20 +34,21 @@
       "exit_reason": "Stop hit \u2014 day low 150.5 <= stop 153.68."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 94.88,
+      "exit_date": "2026-11-30",
       "fill": 93.0,
       "fill_date": "2026-11-23",
-      "pnl_pct": null,
+      "pnl_pct": 2.02,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 85.56,
       "target": 106.95,
       "thesis": "GTCR, its largest shareholder (16%), confirmed in a filing it is evaluating a ~$50B takeover (Bloomberg). Holding Fri's +9.95% gain into the open.",
       "ticker": "GPN",
       "mark": 96.99,
       "mark_as_of": "2026-11-27 11:45 CT",
-      "mark_date": "2026-11-27"
+      "mark_date": "2026-11-27",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 94.88 (range 93.55\u201396.52, stop 85.56 / target 106.95 untouched)."
     },
     {
       "exit": 13.58,
@@ -97,20 +98,21 @@
       "exit_reason": "Stop hit \u2014 day high 2.06 >= stop 1.89."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 235.04,
+      "exit_date": "2026-11-30",
       "fill": 217.63,
       "fill_date": "2026-11-23",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 235.04,
       "target": 184.99,
       "thesis": "Acquirer on the $43.9B all-stock ZS deal \u2014 dilution and integration risk; shares were +96% YTD through Fri.",
       "ticker": "CRWD",
       "mark": 217.21,
       "mark_as_of": "2026-11-27 11:55 CT",
-      "mark_date": "2026-11-27"
+      "mark_date": "2026-11-27",
+      "exit_reason": "Stop hit \u2014 day high 236.07 >= stop 235.04. (day-5 max hold also applied; stop takes precedence)."
     },
     {
       "exit": 43.35,
@@ -132,8 +134,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 2,
-    "closed": 6,
-    "total_pnl_pct": -25.05
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": -31.03
   }
 }
