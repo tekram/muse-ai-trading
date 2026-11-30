@@ -1,0 +1,118 @@
+{
+ "brief": "premarket brief 2026-11-30 07:13 CT",
+ "date": "2026-11-30",
+ "longs": [
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 90.8,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 83.54,
+   "target": 104.42,
+   "thesis": "Memory/storage leading the tape \u2014 Friday +16.0%, Asian memory strong overnight (SK Hynix +4.1%, Kioxia +5.3%). Gapping above Friday's $85.44 high \u2014 but still -41% over the past month, so a bounce/continuation name, not a base breakout.",
+   "ticker": "SNDK"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 542.3,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 498.92,
+   "target": 623.65,
+   "thesis": "Same memory theme; Friday +7.9%. Gapping above Friday's $509.87 high; sector-wide momentum.",
+   "ticker": "STX"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 232.0,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 213.44,
+   "target": 266.8,
+   "thesis": "Optical/AI-infrastructure leader; Friday +14.1%, S&P's top gainer. Breaking above Friday's $224.19 high; AI-optical theme carrying into a second session.",
+   "ticker": "COHR"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 169.93,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 156.34,
+   "target": 195.42,
+   "thesis": "Phase 3 of SGT-610 (patidegib gel) for Gorlin syndrome MET its primary endpoint \u2014 53% fewer new facial skin cancers vs vehicle (p=0.0135); NDA planned Q2 2027; call 8:00 AM ET today. Caveats: secondary endpoint missed statistical significance; thin premarket volume \u2014 expect a volatile open.",
+   "ticker": "SLGL"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 415.02,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 381.82,
+   "target": 477.27,
+   "thesis": "WSJ (Sun) \u2014 Tesla\u2013SpaceX all-stock merger closing in, could agree by year-end; advisers see Tesla holders needing a 20%+ premium. +5.2% Friday, momentum plus M&A catalyst on a mega-cap; annual meeting Thu Dec 3.",
+   "ticker": "TSLA"
+  }
+ ],
+ "shorts": [
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 0.87,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "short",
+   "status": "open",
+   "stop": 0.94,
+   "target": 0.74,
+   "thesis": "Friday's -75.9% session with multiple volatility halts continues into a post-ticker-change unwind. No bounce catalyst; avoid chasing any dead-cat pop.",
+   "ticker": "ZYN"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 2.41,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "short",
+   "status": "open",
+   "stop": 2.6,
+   "target": 2.05,
+   "thesis": "Classic parabolic micro-cap reversal \u2014 Friday's +93.8% spike is giving it all back.",
+   "ticker": "POM"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 534.5,
+   "fill_date": "2026-11-30",
+   "pnl_pct": null,
+   "side": "short",
+   "status": "open",
+   "stop": 577.26,
+   "target": 454.33,
+   "thesis": "FDA delayed its povetacicept (kidney disease) decision from Nov 30 to Feb 28, 2027; shares gapped down Friday from $564.12 (intraday low $502.90) and sit just above the 50-day (~$525.50). No near-term catalyst until February \u2014 avoid the dip-buy.",
+   "ticker": "VRTX"
+  }
+ ],
+ "summary": {
+  "closed": 0,
+  "open": 8,
+  "total_pnl_pct": 0,
+  "total_trades": 8
+ }
+}

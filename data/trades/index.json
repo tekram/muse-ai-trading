@@ -35,7 +35,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
   "recent": [
     {
@@ -2136,33 +2137,33 @@
     },
     {
       "date": "2026-11-20",
-      "ticker": "WMT",
-      "side": "long",
-      "fill": 127.26,
       "exit": 133.13,
-      "pnl": 4.61
+      "fill": 127.26,
+      "pnl": 4.61,
+      "side": "long",
+      "ticker": "WMT"
     },
     {
       "date": "2026-11-20",
-      "ticker": "INTU",
-      "side": "short",
-      "fill": 284.06,
       "exit": 271.94,
-      "pnl": 4.27
+      "fill": 284.06,
+      "pnl": 4.27,
+      "side": "short",
+      "ticker": "INTU"
     },
     {
       "date": "2026-11-25",
-      "ticker": "MU",
-      "side": "short",
-      "fill": 574.96,
       "exit": 620.96,
-      "pnl": -8.0
+      "fill": 574.96,
+      "pnl": -8.0,
+      "side": "short",
+      "ticker": "MU"
     }
   ],
   "total_pnl": -244.81,
   "total_pnl_pct": -244.81,
   "total_trades": 265,
-  "updated_at": "2026-11-28 00:17 UTC",
+  "updated_at": "2026-11-30 14:53 UTC",
   "win_rate": 38.11,
   "wins": 101
 }
