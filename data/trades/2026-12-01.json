@@ -1,0 +1,118 @@
+{
+ "brief": "premarket brief 2026-12-01 07:13 CT",
+ "date": "2026-12-01",
+ "longs": [
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 115.49,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 106.25,
+   "target": 132.81,
+   "thesis": "Multiyear AI-inference collaboration with Nvidia announced; also unveiled a SpaceX space computer at GTC Washington. Gapping well above Monday's $100.94 high \u2014 but the 52-week high is $386.34 and it's -58% over 6 months, so a beaten-down AI name ripping on a real deal; expect volatility.",
+   "ticker": "CBRS"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 157.04,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 144.48,
+   "target": 180.6,
+   "thesis": "AI/chip rebound extending; CEO Jensen Huang begins transcribed interviews with House committees today; the CBRS inference deal adds to the narrative. Breaking above Monday's high with the whole chip complex (MU +2.8%, SNDK +2.1%).",
+   "ticker": "NVDA"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 211.07,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 194.18,
+   "target": 242.73,
+   "thesis": "Second leg after Monday's +18.03% surge \u2014 Bloomberg reported SpaceX's Nov 13 Texas permit filing lists ~4.3 GW of Bloom fuel cells at its Starbase $24B AI data center; UBS reiterated Buy, $350 target. Caveat: a permit filing is not a contract \u2014 no confirmed order, value, or timeline.",
+   "ticker": "BE"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 85.06,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 78.26,
+   "target": 97.82,
+   "thesis": "Bitcoin bounced +4.96% to ~$61,143 after a -23% November slide. The whole crypto complex is higher \u2014 MSTR is a BTC proxy and moves with the coin.",
+   "ticker": "MSTR"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 707.58,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "long",
+   "status": "open",
+   "stop": 650.97,
+   "target": 813.72,
+   "thesis": "Memory rally continuing \u2014 +6.7% Monday, SK Hynix +4.2% overnight, SNDK +2.1%. Gapping above Monday's high with the storage complex; the sector led the tape two sessions running.",
+   "ticker": "MU"
+  }
+ ],
+ "shorts": [
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 98.77,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "short",
+   "status": "open",
+   "stop": 106.67,
+   "target": 83.95,
+   "thesis": "Q3 FY27 beat (revenue $461.5M +32%, adj EPS $0.27 vs $0.08) and raised FY guidance \u2014 but Q4 revenue guide of $456-458M is sequentially below Q3, and net new ARR growth slowed to 25% from 35%. A beat-and-raise that still sells off \u2014 avoid dip-buying into the gap.",
+   "ticker": "RBRK"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 54.66,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "short",
+   "status": "open",
+   "stop": 59.03,
+   "target": 46.46,
+   "thesis": "Infant Phase 2 VAX-31 topline data webcast/call today. Violent reversal from +22-29% early premarket to -9.3% by ~7:05 AM ET \u2014 no clean direction; avoid.",
+   "ticker": "PCVX"
+  },
+  {
+   "exit": null,
+   "exit_date": null,
+   "fill": 19.99,
+   "fill_date": "2026-12-01",
+   "pnl_pct": null,
+   "side": "short",
+   "status": "open",
+   "stop": 21.59,
+   "target": 16.99,
+   "thesis": "Profit-taking after Monday's +92% session (the day's top gainer). Avoid chasing yesterday's parabolic move.",
+   "ticker": "SMMT"
+  }
+ ],
+ "summary": {
+  "closed": 0,
+  "open": 8,
+  "total_pnl_pct": 0,
+  "total_trades": 8
+ }
+}
