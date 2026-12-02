@@ -19,20 +19,21 @@
       "exit_reason": "Stop hit \u2014 day low 10.48 <= stop 10.5."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 54.65,
+      "exit_date": "2026-12-02",
       "fill": 53.64,
       "fill_date": "2026-11-25",
       "mark": 54.19,
       "mark_as_of": "2026-12-01 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 1.88,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 49.35,
       "target": 61.69,
       "thesis": "Acquirer on the year's biggest pharma deal: $41B all-cash buy of Insmed at $175/share, accretive to EPS by end-2028; healthcare is the morning's leading sector as money rotates out of AI.",
       "ticker": "SNY",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-01",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 54.65 (range 54.445\u201355.0, stop 49.35 / target 61.69 untouched)."
     },
     {
       "exit": 142.78,
@@ -87,20 +88,21 @@
       "exit_reason": "Stop hit \u2014 day high 36.575 >= stop 36.35."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 176.15,
+      "exit_date": "2026-12-02",
       "fill": 177.31,
       "fill_date": "2026-11-25",
       "mark": 173.23,
       "mark_as_of": "2026-12-01 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 0.65,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 191.49,
       "target": 150.71,
       "thesis": "Q3 beat (EPS $2.82, revenue $2.71B) but Q3 free cash flow $691M missed the $712M estimate and the subscription backlog/guide was soft \u2014 classic beat-but-sold.",
       "ticker": "WDAY",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-01",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 176.15 (range 170.82\u2013177.01, stop 191.49 / target 150.71 untouched)."
     },
     {
       "exit": 620.96,
@@ -122,8 +124,8 @@
   ],
   "summary": {
     "total_trades": 7,
-    "open": 2,
-    "closed": 5,
-    "total_pnl_pct": -16.97
+    "open": 0,
+    "closed": 7,
+    "total_pnl_pct": -14.44
   }
 }

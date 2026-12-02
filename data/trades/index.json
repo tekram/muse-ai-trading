@@ -2304,12 +2304,44 @@
       "pnl": -8.0,
       "side": "short",
       "ticker": "SMMT"
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "SNY",
+      "side": "long",
+      "fill": 53.64,
+      "exit": 54.65,
+      "pnl": 1.88
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "WDAY",
+      "side": "short",
+      "fill": 177.31,
+      "exit": 176.15,
+      "pnl": 0.65
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "BBD",
+      "side": "long",
+      "fill": 2.88,
+      "exit": 2.65,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "GTLB",
+      "side": "long",
+      "fill": 58.42,
+      "exit": 53.75,
+      "pnl": -7.99
     }
   ],
-  "total_pnl": -248.07,
-  "total_pnl_pct": -248.07,
-  "total_trades": 283,
-  "updated_at": "2026-12-02 15:03 UTC",
-  "win_rate": 38.16,
-  "wins": 108
+  "total_pnl": -261.52,
+  "total_pnl_pct": -261.52,
+  "total_trades": 287,
+  "updated_at": "2026-12-02 22:14 UTC",
+  "win_rate": 38.33,
+  "wins": 110
 }

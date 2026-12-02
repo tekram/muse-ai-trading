@@ -3,17 +3,18 @@
   "date": "2026-12-02",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 53.75,
+      "exit_date": "2026-12-02",
       "fill": 58.42,
       "fill_date": "2026-12-02",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 53.75,
       "target": 67.18,
       "thesis": "Q3 beat-and-raise \u2014 EPS $0.24 vs $0.20 expected, revenue $293.6M (+20% YoY), a record $100M bookings quarter; raised FY27 guidance. +25.7-28.7% premarket, the biggest liquid premarket gainer.",
-      "ticker": "GTLB"
+      "ticker": "GTLB",
+      "exit_reason": "Stop hit \u2014 day low 49.2901 <= stop 53.75."
     },
     {
       "exit": null,
@@ -26,7 +27,9 @@
       "stop": 1032.34,
       "target": 1290.43,
       "thesis": "Phase 3 EMPASSION win \u2014 empasiprubart met its primary endpoint vs IVIg on grip strength and beat IVIg on all key secondaries in multifocal motor neuropathy; first successful Phase 3 targeted therapy in MMN; Citi reiterated Buy/Top Pick. +12.9-16% premarket to all-time highs.",
-      "ticker": "ARGX"
+      "ticker": "ARGX",
+      "mark": 1145.67,
+      "mark_date": "2026-12-02"
     },
     {
       "exit": null,
@@ -39,7 +42,9 @@
       "stop": 17.79,
       "target": 22.24,
       "thesis": "Q3 FY27 revenue $86.1M (+27% YoY), non-GAAP EPS $0.36, adjusted EBITDA +47% to $12.6M; raised FY27 revenue guidance to $336.7-337.3M. +13.5-14.3% premarket.",
-      "ticker": "OOMA"
+      "ticker": "OOMA",
+      "mark": 18.6,
+      "mark_date": "2026-12-02"
     },
     {
       "exit": null,
@@ -52,7 +57,9 @@
       "stop": 14.75,
       "target": 18.43,
       "thesis": "No identified catalyst \u2014 no earnings due (next Feb 25) and no fresh company news; the move looks like momentum in rate-sensitive financials. +9.6% over 5 sessions, breaking above Tuesday's $15.12 high. Watch-list name, not a catalyst trade.",
-      "ticker": "RKT"
+      "ticker": "RKT",
+      "mark": 15.58,
+      "mark_date": "2026-12-02"
     }
   ],
   "shorts": [
@@ -67,7 +74,9 @@
       "stop": 319.04,
       "target": 251.1,
       "thesis": "Q3 beat-and-raise (EPS $1.68 vs $1.61, revenue $781.7M +24%, FY guidance raised) \u2014 but Atlas growth is expected to slow to ~26% in Q4 from 29%; also disclosed the ~$164M cash acquisition of Firebolt. Sharp gap-down after a beat; avoid dip-buying into it.",
-      "ticker": "MDB"
+      "ticker": "MDB",
+      "mark": 270.88,
+      "mark_date": "2026-12-02"
     },
     {
       "exit": null,
@@ -80,7 +89,9 @@
       "stop": 218.65,
       "target": 172.08,
       "thesis": "Q3 beat (EPS $1.04 vs $0.93, revenue $834M +12%, raised FY guidance) but Q4 EPS guide of $0.97-0.99 came in below the $1.03 expected; shares were +139% YTD into the print, so profit-taking is doing the damage.",
-      "ticker": "OKTA"
+      "ticker": "OKTA",
+      "mark": 210.34,
+      "mark_date": "2026-12-02"
     },
     {
       "exit": null,
@@ -93,13 +104,15 @@
       "stop": 156.28,
       "target": 123.0,
       "thesis": "Q3 beat (EPS $1.11, revenue $3.16B +52%, data-center sales +75%) and a raised Q4 guide plus FY28 revenue guide of $22B vs $19.8B expected \u2014 overshadowed by the $115B Lumentum acquisition moving ahead. AI-connectivity unwind after beats; avoid chasing this complex lower.",
-      "ticker": "MRVL"
+      "ticker": "MRVL",
+      "mark": 153.92,
+      "mark_date": "2026-12-02"
     }
   ],
   "summary": {
-    "closed": 0,
-    "open": 7,
-    "total_pnl_pct": 0.0,
-    "total_trades": 7
+    "total_trades": 7,
+    "open": 6,
+    "closed": 1,
+    "total_pnl_pct": -7.99
   }
 }

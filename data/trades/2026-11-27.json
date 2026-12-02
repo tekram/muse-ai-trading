@@ -3,20 +3,21 @@
   "date": "2026-11-27",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 2.65,
+      "exit_date": "2026-12-02",
       "fill": 2.88,
       "fill_date": "2026-11-27",
       "mark": 2.73,
       "mark_as_of": "2026-12-01 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 2.65,
       "target": 3.31,
       "thesis": "Lula named Bradesco chairman Luiz Carlos Trabuco Cappi as Brazil's finance minister (from 2027); Ibovespa +6.07% Thu, its best day since early Oct. Still well below its 52-wk high ($4.58) and 50-day MA (~$3.25) \u2014 a news-driven bounce off the lows, not a breakout.",
       "ticker": "BBD",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-01",
+      "exit_reason": "Stop hit \u2014 day low 2.64 <= stop 2.65."
     },
     {
       "exit": 91.91,
@@ -40,7 +41,7 @@
       "exit_date": null,
       "fill": 17.29,
       "fill_date": "2026-11-27",
-      "mark": 16.79,
+      "mark": 16.54,
       "mark_as_of": "2026-12-01 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -49,7 +50,7 @@
       "target": 19.88,
       "thesis": "Same Brazil finance-minister rally as BBD; Brazilian broker/bank sympathy move. Gap well above recent range on strong volume \u2014 headline-driven, size accordingly.",
       "ticker": "XP",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-02"
     },
     {
       "exit": 242.86,
@@ -73,7 +74,7 @@
       "exit_date": null,
       "fill": 151.9,
       "fill_date": "2026-11-27",
-      "mark": 156.63,
+      "mark": 151.72,
       "mark_as_of": "2026-12-01 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -82,7 +83,7 @@
       "target": 174.69,
       "thesis": "Semiconductor rebound after falling ~4% Wed; largest single-name options premium Wed ($2.44B est., 32% puts). The bellwether for whether Wednesday's dip-buy holds.",
       "ticker": "NVDA",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-02"
     }
   ],
   "shorts": [
@@ -91,7 +92,7 @@
       "exit_date": null,
       "fill": 517.37,
       "fill_date": "2026-11-27",
-      "mark": 519.52,
+      "mark": 539.87,
       "mark_as_of": "2026-12-01 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -100,14 +101,14 @@
       "target": 439.76,
       "thesis": "FDA extended the povetacicept PDUFA date from Nov 30 to Feb 28, 2027, classifying Vertex's late-cycle response as a major amendment. Gap-down on a delay, not a denial \u2014 Citi keeps Buy ($585), William Blair still sees approval likely by Feb 28.",
       "ticker": "VRTX",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-02"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 53.05,
       "fill_date": "2026-11-27",
-      "mark": 54.19,
+      "mark": 54.65,
       "mark_as_of": "2026-12-01 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -116,14 +117,14 @@
       "target": 45.09,
       "thesis": "CEO's aggressive $41B acquisition strategy drawing skepticism; the market is now pricing the price tag, not the asset (SNY was a long yesterday on the Insmed deal).",
       "ticker": "SNY",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-02"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 74.95,
       "fill_date": "2026-11-27",
-      "mark": 75.64,
+      "mark": 77.34,
       "mark_as_of": "2026-12-01 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -132,13 +133,13 @@
       "target": 63.71,
       "thesis": "Confirmed it is considering an acquisition of Imperial Brands; no agreement reached \u2014 deal overhang on a defensive name.",
       "ticker": "MO",
-      "mark_date": "2026-12-01"
+      "mark_date": "2026-12-02"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 6,
-    "closed": 2,
-    "total_pnl_pct": 30.0
+    "open": 5,
+    "closed": 3,
+    "total_pnl_pct": 22.01
   }
 }
