@@ -37,7 +37,8 @@
     "2026-11-25",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "recent": [
     {
@@ -2226,89 +2227,89 @@
     },
     {
       "date": "2026-11-24",
-      "ticker": "INSM",
-      "side": "long",
-      "fill": 170.49,
       "exit": 170.89,
-      "pnl": 0.23
+      "fill": 170.49,
+      "pnl": 0.23,
+      "side": "long",
+      "ticker": "INSM"
     },
     {
       "date": "2026-11-24",
-      "ticker": "DLTR",
-      "side": "long",
-      "fill": 149.95,
       "exit": 142.59,
-      "pnl": -4.91
+      "fill": 149.95,
+      "pnl": -4.91,
+      "side": "long",
+      "ticker": "DLTR"
     },
     {
       "date": "2026-11-24",
-      "ticker": "A",
-      "side": "long",
-      "fill": 186.96,
       "exit": 179.81,
-      "pnl": -3.82
+      "fill": 186.96,
+      "pnl": -3.82,
+      "side": "long",
+      "ticker": "A"
     },
     {
       "date": "2026-11-24",
-      "ticker": "SNY",
-      "side": "long",
-      "fill": 50.33,
       "exit": 54.2,
-      "pnl": 7.69
-    },
-    {
-      "date": "2026-11-24",
-      "ticker": "DG",
+      "fill": 50.33,
+      "pnl": 7.69,
       "side": "long",
-      "fill": 135.18,
+      "ticker": "SNY"
+    },
+    {
+      "date": "2026-11-24",
       "exit": 134.43,
-      "pnl": -0.55
+      "fill": 135.18,
+      "pnl": -0.55,
+      "side": "long",
+      "ticker": "DG"
     },
     {
       "date": "2026-11-24",
-      "ticker": "HPE",
-      "side": "short",
-      "fill": 42.36,
       "exit": 45.75,
-      "pnl": -8.0
+      "fill": 42.36,
+      "pnl": -8.0,
+      "side": "short",
+      "ticker": "HPE"
     },
     {
       "date": "2026-11-24",
-      "ticker": "INTC",
-      "side": "short",
-      "fill": 57.3,
       "exit": 61.88,
-      "pnl": -7.99
+      "fill": 57.3,
+      "pnl": -7.99,
+      "side": "short",
+      "ticker": "INTC"
     },
     {
       "date": "2026-11-25",
-      "ticker": "DLTR",
-      "side": "long",
-      "fill": 155.2,
       "exit": 142.78,
-      "pnl": -8.0
+      "fill": 155.2,
+      "pnl": -8.0,
+      "side": "long",
+      "ticker": "DLTR"
     },
     {
       "date": "2026-11-30",
-      "ticker": "COHR",
-      "side": "long",
-      "fill": 232.0,
       "exit": 266.8,
-      "pnl": 15.0
+      "fill": 232.0,
+      "pnl": 15.0,
+      "side": "long",
+      "ticker": "COHR"
     },
     {
       "date": "2026-12-01",
-      "ticker": "SMMT",
-      "side": "short",
-      "fill": 19.99,
       "exit": 21.59,
-      "pnl": -8.0
+      "fill": 19.99,
+      "pnl": -8.0,
+      "side": "short",
+      "ticker": "SMMT"
     }
   ],
   "total_pnl": -248.07,
   "total_pnl_pct": -248.07,
   "total_trades": 283,
-  "updated_at": "2026-12-01 22:14 UTC",
+  "updated_at": "2026-12-02 15:03 UTC",
   "win_rate": 38.16,
   "wins": 108
 }
