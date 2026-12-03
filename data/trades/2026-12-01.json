@@ -14,9 +14,9 @@
       "target": 132.81,
       "thesis": "Multiyear AI-inference collaboration with Nvidia announced; also unveiled a SpaceX space computer at GTC Washington. Gapping well above Monday's $100.94 high \u2014 but the 52-week high is $386.34 and it's -58% over 6 months, so a beaten-down AI name ripping on a real deal; expect volatility.",
       "ticker": "CBRS",
-      "mark": 123.7,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 128.03,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-03"
     },
     {
       "exit": null,
@@ -30,9 +30,9 @@
       "target": 180.6,
       "thesis": "AI/chip rebound extending; CEO Jensen Huang begins transcribed interviews with House committees today; the CBRS inference deal adds to the narrative. Breaking above Monday's high with the whole chip complex (MU +2.8%, SNDK +2.1%).",
       "ticker": "NVDA",
-      "mark": 147.8,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 150.57,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-03"
     },
     {
       "exit": null,
@@ -46,25 +46,26 @@
       "target": 242.73,
       "thesis": "Second leg after Monday's +18.03% surge \u2014 Bloomberg reported SpaceX's Nov 13 Texas permit filing lists ~4.3 GW of Bloom fuel cells at its Starbase $24B AI data center; UBS reiterated Buy, $350 target. Caveat: a permit filing is not a contract \u2014 no confirmed order, value, or timeline.",
       "ticker": "BE",
-      "mark": 228.75,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 227.18,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-03"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 78.26,
+      "exit_date": "2026-12-03",
       "fill": 85.06,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 78.26,
       "target": 97.82,
       "thesis": "Bitcoin bounced +4.96% to ~$61,143 after a -23% November slide. The whole crypto complex is higher \u2014 MSTR is a BTC proxy and moves with the coin.",
       "ticker": "MSTR",
-      "mark": 71.54,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 83.97,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-02",
+      "exit_reason": "Stop hit \u2014 day low 69.313 <= stop 78.26."
     },
     {
       "exit": null,
@@ -78,27 +79,28 @@
       "target": 813.72,
       "thesis": "Memory rally continuing \u2014 +6.7% Monday, SK Hynix +4.2% overnight, SNDK +2.1%. Gapping above Monday's high with the storage complex; the sector led the tape two sessions running.",
       "ticker": "MU",
-      "mark": 748.49,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 761.1,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-03"
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 106.67,
+      "exit_date": "2026-12-03",
       "fill": 98.77,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 106.67,
       "target": 83.95,
       "thesis": "Q3 FY27 beat (revenue $461.5M +32%, adj EPS $0.27 vs $0.08) and raised FY guidance \u2014 but Q4 revenue guide of $456-458M is sequentially below Q3, and net new ARR growth slowed to 25% from 35%. A beat-and-raise that still sells off \u2014 avoid dip-buying into the gap.",
       "ticker": "RBRK",
-      "mark": 113.8,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 102.01,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-02",
+      "exit_reason": "Stop hit \u2014 day high 120.48 >= stop 106.67."
     },
     {
       "exit": null,
@@ -112,9 +114,9 @@
       "target": 46.46,
       "thesis": "Infant Phase 2 VAX-31 topline data webcast/call today. Violent reversal from +22-29% early premarket to -9.3% by ~7:05 AM ET \u2014 no clean direction; avoid.",
       "ticker": "PCVX",
-      "mark": 50.97,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "mark_date": "2026-12-02"
+      "mark": 52.87,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "mark_date": "2026-12-03"
     },
     {
       "exit": 21.59,
@@ -133,8 +135,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 7,
-    "closed": 1,
-    "total_pnl_pct": -8.0
+    "open": 5,
+    "closed": 3,
+    "total_pnl_pct": -23.99
   }
 }

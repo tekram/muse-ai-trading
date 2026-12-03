@@ -2337,12 +2337,108 @@
       "fill": 58.42,
       "exit": 53.75,
       "pnl": -7.99
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "XP",
+      "side": "long",
+      "fill": 17.29,
+      "exit": 15.91,
+      "pnl": -7.98
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "NVDA",
+      "side": "long",
+      "fill": 151.9,
+      "exit": 150.57,
+      "pnl": -0.88
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "VRTX",
+      "side": "short",
+      "fill": 517.37,
+      "exit": 532.75,
+      "pnl": -2.97
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "SNY",
+      "side": "short",
+      "fill": 53.05,
+      "exit": 54.12,
+      "pnl": -2.02
+    },
+    {
+      "date": "2026-11-27",
+      "ticker": "MO",
+      "side": "short",
+      "fill": 74.95,
+      "exit": 77.13,
+      "pnl": -2.91
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "MSTR",
+      "side": "long",
+      "fill": 85.06,
+      "exit": 78.26,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-01",
+      "ticker": "RBRK",
+      "side": "short",
+      "fill": 98.77,
+      "exit": 106.67,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "OKTA",
+      "side": "short",
+      "fill": 202.45,
+      "exit": 218.65,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MRVL",
+      "side": "short",
+      "fill": 144.7,
+      "exit": 156.28,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "NTSK",
+      "side": "long",
+      "fill": 31.51,
+      "exit": 36.24,
+      "pnl": 15.01
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "SNOW",
+      "side": "long",
+      "fill": 306.61,
+      "exit": 282.08,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "AI",
+      "side": "short",
+      "fill": 8.9,
+      "exit": 7.57,
+      "pnl": 14.94
     }
   ],
-  "total_pnl": -261.52,
-  "total_pnl_pct": -261.52,
-  "total_trades": 287,
-  "updated_at": "2026-12-03 15:03 UTC",
-  "win_rate": 38.33,
-  "wins": 110
+  "total_pnl": -288.32,
+  "total_pnl_pct": -288.32,
+  "total_trades": 299,
+  "updated_at": "2026-12-03 22:14 UTC",
+  "win_rate": 37.46,
+  "wins": 112
 }

@@ -37,20 +37,21 @@
       "exit_reason": "Target hit (+15% at 91.91)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 15.91,
+      "exit_date": "2026-12-03",
       "fill": 17.29,
       "fill_date": "2026-11-27",
-      "mark": 16.41,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "pnl_pct": null,
+      "mark": 16.54,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "pnl_pct": -7.98,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 15.91,
       "target": 19.88,
       "thesis": "Same Brazil finance-minister rally as BBD; Brazilian broker/bank sympathy move. Gap well above recent range on strong volume \u2014 headline-driven, size accordingly.",
       "ticker": "XP",
-      "mark_date": "2026-12-02"
+      "mark_date": "2026-12-02",
+      "exit_reason": "Stop hit \u2014 day low 15.9 <= stop 15.91. Also day-5 max hold."
     },
     {
       "exit": 242.86,
@@ -70,76 +71,80 @@
       "exit_reason": "Target hit (+15% at 242.86)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 150.57,
+      "exit_date": "2026-12-03",
       "fill": 151.9,
       "fill_date": "2026-11-27",
-      "mark": 147.8,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "pnl_pct": null,
+      "mark": 151.72,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "pnl_pct": -0.88,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 139.75,
       "target": 174.69,
       "thesis": "Semiconductor rebound after falling ~4% Wed; largest single-name options premium Wed ($2.44B est., 32% puts). The bellwether for whether Wednesday's dip-buy holds.",
       "ticker": "NVDA",
-      "mark_date": "2026-12-02"
+      "mark_date": "2026-12-02",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 150.57 (range 146.1\u2013152.33, stop 139.75 / target 174.69 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 532.75,
+      "exit_date": "2026-12-03",
       "fill": 517.37,
       "fill_date": "2026-11-27",
-      "mark": 532.77,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "pnl_pct": null,
+      "mark": 539.87,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "pnl_pct": -2.97,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 558.76,
       "target": 439.76,
       "thesis": "FDA extended the povetacicept PDUFA date from Nov 30 to Feb 28, 2027, classifying Vertex's late-cycle response as a major amendment. Gap-down on a delay, not a denial \u2014 Citi keeps Buy ($585), William Blair still sees approval likely by Feb 28.",
       "ticker": "VRTX",
-      "mark_date": "2026-12-02"
+      "mark_date": "2026-12-02",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 532.75 (range 526.1182\u2013538.28, stop 558.76 / target 439.76 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 54.12,
+      "exit_date": "2026-12-03",
       "fill": 53.05,
       "fill_date": "2026-11-27",
-      "mark": 54.86,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "pnl_pct": null,
+      "mark": 54.65,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "pnl_pct": -2.02,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 57.29,
       "target": 45.09,
       "thesis": "CEO's aggressive $41B acquisition strategy drawing skepticism; the market is now pricing the price tag, not the asset (SNY was a long yesterday on the Insmed deal).",
       "ticker": "SNY",
-      "mark_date": "2026-12-02"
+      "mark_date": "2026-12-02",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 54.12 (range 54.025\u201355.185, stop 57.29 / target 45.09 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 77.13,
+      "exit_date": "2026-12-03",
       "fill": 74.95,
       "fill_date": "2026-11-27",
-      "mark": 77.28,
-      "mark_as_of": "2026-12-03 09:25 CT",
-      "pnl_pct": null,
+      "mark": 77.34,
+      "mark_as_of": "2026-12-01 14:55 CT",
+      "pnl_pct": -2.91,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 80.95,
       "target": 63.71,
       "thesis": "Confirmed it is considering an acquisition of Imperial Brands; no agreement reached \u2014 deal overhang on a defensive name.",
       "ticker": "MO",
-      "mark_date": "2026-12-02"
+      "mark_date": "2026-12-02",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 77.13 (range 76.51\u201377.5, stop 80.95 / target 63.71 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": 22.01
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 5.25
   }
 }
