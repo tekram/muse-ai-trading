@@ -1,0 +1,118 @@
+{
+  "brief": "premarket brief 2026-12-03 07:13 CT",
+  "date": "2026-12-03",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 368.0,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 338.56,
+      "target": 423.2,
+      "thesis": "NSA Dec 2 advisory urging immediate migration to post-quantum cryptography, backed by a joint Big Tech call; Cloudflare is a signer and says 73% of human traffic on its network already uses PQC. +10-11% premarket, the cleanest name in the day's leading theme.",
+      "ticker": "NET"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 446.39,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 410.68,
+      "target": 513.35,
+      "thesis": "Same NSA post-quantum warning \u2014 investors betting on bigger security budgets across the board. Gapping up with the whole cybersecurity group; +125% YTD into Wednesday's close, so momentum continuation, not a bottom.",
+      "ticker": "PANW"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 31.51,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 28.99,
+      "target": 36.24,
+      "thesis": "Q3 results beat expectations with strong guidance \u2014 earnings + theme tailwind in one name. Surging after pausing just above a short consolidation, breaking out of a base on the earnings print.",
+      "ticker": "NTSK"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 306.61,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 282.08,
+      "target": 352.6,
+      "thesis": "Q3 FY27 product revenue $1.68B (+45% YoY), total revenue $1.74B (+43%), and raised full-year product-revenue guidance to $6,232M (from $6,070M). Gapping up on a beat-and-raise; one of the few software names with a genuine guide-up.",
+      "ticker": "SNOW"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 217.03,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 199.67,
+      "target": 249.58,
+      "thesis": "Q3 net sales +25.4% to $1.30B, comps +15.9%, EPS $1.55 vs $0.66 a year ago, and raised Q4/FY26 sales and EPS outlook. Gapping up on a beat-and-raise in an otherwise soft retail tape.",
+      "ticker": "FIVE"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 172.44,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 186.24,
+      "target": 146.57,
+      "thesis": "Q3 beat (rev $11.63B, adj EPS $4.14 vs $3.45 expected) but Q4 guidance missed on both lines \u2014 revenue $12.14-12.29B vs $12.34B consensus, EPS $3.39-3.41 vs $3.56. Already below all its moving averages before the print; dragging the whole software complex lower.",
+      "ticker": "CRM"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 97.95,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 105.79,
+      "target": 83.26,
+      "thesis": "Bitcoin's ~13-14% plunge to ~$52K on the encryption warning \u2014 direct crypto beta. Gapping down hard with the crypto complex (MSTR -15%, HOOD -9.6%, CRCL -12%); no support level in sight premarket.",
+      "ticker": "COIN"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 8.9,
+      "fill_date": "2026-12-03",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 9.61,
+      "target": 7.57,
+      "thesis": "Withdrew full-year FY27 guidance and reported weak quarterly sales, pivoting to a consumption-based pricing model for C3 Code. Breaking down on a guidance withdrawal \u2014 the kind of print that tends to keep sliding rather than bounce.",
+      "ticker": "AI"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 8,
+    "total_pnl_pct": 0.0,
+    "total_trades": 8
+  }
+}
