@@ -1,0 +1,105 @@
+{
+  "brief": "premarket brief 2026-12-04 07:13 CT",
+  "date": "2026-12-04",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 29.21,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 26.87,
+      "target": 33.59,
+      "thesis": "Q3 adj. EPS $0.11 vs $0.09 est., revenue +22% to $315M, first-ever $300M buyback, full-year EPS forecast topped estimates. Jefferies and TD Cowen both raised price targets to $35. Clean earnings gap against a weak tape.",
+      "ticker": "S"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 87.69,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 80.67,
+      "target": 100.84,
+      "thesis": "Q3 EPS $1.25 vs $1.18, revenue $896.8M beat $889M est., raised full-year outlook; Jefferies ($85), JPMorgan ($84), Piper Sandler ($82) all raised targets. Options volume 7.4x average. Outperforming while tech sells off.",
+      "ticker": "DOCU"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 16.93,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 15.58,
+      "target": 19.47,
+      "thesis": "Raised full-year outlook after results; earnings-driven gap with a guidance raise. +10.6% premarket.",
+      "ticker": "PD"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 1416.07,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 1302.78,
+      "target": 1628.48,
+      "thesis": "Not a gap play \u2014 defensive relative strength: pharma leading while AI/tech unwinds, with MRK (+1.8%) and JNJ (+1.6%) alongside. Watch for continuation if the rotation holds.",
+      "ticker": "LLY"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 164.77,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 177.95,
+      "target": 140.05,
+      "thesis": "Chip designers hit hardest by the OpenAI revenue report; yesterday's options flow was already 62% puts. Breaking down with the AI-infrastructure unwind.",
+      "ticker": "ARM"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 50.52,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 54.56,
+      "target": 42.94,
+      "thesis": "AI cloud-capacity name falling on the OpenAI report; neocloud peers NBIS (-7.8%) and CBRS (-7.9%) down in sympathy.",
+      "ticker": "CRWV"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 141.98,
+      "fill_date": "2026-12-04",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 153.34,
+      "target": 120.68,
+      "thesis": "Fell despite a Q1 earnings beat (EPS $0.90 vs $0.74) \u2014 sell-the-news reaction; weakest large-cap mover of the morning.",
+      "ticker": "GWRE"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 7,
+    "total_pnl_pct": 0,
+    "total_trades": 7
+  }
+}
