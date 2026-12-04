@@ -14,7 +14,8 @@
       "target": 423.2,
       "thesis": "NSA Dec 2 advisory urging immediate migration to post-quantum cryptography, backed by a joint Big Tech call; Cloudflare is a signer and says 73% of human traffic on its network already uses PQC. +10-11% premarket, the cleanest name in the day's leading theme.",
       "ticker": "NET",
-      "mark": 373.65,
+      "mark": 373.55,
+      "mark_as_of": "2026-12-03 14:55 CT",
       "mark_date": "2026-12-03"
     },
     {
@@ -29,7 +30,8 @@
       "target": 513.35,
       "thesis": "Same NSA post-quantum warning \u2014 investors betting on bigger security budgets across the board. Gapping up with the whole cybersecurity group; +125% YTD into Wednesday's close, so momentum continuation, not a bottom.",
       "ticker": "PANW",
-      "mark": 461.91,
+      "mark": 461.96,
+      "mark_as_of": "2026-12-03 14:55 CT",
       "mark_date": "2026-12-03"
     },
     {
@@ -72,7 +74,8 @@
       "target": 249.58,
       "thesis": "Q3 net sales +25.4% to $1.30B, comps +15.9%, EPS $1.55 vs $0.66 a year ago, and raised Q4/FY26 sales and EPS outlook. Gapping up on a beat-and-raise in an otherwise soft retail tape.",
       "ticker": "FIVE",
-      "mark": 213.97,
+      "mark": 214.0,
+      "mark_as_of": "2026-12-03 14:55 CT",
       "mark_date": "2026-12-03"
     }
   ],
@@ -89,7 +92,8 @@
       "target": 146.57,
       "thesis": "Q3 beat (rev $11.63B, adj EPS $4.14 vs $3.45 expected) but Q4 guidance missed on both lines \u2014 revenue $12.14-12.29B vs $12.34B consensus, EPS $3.39-3.41 vs $3.56. Already below all its moving averages before the print; dragging the whole software complex lower.",
       "ticker": "CRM",
-      "mark": 182.88,
+      "mark": 183.0,
+      "mark_as_of": "2026-12-03 14:55 CT",
       "mark_date": "2026-12-03"
     },
     {
@@ -104,7 +108,8 @@
       "target": 83.26,
       "thesis": "Bitcoin's ~13-14% plunge to ~$52K on the encryption warning \u2014 direct crypto beta. Gapping down hard with the crypto complex (MSTR -15%, HOOD -9.6%, CRCL -12%); no support level in sight premarket.",
       "ticker": "COIN",
-      "mark": 97.38,
+      "mark": 97.43,
+      "mark_as_of": "2026-12-03 14:55 CT",
       "mark_date": "2026-12-03"
     },
     {
