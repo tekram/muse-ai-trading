@@ -3,36 +3,38 @@
   "date": "2026-12-01",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 106.25,
+      "exit_date": "2026-12-04",
       "fill": 115.49,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 106.25,
       "target": 132.81,
       "thesis": "Multiyear AI-inference collaboration with Nvidia announced; also unveiled a SpaceX space computer at GTC Washington. Gapping well above Monday's $100.94 high \u2014 but the 52-week high is $386.34 and it's -58% over 6 months, so a beaten-down AI name ripping on a real deal; expect volatility.",
       "ticker": "CBRS",
       "mark": 105.19,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-03"
+      "mark_date": "2026-12-03",
+      "exit_reason": "Stop hit \u2014 day low 105.0 <= stop 106.25."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 144.48,
+      "exit_date": "2026-12-04",
       "fill": 157.04,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 144.48,
       "target": 180.6,
       "thesis": "AI/chip rebound extending; CEO Jensen Huang begins transcribed interviews with House committees today; the CBRS inference deal adds to the narrative. Breaking above Monday's high with the whole chip complex (MU +2.8%, SNDK +2.1%).",
       "ticker": "NVDA",
       "mark": 138.63,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-03"
+      "mark_date": "2026-12-03",
+      "exit_reason": "Stop hit \u2014 day low 136.51 <= stop 144.48."
     },
     {
       "exit": null,
@@ -46,9 +48,9 @@
       "target": 242.73,
       "thesis": "Second leg after Monday's +18.03% surge \u2014 Bloomberg reported SpaceX's Nov 13 Texas permit filing lists ~4.3 GW of Bloom fuel cells at its Starbase $24B AI data center; UBS reiterated Buy, $350 target. Caveat: a permit filing is not a contract \u2014 no confirmed order, value, or timeline.",
       "ticker": "BE",
-      "mark": 215.58,
+      "mark": 215.51,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-03"
+      "mark_date": "2026-12-04"
     },
     {
       "exit": 78.26,
@@ -79,9 +81,9 @@
       "target": 813.72,
       "thesis": "Memory rally continuing \u2014 +6.7% Monday, SK Hynix +4.2% overnight, SNDK +2.1%. Gapping above Monday's high with the storage complex; the sector led the tape two sessions running.",
       "ticker": "MU",
-      "mark": 727.11,
+      "mark": 728.07,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-03"
+      "mark_date": "2026-12-04"
     }
   ],
   "shorts": [
@@ -114,9 +116,9 @@
       "target": 46.46,
       "thesis": "Infant Phase 2 VAX-31 topline data webcast/call today. Violent reversal from +22-29% early premarket to -9.3% by ~7:05 AM ET \u2014 no clean direction; avoid.",
       "ticker": "PCVX",
-      "mark": 52.41,
+      "mark": 52.45,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-03"
+      "mark_date": "2026-12-04"
     },
     {
       "exit": 21.59,
@@ -135,8 +137,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": -23.99
+    "open": 3,
+    "closed": 5,
+    "total_pnl_pct": -39.99
   }
 }
