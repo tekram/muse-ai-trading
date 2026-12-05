@@ -16,10 +16,10 @@
       "ticker": "QTUM",
       "name": "Quantum Computing",
       "group": "subsector",
-      "weekly": 6.74,
-      "daily": -3.7,
-      "intraday": -1.37,
-      "price": 128.36
+      "weekly": 6.76,
+      "daily": -3.68,
+      "intraday": -1.35,
+      "price": 128.38
     },
     {
       "ticker": "SLV",
@@ -63,7 +63,7 @@
       "group": "subsector",
       "weekly": 3.74,
       "daily": -0.12,
-      "intraday": -0.25,
+      "intraday": -0.6,
       "price": 164.43
     },
     {
@@ -166,6 +166,15 @@
       "price": 137.58
     },
     {
+      "ticker": "PEJ",
+      "name": "Leisure & Entertainment",
+      "group": "subsector",
+      "weekly": 2.09,
+      "daily": 1.02,
+      "intraday": 0.38,
+      "price": 69.59
+    },
+    {
       "ticker": "XLE",
       "name": "Energy",
       "group": "sector",
@@ -175,24 +184,6 @@
       "price": 62.9
     },
     {
-      "ticker": "PEJ",
-      "name": "Leisure & Entertainment",
-      "group": "subsector",
-      "weekly": 1.98,
-      "daily": 0.91,
-      "intraday": 0.27,
-      "price": 69.52
-    },
-    {
-      "ticker": "BETZ",
-      "name": "Sports Betting & Gaming",
-      "group": "subsector",
-      "weekly": 1.91,
-      "daily": 1.25,
-      "intraday": -0.22,
-      "price": 16.06
-    },
-    {
       "ticker": "IYT",
       "name": "Transportation",
       "group": "subsector",
@@ -200,6 +191,15 @@
       "daily": -0.59,
       "intraday": -0.86,
       "price": 83.91
+    },
+    {
+      "ticker": "BETZ",
+      "name": "Sports Betting & Gaming",
+      "group": "subsector",
+      "weekly": 1.56,
+      "daily": 0.91,
+      "intraday": -0.56,
+      "price": 16.0
     },
     {
       "ticker": "XLU",
@@ -292,6 +292,15 @@
       "price": 44.36
     },
     {
+      "ticker": "BOTZ",
+      "name": "Robotics & AI",
+      "group": "subsector",
+      "weekly": 0.4,
+      "daily": -3.37,
+      "intraday": -0.69,
+      "price": 30.38
+    },
+    {
       "ticker": "XLK",
       "name": "Technology",
       "group": "sector",
@@ -299,15 +308,6 @@
       "daily": -3.78,
       "intraday": -1.05,
       "price": 160.77
-    },
-    {
-      "ticker": "BOTZ",
-      "name": "Robotics & AI",
-      "group": "subsector",
-      "weekly": 0.33,
-      "daily": -3.44,
-      "intraday": -0.75,
-      "price": 30.36
     },
     {
       "ticker": "SMH",
