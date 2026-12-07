@@ -37,20 +37,21 @@
       "exit_reason": "Stop hit \u2014 day low 136.51 <= stop 144.48."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 194.18,
+      "exit_date": "2026-12-07",
       "fill": 211.07,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 194.18,
       "target": 242.73,
       "thesis": "Second leg after Monday's +18.03% surge \u2014 Bloomberg reported SpaceX's Nov 13 Texas permit filing lists ~4.3 GW of Bloom fuel cells at its Starbase $24B AI data center; UBS reiterated Buy, $350 target. Caveat: a permit filing is not a contract \u2014 no confirmed order, value, or timeline.",
       "ticker": "BE",
       "mark": 215.55,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-04",
+      "exit_reason": "Stop hit \u2014 day low 189.64 <= stop 194.18. Also day-5 max hold."
     },
     {
       "exit": 78.26,
@@ -70,20 +71,21 @@
       "exit_reason": "Stop hit \u2014 day low 69.313 <= stop 78.26."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 678.12,
+      "exit_date": "2026-12-07",
       "fill": 707.58,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": -4.16,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 650.97,
       "target": 813.72,
       "thesis": "Memory rally continuing \u2014 +6.7% Monday, SK Hynix +4.2% overnight, SNDK +2.1%. Gapping above Monday's high with the storage complex; the sector led the tape two sessions running.",
       "ticker": "MU",
       "mark": 727.11,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-04",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 678.12 (range 653.88\u2013682.125, stop 650.97 / target 813.72 untouched)."
     }
   ],
   "shorts": [
@@ -105,20 +107,21 @@
       "exit_reason": "Stop hit \u2014 day high 120.48 >= stop 106.67."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 49.78,
+      "exit_date": "2026-12-07",
       "fill": 54.66,
       "fill_date": "2026-12-01",
-      "pnl_pct": null,
+      "pnl_pct": 8.93,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 59.03,
       "target": 46.46,
       "thesis": "Infant Phase 2 VAX-31 topline data webcast/call today. Violent reversal from +22-29% early premarket to -9.3% by ~7:05 AM ET \u2014 no clean direction; avoid.",
       "ticker": "PCVX",
       "mark": 52.41,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-04",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 49.78 (range 49.6\u201352.295, stop 59.03 / target 46.46 untouched)."
     },
     {
       "exit": 21.59,
@@ -137,8 +140,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 3,
-    "closed": 5,
-    "total_pnl_pct": -39.99
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": -43.22
   }
 }

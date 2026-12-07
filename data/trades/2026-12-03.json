@@ -14,9 +14,9 @@
       "target": 423.2,
       "thesis": "NSA Dec 2 advisory urging immediate migration to post-quantum cryptography, backed by a joint Big Tech call; Cloudflare is a signer and says 73% of human traffic on its network already uses PQC. +10-11% premarket, the cleanest name in the day's leading theme.",
       "ticker": "NET",
-      "mark": 384.0,
+      "mark": 362.3,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-07"
     },
     {
       "exit": null,
@@ -30,9 +30,9 @@
       "target": 513.35,
       "thesis": "Same NSA post-quantum warning \u2014 investors betting on bigger security budgets across the board. Gapping up with the whole cybersecurity group; +125% YTD into Wednesday's close, so momentum continuation, not a bottom.",
       "ticker": "PANW",
-      "mark": 466.61,
+      "mark": 455.14,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-07"
     },
     {
       "exit": 36.24,
@@ -63,20 +63,21 @@
       "exit_reason": "Stop hit \u2014 day low 280.5532 <= stop 282.08."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 199.67,
+      "exit_date": "2026-12-07",
       "fill": 217.03,
       "fill_date": "2026-12-03",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 199.67,
       "target": 249.58,
       "thesis": "Q3 net sales +25.4% to $1.30B, comps +15.9%, EPS $1.55 vs $0.66 a year ago, and raised Q4/FY26 sales and EPS outlook. Gapping up on a beat-and-raise in an otherwise soft retail tape.",
       "ticker": "FIVE",
       "mark": 210.95,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-04",
+      "exit_reason": "Stop hit \u2014 day low 192.04 <= stop 199.67."
     }
   ],
   "shorts": [
@@ -109,9 +110,9 @@
       "target": 83.26,
       "thesis": "Bitcoin's ~13-14% plunge to ~$52K on the encryption warning \u2014 direct crypto beta. Gapping down hard with the crypto complex (MSTR -15%, HOOD -9.6%, CRCL -12%); no support level in sight premarket.",
       "ticker": "COIN",
-      "mark": 91.31,
+      "mark": 98.55,
       "mark_as_of": "2026-12-04 14:55 CT",
-      "mark_date": "2026-12-04"
+      "mark_date": "2026-12-07"
     },
     {
       "exit": 7.57,
@@ -130,8 +131,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 4,
-    "closed": 4,
-    "total_pnl_pct": 13.95
+    "open": 3,
+    "closed": 5,
+    "total_pnl_pct": 5.95
   }
 }
