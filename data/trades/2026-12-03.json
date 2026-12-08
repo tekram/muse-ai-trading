@@ -14,9 +14,9 @@
       "target": 423.2,
       "thesis": "NSA Dec 2 advisory urging immediate migration to post-quantum cryptography, backed by a joint Big Tech call; Cloudflare is a signer and says 73% of human traffic on its network already uses PQC. +10-11% premarket, the cleanest name in the day's leading theme.",
       "ticker": "NET",
-      "mark": 362.31,
+      "mark": 376,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-08"
     },
     {
       "exit": null,
@@ -30,9 +30,9 @@
       "target": 513.35,
       "thesis": "Same NSA post-quantum warning \u2014 investors betting on bigger security budgets across the board. Gapping up with the whole cybersecurity group; +125% YTD into Wednesday's close, so momentum continuation, not a bottom.",
       "ticker": "PANW",
-      "mark": 455.36,
+      "mark": 471.11,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-08"
     },
     {
       "exit": 36.24,
@@ -110,9 +110,9 @@
       "target": 83.26,
       "thesis": "Bitcoin's ~13-14% plunge to ~$52K on the encryption warning \u2014 direct crypto beta. Gapping down hard with the crypto complex (MSTR -15%, HOOD -9.6%, CRCL -12%); no support level in sight premarket.",
       "ticker": "COIN",
-      "mark": 98.51,
+      "mark": 98.67,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-08"
     },
     {
       "exit": 7.57,

@@ -13,46 +13,51 @@
       "stop": 194.1,
       "target": 242.63,
       "thesis": "At the UBS conference Dec 7, management raised its 2030 global partnerships revenue target to $1.2B (from $1B); 2026 revenue growth 20%+ with EBITDA growth 40%+ and margins expanding ~34% to 40%. +22.22% premarket.",
-      "ticker": "TKO"
+      "ticker": "TKO",
+      "mark": 211.05,
+      "mark_date": "2026-12-08"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 17.5,
+      "exit_date": "2026-12-08",
       "fill": 19.02,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 17.5,
       "target": 21.87,
       "thesis": "Expects ~$180M pre-tax proceeds (~$159M after tax) from its minority stake in Built Brands at the closing of Hershey's acquisition of Built Brands (expected Q1 2027); a windfall against a ~$337M market cap. +18.8-21.7% premarket.",
-      "ticker": "USNA"
+      "ticker": "USNA",
+      "exit_reason": "Stop hit \u2014 day low 16.65 <= stop 17.5."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 0.85,
+      "exit_date": "2026-12-08",
       "fill": 0.92,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": -7.61,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 0.85,
       "target": 1.06,
       "thesis": "Announced today a $7.2M contract: 15,000 TK-D2C robots at $480/unit to Walkers Times International. Follow-through from Friday's AI software deal. +23.3% premarket.",
-      "ticker": "DPU"
+      "ticker": "DPU",
+      "exit_reason": "Stop hit \u2014 day low 0.800001 <= stop 0.85."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 3.29,
+      "exit_date": "2026-12-08",
       "fill": 3.58,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": -8.1,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 3.29,
       "target": 4.12,
       "thesis": "H1 2026 results out today: revenue +89.3% to HK$111.3M and net income +127% to HK$18.3M, driven by IPO financial printing. +64.5% premarket.",
-      "ticker": "CRE"
+      "ticker": "CRE",
+      "exit_reason": "Stop hit \u2014 day low 3.03 <= stop 3.29."
     },
     {
       "exit": null,
@@ -65,7 +70,9 @@
       "stop": 120.31,
       "target": 150.39,
       "thesis": "Rebound after -5.7% Monday to ~$130.85; Semafor reports the finance team expects to finalize the delayed 10-Q on Wednesday. +1-2.2% premarket.",
-      "ticker": "NVDA"
+      "ticker": "NVDA",
+      "mark": 129.86,
+      "mark_date": "2026-12-08"
     }
   ],
   "shorts": [
@@ -80,7 +87,9 @@
       "stop": 28.4,
       "target": 22.36,
       "thesis": "FDA will conduct a safety program before it can approve bezuclastinib (rare blood disorders) - a regulatory setback; shares fell ~30% after hours Monday. -31% premarket.",
-      "ticker": "COGT"
+      "ticker": "COGT",
+      "mark": 26.2,
+      "mark_date": "2026-12-08"
     },
     {
       "exit": null,
@@ -93,7 +102,9 @@
       "stop": 148.76,
       "target": 117.08,
       "thesis": "Q4 EPS $4.11 vs ~$4.85 expected; net signed contracts $2.11B vs $2.53B (-17%), backlog down; CEO cited a 'meaningful slowdown in buyer demand' as mortgage rates rose. -9.4% premarket.",
-      "ticker": "TOL"
+      "ticker": "TOL",
+      "mark": 136.71,
+      "mark_date": "2026-12-08"
     },
     {
       "exit": null,
@@ -106,13 +117,15 @@
       "stop": 388.83,
       "target": 306.03,
       "thesis": "SpaceX merger talks collapsed over valuation disagreements; BNP Paribas downgraded to Underperform with a $268 target. -10.36% Monday, -1.4-1.6% premarket.",
-      "ticker": "TSLA"
+      "ticker": "TSLA",
+      "mark": 364.7,
+      "mark_date": "2026-12-08"
     }
   ],
   "summary": {
-    "closed": 0,
-    "open": 8,
-    "total_pnl_pct": 0,
-    "total_trades": 8
+    "total_trades": 8,
+    "open": 5,
+    "closed": 3,
+    "total_pnl_pct": -23.7
   }
 }

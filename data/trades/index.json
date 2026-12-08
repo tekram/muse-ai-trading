@@ -2548,12 +2548,84 @@
       "fill": 125.5,
       "exit": 135.54,
       "pnl": -8.0
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "ARGX",
+      "side": "long",
+      "fill": 1122.11,
+      "exit": 1186.07,
+      "pnl": 5.7
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "OOMA",
+      "side": "long",
+      "fill": 19.34,
+      "exit": 22.24,
+      "pnl": 14.99
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "RKT",
+      "side": "long",
+      "fill": 16.03,
+      "exit": 14.75,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MDB",
+      "side": "short",
+      "fill": 295.41,
+      "exit": 268.58,
+      "pnl": 9.08
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "S",
+      "side": "long",
+      "fill": 29.21,
+      "exit": 33.59,
+      "pnl": 14.99
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "IONQ",
+      "side": "long",
+      "fill": 31.5,
+      "exit": 28.98,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "USNA",
+      "side": "long",
+      "fill": 19.02,
+      "exit": 17.5,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "DPU",
+      "side": "long",
+      "fill": 0.92,
+      "exit": 0.85,
+      "pnl": -7.61
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "CRE",
+      "side": "long",
+      "fill": 3.58,
+      "exit": 3.29,
+      "pnl": -8.1
     }
   ],
-  "total_pnl": -335.71,
-  "total_pnl_pct": -335.71,
-  "total_trades": 313,
-  "updated_at": "2026-12-08 14:51 UTC",
-  "win_rate": 36.74,
-  "wins": 115
+  "total_pnl": -330.64,
+  "total_pnl_pct": -330.64,
+  "total_trades": 322,
+  "updated_at": "2026-12-08 22:13 UTC",
+  "win_rate": 36.96,
+  "wins": 119
 }

@@ -17,70 +17,74 @@
       "exit_reason": "Stop hit \u2014 day low 49.2901 <= stop 53.75."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 1186.07,
+      "exit_date": "2026-12-08",
       "fill": 1122.11,
       "fill_date": "2026-12-02",
-      "pnl_pct": null,
+      "pnl_pct": 5.7,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 1032.34,
       "target": 1290.43,
       "thesis": "Phase 3 EMPASSION win \u2014 empasiprubart met its primary endpoint vs IVIg on grip strength and beat IVIg on all key secondaries in multifocal motor neuropathy; first successful Phase 3 targeted therapy in MMN; Citi reiterated Buy/Top Pick. +12.9-16% premarket to all-time highs.",
       "ticker": "ARGX",
       "mark": 1194.69,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-07",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 1186.07 (range 1180.1\u20131206.145, stop 1032.34 / target 1290.43 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 22.24,
+      "exit_date": "2026-12-08",
       "fill": 19.34,
       "fill_date": "2026-12-02",
-      "pnl_pct": null,
+      "pnl_pct": 14.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 17.79,
       "target": 22.24,
       "thesis": "Q3 FY27 revenue $86.1M (+27% YoY), non-GAAP EPS $0.36, adjusted EBITDA +47% to $12.6M; raised FY27 revenue guidance to $336.7-337.3M. +13.5-14.3% premarket.",
       "ticker": "OOMA",
       "mark": 20.91,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-07",
+      "exit_reason": "Target hit (+15% at 22.24). Also day-5 max hold."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 14.75,
+      "exit_date": "2026-12-08",
       "fill": 16.03,
       "fill_date": "2026-12-02",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 14.75,
       "target": 18.43,
       "thesis": "No identified catalyst \u2014 no earnings due (next Feb 25) and no fresh company news; the move looks like momentum in rate-sensitive financials. +9.6% over 5 sessions, breaking above Tuesday's $15.12 high. Watch-list name, not a catalyst trade.",
       "ticker": "RKT",
       "mark": 15.12,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-07",
+      "exit_reason": "Stop hit \u2014 day low 14.74 <= stop 14.75. Also day-5 max hold."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 268.58,
+      "exit_date": "2026-12-08",
       "fill": 295.41,
       "fill_date": "2026-12-02",
-      "pnl_pct": null,
+      "pnl_pct": 9.08,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 319.04,
       "target": 251.1,
       "thesis": "Q3 beat-and-raise (EPS $1.68 vs $1.61, revenue $781.7M +24%, FY guidance raised) \u2014 but Atlas growth is expected to slow to ~26% in Q4 from 29%; also disclosed the ~$164M cash acquisition of Firebolt. Sharp gap-down after a beat; avoid dip-buying into it.",
       "ticker": "MDB",
       "mark": 256.94,
       "mark_as_of": "2026-12-07 14:55 CT",
-      "mark_date": "2026-12-07"
+      "mark_date": "2026-12-07",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 268.58 (range 257.76\u2013269.3, stop 319.04 / target 251.1 untouched)."
     },
     {
       "exit": 218.65,
@@ -117,8 +121,8 @@
   ],
   "summary": {
     "total_trades": 7,
-    "open": 4,
-    "closed": 3,
-    "total_pnl_pct": -23.99
+    "open": 0,
+    "closed": 7,
+    "total_pnl_pct": -2.21
   }
 }
