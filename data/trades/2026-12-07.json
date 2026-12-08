@@ -28,7 +28,8 @@
       "target": 36.23,
       "thesis": "$16.7M UK government contract to develop a 256-qubit quantum computer; Quantinuum also won a UK quantum contract. +5-7% premarket on the quantum theme.",
       "ticker": "IONQ",
-      "mark": 31.21,
+      "mark": 31.2,
+      "mark_as_of": "2026-12-07 14:55 CT",
       "mark_date": "2026-12-07"
     },
     {
@@ -43,7 +44,8 @@
       "target": 545.42,
       "thesis": "Cybersecurity extending its rally (CRWD +1.5%, FTNT +1.9-2.7%) as investors bet AI-driven encryption threats lift security spend. Relative strength on a weak tape.",
       "ticker": "PANW",
-      "mark": 455.14,
+      "mark": 455.36,
+      "mark_as_of": "2026-12-07 14:55 CT",
       "mark_date": "2026-12-07"
     },
     {
@@ -58,7 +60,8 @@
       "target": 375.36,
       "thesis": "S&P Dow Jones Indices: Cheniere joins the S&P 500 effective Dec 21. Index-inclusion buying flow.",
       "ticker": "LNG",
-      "mark": 320.56,
+      "mark": 320.58,
+      "mark_as_of": "2026-12-07 14:55 CT",
       "mark_date": "2026-12-07"
     },
     {
@@ -73,7 +76,8 @@
       "target": 73.46,
       "thesis": "Bitcoin steadied near $48K after breaking below $50K; crypto-proxy bounce with BTC stabilizing. Volatile - size accordingly.",
       "ticker": "MSTR",
-      "mark": 65.07,
+      "mark": 65.03,
+      "mark_as_of": "2026-12-07 14:55 CT",
       "mark_date": "2026-12-07"
     }
   ],
@@ -90,7 +94,8 @@
       "target": 110.23,
       "thesis": "Delayed 10-Q filing citing 'material weaknesses' in internal controls tied to CEO conduct; DOJ probe into China chip shipments also in focus. -7.81% Friday, breaking down, not a dip buy.",
       "ticker": "NVDA",
-      "mark": 130.87,
+      "mark": 130.83,
+      "mark_as_of": "2026-12-07 14:55 CT",
       "mark_date": "2026-12-07"
     },
     {
@@ -105,7 +110,8 @@
       "target": 315.19,
       "thesis": "Terminated merger talks with SpaceX and dissolved the committee overseeing them, citing disagreements over terms including valuation. -8% premarket.",
       "ticker": "TSLA",
-      "mark": 368.12,
+      "mark": 368.08,
+      "mark_as_of": "2026-12-07 14:55 CT",
       "mark_date": "2026-12-07"
     },
     {
