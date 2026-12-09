@@ -1,0 +1,118 @@
+{
+  "brief": "premarket brief 2026-12-09 07:13 CT",
+  "date": "2026-12-09",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 253.05,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 232.81,
+      "target": 291.01,
+      "thesis": "Samsung agreed to acquire it for ~$14.5B, $267.35/share in cash - Samsung's largest deal ever; expected to close mid-2027. +23.5-23.9% premarket; trading ~5.4% below the offer.",
+      "ticker": "MOD"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 123.72,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 113.82,
+      "target": 142.28,
+      "thesis": "Q2: record revenue $549.5M (+16%), record funded backlog $2.0B (+80%), full-year outlook raised. +15.6-15.9% premarket.",
+      "ticker": "AVAV"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 94.77,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 87.19,
+      "target": 108.99,
+      "thesis": "Phase 2 MoMeNtum trial hit: claseprubart significantly improved grip strength vs placebo (p<0.0001) in multifocal motor neuropathy; Phase 3 planned for 2027. +30.8% premarket.",
+      "ticker": "DNTH"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 451.0,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 414.92,
+      "target": 518.65,
+      "thesis": "Q4 beat: adj EPS $4.42 vs $4.12 est, revenue $2.612B vs $2.56B, backlog ~$14B; Q1 revenue outlook $2.85B vs $2.64B est. +7.9% premarket.",
+      "ticker": "SNPS"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 68.5,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 63.02,
+      "target": 78.78,
+      "thesis": "Topline 12-week Phase 1 data for MBX 4291 (obesity) due today, Dec 9 - a pre-data run-up. +31.5% premarket.",
+      "ticker": "MBX"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 93.03,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 100.47,
+      "target": 79.08,
+      "thesis": "Q3 revenue $2.34B (-9%), comps -13% (Americas -19%), EPS $1.74 vs $2.59; cut its full-year outlook for a third time and said it will exit footwear. -8.3 to -8.6% premarket.",
+      "ticker": "LULU"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 24.87,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 26.86,
+      "target": 21.14,
+      "thesis": "Q3 revenue miss. Weak into the open after the print. -5.0 to -6% premarket.",
+      "ticker": "GME"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 129.96,
+      "fill_date": "2026-12-09",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 140.36,
+      "target": 110.47,
+      "thesis": "Fifth straight down session (-17.1% over five sessions); today is the deadline to file its delayed 10-Q after material weaknesses in internal controls were disclosed Dec 4. -0.7% premarket.",
+      "ticker": "NVDA"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 8,
+    "total_pnl_pct": 0,
+    "total_trades": 8
+  }
+}
