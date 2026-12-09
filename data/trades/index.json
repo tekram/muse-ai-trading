@@ -2621,12 +2621,52 @@
       "fill": 3.58,
       "exit": 3.29,
       "pnl": -8.1
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "NET",
+      "side": "long",
+      "fill": 368.0,
+      "exit": 349.6,
+      "pnl": -5.0
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "PANW",
+      "side": "long",
+      "fill": 446.39,
+      "exit": 455.87,
+      "pnl": 2.12
+    },
+    {
+      "date": "2026-12-03",
+      "ticker": "COIN",
+      "side": "short",
+      "fill": 97.95,
+      "exit": 105.79,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "AVAV",
+      "side": "long",
+      "fill": 123.72,
+      "exit": 142.28,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "MBX",
+      "side": "long",
+      "fill": 68.5,
+      "exit": 78.78,
+      "pnl": 15.01
     }
   ],
-  "total_pnl": -330.64,
-  "total_pnl_pct": -330.64,
-  "total_trades": 322,
-  "updated_at": "2026-12-09 14:52 UTC",
-  "win_rate": 36.96,
-  "wins": 119
+  "total_pnl": -311.51,
+  "total_pnl_pct": -311.51,
+  "total_trades": 327,
+  "updated_at": "2026-12-09 22:26 UTC",
+  "win_rate": 37.31,
+  "wins": 122
 }

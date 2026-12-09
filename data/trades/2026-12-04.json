@@ -24,7 +24,7 @@
       "exit_date": null,
       "fill": 87.69,
       "fill_date": "2026-12-04",
-      "mark": 88.77,
+      "mark": 84.32,
       "mark_as_of": "2026-12-08 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -33,7 +33,7 @@
       "target": 100.84,
       "thesis": "Q3 EPS $1.25 vs $1.18, revenue $896.8M beat $889M est., raised full-year outlook; Jefferies ($85), JPMorgan ($84), Piper Sandler ($82) all raised targets. Options volume 7.4x average. Outperforming while tech sells off.",
       "ticker": "DOCU",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-09"
     },
     {
       "exit": 15.58,
@@ -56,7 +56,7 @@
       "exit_date": null,
       "fill": 1416.07,
       "fill_date": "2026-12-04",
-      "mark": 1423.29,
+      "mark": 1407.69,
       "mark_as_of": "2026-12-08 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -65,7 +65,7 @@
       "target": 1628.48,
       "thesis": "Not a gap play \u2014 defensive relative strength: pharma leading while AI/tech unwinds, with MRK (+1.8%) and JNJ (+1.6%) alongside. Watch for continuation if the rotation holds.",
       "ticker": "LLY",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-09"
     }
   ],
   "shorts": [
@@ -74,7 +74,7 @@
       "exit_date": null,
       "fill": 164.77,
       "fill_date": "2026-12-04",
-      "mark": 153.31,
+      "mark": 161.14,
       "mark_as_of": "2026-12-08 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -83,14 +83,14 @@
       "target": 140.05,
       "thesis": "Chip designers hit hardest by the OpenAI revenue report; yesterday's options flow was already 62% puts. Breaking down with the AI-infrastructure unwind.",
       "ticker": "ARM",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-09"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 50.52,
       "fill_date": "2026-12-04",
-      "mark": 44.86,
+      "mark": 46.94,
       "mark_as_of": "2026-12-08 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -99,14 +99,14 @@
       "target": 42.94,
       "thesis": "AI cloud-capacity name falling on the OpenAI report; neocloud peers NBIS (-7.8%) and CBRS (-7.9%) down in sympathy.",
       "ticker": "CRWV",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-09"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 141.98,
       "fill_date": "2026-12-04",
-      "mark": 143.88,
+      "mark": 135.9,
       "mark_as_of": "2026-12-08 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -115,7 +115,7 @@
       "target": 120.68,
       "thesis": "Fell despite a Q1 earnings beat (EPS $0.90 vs $0.74) \u2014 sell-the-news reaction; weakest large-cap mover of the morning.",
       "ticker": "GWRE",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-09"
     }
   ],
   "summary": {

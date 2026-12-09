@@ -3,36 +3,38 @@
   "date": "2026-12-03",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 349.6,
+      "exit_date": "2026-12-09",
       "fill": 368.0,
       "fill_date": "2026-12-03",
-      "pnl_pct": null,
+      "pnl_pct": -5.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 338.56,
       "target": 423.2,
       "thesis": "NSA Dec 2 advisory urging immediate migration to post-quantum cryptography, backed by a joint Big Tech call; Cloudflare is a signer and says 73% of human traffic on its network already uses PQC. +10-11% premarket, the cleanest name in the day's leading theme.",
       "ticker": "NET",
       "mark": 375.9,
       "mark_as_of": "2026-12-08 14:55 CT",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-08",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 349.6 (range 347.02\u2013367.7, stop 338.56 / target 423.2 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 455.87,
+      "exit_date": "2026-12-09",
       "fill": 446.39,
       "fill_date": "2026-12-03",
-      "pnl_pct": null,
+      "pnl_pct": 2.12,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 410.68,
       "target": 513.35,
       "thesis": "Same NSA post-quantum warning \u2014 investors betting on bigger security budgets across the board. Gapping up with the whole cybersecurity group; +125% YTD into Wednesday's close, so momentum continuation, not a bottom.",
       "ticker": "PANW",
       "mark": 471.09,
       "mark_as_of": "2026-12-08 14:55 CT",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-08",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 455.87 (range 451.24\u2013466.98, stop 410.68 / target 513.35 untouched)."
     },
     {
       "exit": 36.24,
@@ -99,20 +101,21 @@
       "exit_reason": "Stop hit \u2014 day high 189.9 >= stop 186.24."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 105.79,
+      "exit_date": "2026-12-09",
       "fill": 97.95,
       "fill_date": "2026-12-03",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 105.79,
       "target": 83.26,
       "thesis": "Bitcoin's ~13-14% plunge to ~$52K on the encryption warning \u2014 direct crypto beta. Gapping down hard with the crypto complex (MSTR -15%, HOOD -9.6%, CRCL -12%); no support level in sight premarket.",
       "ticker": "COIN",
       "mark": 98.62,
       "mark_as_of": "2026-12-08 14:55 CT",
-      "mark_date": "2026-12-08"
+      "mark_date": "2026-12-08",
+      "exit_reason": "Stop hit \u2014 day high 111.72 >= stop 105.79. Also day-5 max hold."
     },
     {
       "exit": 7.57,
@@ -131,8 +134,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 3,
-    "closed": 5,
-    "total_pnl_pct": 5.95
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": -4.93
   }
 }
