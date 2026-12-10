@@ -20,20 +20,21 @@
       "exit_reason": "Target hit (+15% at 33.59)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 83.27,
+      "exit_date": "2026-12-10",
       "fill": 87.69,
       "fill_date": "2026-12-04",
       "mark": 84.34,
       "mark_as_of": "2026-12-09 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -5.04,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 80.67,
       "target": 100.84,
       "thesis": "Q3 EPS $1.25 vs $1.18, revenue $896.8M beat $889M est., raised full-year outlook; Jefferies ($85), JPMorgan ($84), Piper Sandler ($82) all raised targets. Options volume 7.4x average. Outperforming while tech sells off.",
       "ticker": "DOCU",
-      "mark_date": "2026-12-09"
+      "mark_date": "2026-12-09",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 83.27 (range 82.12\u201384.725, stop 80.67 / target 100.84 untouched)."
     },
     {
       "exit": 15.58,
@@ -52,76 +53,80 @@
       "exit_reason": "Stop hit \u2014 day low 15.47 <= stop 15.58."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 1369.98,
+      "exit_date": "2026-12-10",
       "fill": 1416.07,
       "fill_date": "2026-12-04",
       "mark": 1407.27,
       "mark_as_of": "2026-12-09 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -3.25,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 1302.78,
       "target": 1628.48,
       "thesis": "Not a gap play \u2014 defensive relative strength: pharma leading while AI/tech unwinds, with MRK (+1.8%) and JNJ (+1.6%) alongside. Watch for continuation if the rotation holds.",
       "ticker": "LLY",
-      "mark_date": "2026-12-09"
+      "mark_date": "2026-12-09",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 1369.98 (range 1363.87\u20131413.88, stop 1302.78 / target 1628.48 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 152.12,
+      "exit_date": "2026-12-10",
       "fill": 164.77,
       "fill_date": "2026-12-04",
       "mark": 161.32,
       "mark_as_of": "2026-12-09 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 7.68,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 177.95,
       "target": 140.05,
       "thesis": "Chip designers hit hardest by the OpenAI revenue report; yesterday's options flow was already 62% puts. Breaking down with the AI-infrastructure unwind.",
       "ticker": "ARM",
-      "mark_date": "2026-12-09"
+      "mark_date": "2026-12-09",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 152.12 (range 151.915\u2013165.39, stop 177.95 / target 140.05 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 43.93,
+      "exit_date": "2026-12-10",
       "fill": 50.52,
       "fill_date": "2026-12-04",
       "mark": 46.96,
       "mark_as_of": "2026-12-09 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 13.04,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 54.56,
       "target": 42.94,
       "thesis": "AI cloud-capacity name falling on the OpenAI report; neocloud peers NBIS (-7.8%) and CBRS (-7.9%) down in sympathy.",
       "ticker": "CRWV",
-      "mark_date": "2026-12-09"
+      "mark_date": "2026-12-09",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 43.93 (range 43.78\u201347.28, stop 54.56 / target 42.94 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 132.5,
+      "exit_date": "2026-12-10",
       "fill": 141.98,
       "fill_date": "2026-12-04",
       "mark": 136.03,
       "mark_as_of": "2026-12-09 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 6.68,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 153.34,
       "target": 120.68,
       "thesis": "Fell despite a Q1 earnings beat (EPS $0.90 vs $0.74) \u2014 sell-the-news reaction; weakest large-cap mover of the morning.",
       "ticker": "GWRE",
-      "mark_date": "2026-12-09"
+      "mark_date": "2026-12-09",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 132.5 (range 130.53\u2013135.99, stop 153.34 / target 120.68 untouched)."
     }
   ],
   "summary": {
     "total_trades": 7,
-    "open": 5,
-    "closed": 2,
-    "total_pnl_pct": 7.02
+    "open": 0,
+    "closed": 7,
+    "total_pnl_pct": 26.13
   }
 }
