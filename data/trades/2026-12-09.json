@@ -14,7 +14,8 @@
       "target": 291.01,
       "thesis": "Samsung agreed to acquire it for ~$14.5B, $267.35/share in cash - Samsung's largest deal ever; expected to close mid-2027. +23.5-23.9% premarket; trading ~5.4% below the offer.",
       "ticker": "MOD",
-      "mark": 251,
+      "mark": 251.1,
+      "mark_as_of": "2026-12-09 14:55 CT",
       "mark_date": "2026-12-09"
     },
     {
@@ -43,7 +44,8 @@
       "target": 108.99,
       "thesis": "Phase 2 MoMeNtum trial hit: claseprubart significantly improved grip strength vs placebo (p<0.0001) in multifocal motor neuropathy; Phase 3 planned for 2027. +30.8% premarket.",
       "ticker": "DNTH",
-      "mark": 98.09,
+      "mark": 98.07,
+      "mark_as_of": "2026-12-09 14:55 CT",
       "mark_date": "2026-12-09"
     },
     {
@@ -58,7 +60,8 @@
       "target": 518.65,
       "thesis": "Q4 beat: adj EPS $4.42 vs $4.12 est, revenue $2.612B vs $2.56B, backlog ~$14B; Q1 revenue outlook $2.85B vs $2.64B est. +7.9% premarket.",
       "ticker": "SNPS",
-      "mark": 457.33,
+      "mark": 457.32,
+      "mark_as_of": "2026-12-09 14:55 CT",
       "mark_date": "2026-12-09"
     },
     {
@@ -89,7 +92,8 @@
       "target": 79.08,
       "thesis": "Q3 revenue $2.34B (-9%), comps -13% (Americas -19%), EPS $1.74 vs $2.59; cut its full-year outlook for a third time and said it will exit footwear. -8.3 to -8.6% premarket.",
       "ticker": "LULU",
-      "mark": 99.64,
+      "mark": 99.68,
+      "mark_as_of": "2026-12-09 14:55 CT",
       "mark_date": "2026-12-09"
     },
     {
@@ -104,7 +108,8 @@
       "target": 21.14,
       "thesis": "Q3 revenue miss. Weak into the open after the print. -5.0 to -6% premarket.",
       "ticker": "GME",
-      "mark": 25.33,
+      "mark": 25.34,
+      "mark_as_of": "2026-12-09 14:55 CT",
       "mark_date": "2026-12-09"
     },
     {
@@ -119,7 +124,8 @@
       "target": 110.47,
       "thesis": "Fifth straight down session (-17.1% over five sessions); today is the deadline to file its delayed 10-Q after material weaknesses in internal controls were disclosed Dec 4. -0.7% premarket.",
       "ticker": "NVDA",
-      "mark": 132.82,
+      "mark": 132.96,
+      "mark_as_of": "2026-12-09 14:55 CT",
       "mark_date": "2026-12-09"
     }
   ],
