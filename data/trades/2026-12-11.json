@@ -1,0 +1,118 @@
+{
+  "brief": "premarket brief 2026-12-11 07:13 CT",
+  "date": "2026-12-11",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 107.27,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 98.69,
+      "target": 123.36,
+      "thesis": "Airlines rallying as crude plunges ~6% on Iran de-escalation (fuel-cost tailwind); whole travel complex leading the morning. +4.97% premarket.",
+      "ticker": "UAL"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 189.11,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 173.98,
+      "target": 217.48,
+      "thesis": "JPMorgan upgraded to overweight from neutral; travel + upgrade catalyst into a tape where travel is already leading. +~4% premarket.",
+      "ticker": "ABNB"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 341.48,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 314.16,
+      "target": 392.7,
+      "thesis": "Jefferies turned bullish, upgrading to buy and raising the price target to $500; analyst-driven gap after being swept down with Thursday's tech rout. +4.9% premarket.",
+      "ticker": "NET"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 2.66,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 2.45,
+      "target": 3.06,
+      "thesis": "Q1 beat: smaller-than-expected loss (3c vs 8c expected) on revenue of $329.41M vs $325.71M est, plus strong Q2 guidance. +~12% premarket.",
+      "ticker": "SFIX"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 727.78,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 669.56,
+      "target": 836.95,
+      "thesis": "Chip rebound after Thursday's AI selloff (MU was among the hardest-hit flows); neocloud names also bouncing. +2.5-3.5% premarket.",
+      "ticker": "MU"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 21.67,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 23.4,
+      "target": 18.42,
+      "thesis": "Filed to sell up to 600M new shares - more than doubling the share count - to fund its non-binding eBay acquisition proposal. Massive dilution overhang. -14 to -15% premarket.",
+      "ticker": "GME"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 77.23,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 83.41,
+      "target": 65.65,
+      "thesis": "Q3 profit and revenue both missed estimates and the company cut FY26 sales guidance. Earnings-miss + guidance-cut combo. -10 to -11% premarket.",
+      "ticker": "RH"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 302.23,
+      "fill_date": "2026-12-11",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 326.41,
+      "target": 256.9,
+      "thesis": "Extending Thursday's -6.79% drop on neocloud spending cuts, a lower Bloomberg Intelligence spending forecast, and Nvidia's funding warning. -5 to -8.5% premarket.",
+      "ticker": "DELL"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 8,
+    "total_pnl_pct": 0,
+    "total_trades": 8
+  }
+}
