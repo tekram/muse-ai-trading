@@ -14,9 +14,9 @@
       "target": 291.01,
       "thesis": "Samsung agreed to acquire it for ~$14.5B, $267.35/share in cash - Samsung's largest deal ever; expected to close mid-2027. +23.5-23.9% premarket; trading ~5.4% below the offer.",
       "ticker": "MOD",
-      "mark": 252.82,
+      "mark": 253,
       "mark_as_of": "2026-12-10 14:55 CT",
-      "mark_date": "2026-12-10"
+      "mark_date": "2026-12-11"
     },
     {
       "exit": 142.28,
@@ -44,9 +44,9 @@
       "target": 108.99,
       "thesis": "Phase 2 MoMeNtum trial hit: claseprubart significantly improved grip strength vs placebo (p<0.0001) in multifocal motor neuropathy; Phase 3 planned for 2027. +30.8% premarket.",
       "ticker": "DNTH",
-      "mark": 94.36,
+      "mark": 100.71,
       "mark_as_of": "2026-12-10 14:55 CT",
-      "mark_date": "2026-12-10"
+      "mark_date": "2026-12-11"
     },
     {
       "exit": null,
@@ -60,9 +60,9 @@
       "target": 518.65,
       "thesis": "Q4 beat: adj EPS $4.42 vs $4.12 est, revenue $2.612B vs $2.56B, backlog ~$14B; Q1 revenue outlook $2.85B vs $2.64B est. +7.9% premarket.",
       "ticker": "SNPS",
-      "mark": 442.2,
+      "mark": 435,
       "mark_as_of": "2026-12-10 14:55 CT",
-      "mark_date": "2026-12-10"
+      "mark_date": "2026-12-11"
     },
     {
       "exit": 78.78,
@@ -81,36 +81,38 @@
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 100.47,
+      "exit_date": "2026-12-11",
       "fill": 93.03,
       "fill_date": "2026-12-09",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 100.47,
       "target": 79.08,
       "thesis": "Q3 revenue $2.34B (-9%), comps -13% (Americas -19%), EPS $1.74 vs $2.59; cut its full-year outlook for a third time and said it will exit footwear. -8.3 to -8.6% premarket.",
       "ticker": "LULU",
       "mark": 94.15,
       "mark_as_of": "2026-12-10 14:55 CT",
-      "mark_date": "2026-12-10"
+      "mark_date": "2026-12-10",
+      "exit_reason": "Stop hit \u2014 day high 100.75 >= stop 100.47."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 21.14,
+      "exit_date": "2026-12-11",
       "fill": 24.87,
       "fill_date": "2026-12-09",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 26.86,
       "target": 21.14,
       "thesis": "Q3 revenue miss. Weak into the open after the print. -5.0 to -6% premarket.",
       "ticker": "GME",
       "mark": 25.23,
       "mark_as_of": "2026-12-10 14:55 CT",
-      "mark_date": "2026-12-10"
+      "mark_date": "2026-12-10",
+      "exit_reason": "Target hit (+15% at 21.14)."
     },
     {
       "exit": null,
@@ -124,15 +126,15 @@
       "target": 110.47,
       "thesis": "Fifth straight down session (-17.1% over five sessions); today is the deadline to file its delayed 10-Q after material weaknesses in internal controls were disclosed Dec 4. -0.7% premarket.",
       "ticker": "NVDA",
-      "mark": 125.51,
+      "mark": 127.53,
       "mark_as_of": "2026-12-10 14:55 CT",
-      "mark_date": "2026-12-10"
+      "mark_date": "2026-12-11"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 6,
-    "closed": 2,
-    "total_pnl_pct": 30.01
+    "open": 4,
+    "closed": 4,
+    "total_pnl_pct": 37.01
   }
 }

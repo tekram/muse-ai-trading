@@ -2727,12 +2727,100 @@
       "fill": 6.75,
       "exit": 5.74,
       "pnl": 14.96
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "PANW",
+      "side": "long",
+      "fill": 474.28,
+      "exit": 436.34,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "LNG",
+      "side": "long",
+      "fill": 326.4,
+      "exit": 309.21,
+      "pnl": -5.27
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "MSTR",
+      "side": "long",
+      "fill": 63.88,
+      "exit": 60.16,
+      "pnl": -5.82
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "NVDA",
+      "side": "short",
+      "fill": 129.68,
+      "exit": 127.53,
+      "pnl": 1.66
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "TSLA",
+      "side": "short",
+      "fill": 370.81,
+      "exit": 349.17,
+      "pnl": 5.84
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "LULU",
+      "side": "short",
+      "fill": 93.03,
+      "exit": 100.47,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "GME",
+      "side": "short",
+      "fill": 24.87,
+      "exit": 21.14,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "LAES",
+      "side": "long",
+      "fill": 3.51,
+      "exit": 3.23,
+      "pnl": -7.98
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "NET",
+      "side": "long",
+      "fill": 341.48,
+      "exit": 314.16,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "SFIX",
+      "side": "long",
+      "fill": 2.66,
+      "exit": 3.06,
+      "pnl": 15.04
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "RH",
+      "side": "short",
+      "fill": 77.23,
+      "exit": 65.65,
+      "pnl": 14.99
     }
   ],
-  "total_pnl": -270.42,
-  "total_pnl_pct": -270.42,
-  "total_trades": 335,
-  "updated_at": "2026-12-11 14:51 UTC",
-  "win_rate": 37.91,
-  "wins": 127
+  "total_pnl": -260.96,
+  "total_pnl_pct": -260.96,
+  "total_trades": 346,
+  "updated_at": "2026-12-11 22:13 UTC",
+  "win_rate": 38.15,
+  "wins": 132
 }
