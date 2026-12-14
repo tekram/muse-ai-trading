@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-14",
+ "label": "Monday, December 14, 2026",
+ "bias": "Cautious / defensive \u2014 selective catalyst longs only, small. Futures only modestly higher, breadth still washed out (SPY 5-day EMA breadth 17.2%), S&P below its 20- and 50-day averages, and Oracle tonight is a binary test of the AI-financing theme.",
+ "health": [
+  "S&P 500 7,066.17 (+0.28%), Nasdaq 23,587.96 (+1.09%), Dow 48,993.88 (-0.31%), Russell 2000 2,646.16 (-0.26%) on Dec 11; week -2.5% to -4.6%, S&P ~9.6% below its October record",
+  "Futures modestly higher: S&P +0.21-0.29%, Dow +0.22-0.30%, Russell +0.27-0.43%, Nasdaq 100 roughly flat as AI names steady after last week's rout",
+  "VIX 23.25 Friday close (-11.36% from 26.23); ~23.67 this morning; daily resistance 23.93 / 28.36, support 22.31 / 20.64 (x4)",
+  "10-year 4.88% Friday close, ~4.885-4.90% this morning; 30-year 5.26%; Fed hiked Dec 9 to 4.00-4.25% with hawkish dots; PPI Tuesday, retail sales Wednesday",
+  "WTI $77.20 (-5.75% Friday, first close below $80 since August), ~$77.7-78.0 this morning; Brent $84.77 (-6.00%), ~$85.4-86; Iran de-escalation hopes draining the war premium",
+  "Gold ~$3,712-3,714 (-0.4-0.5% this morning); dollar index ~105.5, little changed; Bitcoin ~$46,785 (-2.39%)",
+  "Breadth washed out: SPY 5-EMA 17.2% / 5-SMA 15.8% / 20-SMA 24.4%; Nasdaq 5-EMA 25.7% / 5-SMA 27.7% / 20-SMA 30.7%; S&P % above MAs: 20-day ~25%, 50-day ~40-42%, 200-day ~49-51%",
+  "Friday A/D 242 advances vs 259 declines (0.934) despite green index; advancing volume 51.9%; 1-2 stocks at 52-week highs vs 15-16 at lows \u2014 narrow leadership",
+  "Options flow Dec 11 flipped to calls: Market Tide +$334.9M after Thursday's -$692.8M; put/call 0.88; Oracle options price a ~15% move tonight",
+  "No major US data today; Musalem speaks 8:30 AM ET; G20 opens in Miami; Oracle reports after the close; triple witching Friday"
+ ],
+ "longs": [
+  {
+   "ticker": "ORKA",
+   "signal": "+16.6-16.9% premarket (~$110)",
+   "catalyst": "Positive Week 52 EVERLAST-A psoriasis data \u2014 89% of no-dose patients retained PASI 100, supporting yearly ORKA-001 dosing; Phase 3 Q1 2027"
+  },
+  {
+   "ticker": "RBLX",
+   "signal": "+3.8-4.2% premarket (~$74.3)",
+   "catalyst": "JPMorgan and Piper Sandler upgraded to overweight, targets raised to $80 and $86 on 2027 bookings rebound and AI game creation"
+  },
+  {
+   "ticker": "RYTM",
+   "signal": "+3.5% premarket",
+   "catalyst": "FT/WSJ: AstraZeneca nearing ~$10-10.5B acquisition at ~$130/share plus CVR; deal could be announced this week (unconfirmed)"
+  },
+  {
+   "ticker": "XPRO",
+   "signal": "+3.5-3.8% premarket",
+   "catalyst": "Baker Hughes selling Subsea & Surface Pressure Systems to Expro in ~$3.5B deal; oil services leading this morning"
+  },
+  {
+   "ticker": "TSLA",
+   "signal": "+1.4-1.5% premarket (~$354)",
+   "catalyst": "Above Friday's high ($352.95) in a flat tape \u2014 relative-strength prior-day-high break; call-heavy Friday options flow"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "BMY",
+   "signal": "-7.3 to -9.9% premarket (~$54-55.5)",
+   "catalyst": "Phase 3 LIBREXIA Stroke trial of milvexian missed primary endpoint for reducing recurrent stroke"
+  },
+  {
+   "ticker": "VNDA",
+   "signal": "-7.0 to -9.9% premarket (~$5.24-5.41)",
+   "catalyst": "FDA Complete Response Letter for QUIMILZA citing third-party manufacturing issues, after +33% run in five sessions"
+  },
+  {
+   "ticker": "BA",
+   "signal": "-3.97% premarket (~$153.51)",
+   "catalyst": "GE9X engine seal redesign failed testing, risk to 777X timeline; trading below cited 52-week low of $155.56"
+  }
+ ]
+}
