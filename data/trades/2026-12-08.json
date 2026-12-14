@@ -3,20 +3,21 @@
   "date": "2026-12-08",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 218.98,
+      "exit_date": "2026-12-14",
       "fill": 210.98,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": 3.79,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 194.1,
       "target": 242.63,
       "thesis": "At the UBS conference Dec 7, management raised its 2030 global partnerships revenue target to $1.2B (from $1B); 2026 revenue growth 20%+ with EBITDA growth 40%+ and margins expanding ~34% to 40%. +22.22% premarket.",
       "ticker": "TKO",
       "mark": 214.54,
       "mark_as_of": "2026-12-11 14:55 CT",
-      "mark_date": "2026-12-11"
+      "mark_date": "2026-12-11",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 218.98 (range 212.38\u2013219.93, stop 194.1 / target 242.63 untouched)."
     },
     {
       "exit": 17.5,
@@ -61,76 +62,80 @@
       "exit_reason": "Stop hit \u2014 day low 3.03 <= stop 3.29."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 123.62,
+      "exit_date": "2026-12-14",
       "fill": 130.77,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": -5.47,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 120.31,
       "target": 150.39,
       "thesis": "Rebound after -5.7% Monday to ~$130.85; Semafor reports the finance team expects to finalize the delayed 10-Q on Wednesday. +1-2.2% premarket.",
       "ticker": "NVDA",
       "mark": 127.42,
       "mark_as_of": "2026-12-11 14:55 CT",
-      "mark_date": "2026-12-11"
+      "mark_date": "2026-12-11",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 123.62 (range 123.54\u2013129.67, stop 120.31 / target 150.39 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 25.87,
+      "exit_date": "2026-12-14",
       "fill": 26.3,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": 1.63,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 28.4,
       "target": 22.36,
       "thesis": "FDA will conduct a safety program before it can approve bezuclastinib (rare blood disorders) - a regulatory setback; shares fell ~30% after hours Monday. -31% premarket.",
       "ticker": "COGT",
       "mark": 24.9,
       "mark_as_of": "2026-12-11 14:55 CT",
-      "mark_date": "2026-12-11"
+      "mark_date": "2026-12-11",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 25.87 (range 24.91\u201326.97, stop 28.4 / target 22.36 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 132.86,
+      "exit_date": "2026-12-14",
       "fill": 137.74,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": 3.54,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 148.76,
       "target": 117.08,
       "thesis": "Q4 EPS $4.11 vs ~$4.85 expected; net signed contracts $2.11B vs $2.53B (-17%), backlog down; CEO cited a 'meaningful slowdown in buyer demand' as mortgage rates rose. -9.4% premarket.",
       "ticker": "TOL",
       "mark": 137.8,
       "mark_as_of": "2026-12-11 14:55 CT",
-      "mark_date": "2026-12-11"
+      "mark_date": "2026-12-11",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 132.86 (range 132.79\u2013138.93, stop 148.76 / target 117.08 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 362.57,
+      "exit_date": "2026-12-14",
       "fill": 360.03,
       "fill_date": "2026-12-08",
-      "pnl_pct": null,
+      "pnl_pct": -0.71,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 388.83,
       "target": 306.03,
       "thesis": "SpaceX merger talks collapsed over valuation disagreements; BNP Paribas downgraded to Underperform with a $268 target. -10.36% Monday, -1.4-1.6% premarket.",
       "ticker": "TSLA",
       "mark": 349.17,
       "mark_as_of": "2026-12-11 14:55 CT",
-      "mark_date": "2026-12-11"
+      "mark_date": "2026-12-11",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 362.57 (range 349.0303\u2013370.58, stop 388.83 / target 306.03 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": -23.7
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": -20.92
   }
 }

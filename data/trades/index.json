@@ -2816,12 +2816,60 @@
       "fill": 77.23,
       "exit": 65.65,
       "pnl": 14.99
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "TKO",
+      "side": "long",
+      "fill": 210.98,
+      "exit": 218.98,
+      "pnl": 3.79
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "NVDA",
+      "side": "long",
+      "fill": 130.77,
+      "exit": 123.62,
+      "pnl": -5.47
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "COGT",
+      "side": "short",
+      "fill": 26.3,
+      "exit": 25.87,
+      "pnl": 1.63
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "TOL",
+      "side": "short",
+      "fill": 137.74,
+      "exit": 132.86,
+      "pnl": 3.54
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "TSLA",
+      "side": "short",
+      "fill": 360.03,
+      "exit": 362.57,
+      "pnl": -0.71
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "XPRO",
+      "side": "long",
+      "fill": 11.31,
+      "exit": 10.41,
+      "pnl": -7.96
     }
   ],
-  "total_pnl": -260.96,
-  "total_pnl_pct": -260.96,
-  "total_trades": 346,
-  "updated_at": "2026-12-14 14:51 UTC",
-  "win_rate": 38.15,
-  "wins": 132
+  "total_pnl": -266.14,
+  "total_pnl_pct": -266.14,
+  "total_trades": 352,
+  "updated_at": "2026-12-14 22:13 UTC",
+  "win_rate": 38.35,
+  "wins": 135
 }

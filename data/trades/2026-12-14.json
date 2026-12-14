@@ -13,7 +13,9 @@
       "stop": 96.31,
       "target": 120.38,
       "thesis": "Positive Week 52 EVERLAST-A Phase 2a results for ORKA-001 in plaque psoriasis: 89% of no-dose patients retained complete skin clearance at Week 52, supporting yearly dosing; Phase 3 expected Q1 2027. +16.6-16.9% premarket into prior supply near $115.52 high.",
-      "ticker": "ORKA"
+      "ticker": "ORKA",
+      "mark": 109.37,
+      "mark_date": "2026-12-14"
     },
     {
       "exit": null,
@@ -26,7 +28,9 @@
       "stop": 67.65,
       "target": 84.56,
       "thesis": "JPMorgan and Piper Sandler both upgraded to overweight from neutral Friday, raising targets to $80 and $86 on a 2027 bookings rebound and AI game creation. +3.8-4.2% premarket, prior-day-high break.",
-      "ticker": "RBLX"
+      "ticker": "RBLX",
+      "mark": 70.5,
+      "mark_date": "2026-12-14"
     },
     {
       "exit": null,
@@ -39,20 +43,23 @@
       "stop": 118.68,
       "target": 148.35,
       "thesis": "FT/WSJ report AstraZeneca is nearing a ~$10-10.5B acquisition at ~$130/share plus a contingent value right; deal could be announced this week. Unconfirmed. +3.5% premarket.",
-      "ticker": "RYTM"
+      "ticker": "RYTM",
+      "mark": 127.75,
+      "mark_date": "2026-12-14"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 10.41,
+      "exit_date": "2026-12-14",
       "fill": 11.31,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": -7.96,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 10.41,
       "target": 13.01,
       "thesis": "Baker Hughes agreed Sunday to sell its Subsea & Surface Pressure Systems business to Expro in a ~$3.5B deal (~7x 2026E EBITDA); oil services leading. +3.5-3.8% premarket.",
-      "ticker": "XPRO"
+      "ticker": "XPRO",
+      "exit_reason": "Stop hit \u2014 day low 9.9 <= stop 10.41."
     },
     {
       "exit": null,
@@ -65,7 +72,9 @@
       "stop": 328.53,
       "target": 410.67,
       "thesis": "Trading above Friday's high ($352.95) in a flat tape - relative-strength / prior-day-high break; Friday options flow call-heavy. +1.4-1.5% premarket.",
-      "ticker": "TSLA"
+      "ticker": "TSLA",
+      "mark": 362.57,
+      "mark_date": "2026-12-14"
     }
   ],
   "shorts": [
@@ -80,7 +89,9 @@
       "stop": 59.88,
       "target": 47.12,
       "thesis": "Phase 3 LIBREXIA Stroke trial of milvexian (with JNJ) missed its primary endpoint of reducing recurrent stroke. Large-cap pharma gap-down on a pipeline loss. -7.3 to -9.9% premarket.",
-      "ticker": "BMY"
+      "ticker": "BMY",
+      "mark": 54.87,
+      "mark_date": "2026-12-14"
     },
     {
       "exit": null,
@@ -93,7 +104,9 @@
       "stop": 5.85,
       "target": 4.61,
       "thesis": "FDA issued a Complete Response Letter / declined to approve its rare-skin-disease treatment (QUIMILZA), citing third-party manufacturing issues; stock had run +33% in five sessions into the decision. -7.0 to -9.9% premarket.",
-      "ticker": "VNDA"
+      "ticker": "VNDA",
+      "mark": 5.2,
+      "mark_date": "2026-12-14"
     },
     {
       "exit": null,
@@ -106,13 +119,15 @@
       "stop": 166.11,
       "target": 130.74,
       "thesis": "GE9X engine seal redesign failed testing, a risk to the 777X timeline; breakdown below its cited 52-week low of $155.56. -3.97% premarket.",
-      "ticker": "BA"
+      "ticker": "BA",
+      "mark": 151.17,
+      "mark_date": "2026-12-14"
     }
   ],
   "summary": {
-    "closed": 0,
-    "open": 8,
-    "total_pnl_pct": 0,
-    "total_trades": 8
+    "total_trades": 8,
+    "open": 7,
+    "closed": 1,
+    "total_pnl_pct": -7.96
   }
 }
