@@ -3,20 +3,21 @@
   "date": "2026-12-09",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 253.2,
+      "exit_date": "2026-12-15",
       "fill": 253.05,
       "fill_date": "2026-12-09",
-      "pnl_pct": null,
+      "pnl_pct": 0.06,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 232.81,
       "target": 291.01,
       "thesis": "Samsung agreed to acquire it for ~$14.5B, $267.35/share in cash - Samsung's largest deal ever; expected to close mid-2027. +23.5-23.9% premarket; trading ~5.4% below the offer.",
       "ticker": "MOD",
       "mark": 253.1,
       "mark_as_of": "2026-12-14 14:55 CT",
-      "mark_date": "2026-12-14"
+      "mark_date": "2026-12-14",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 253.2 (range 253.2\u2013253.94, stop 232.81 / target 291.01 untouched)."
     },
     {
       "exit": 142.28,
@@ -33,36 +34,38 @@
       "exit_reason": "Target hit (+15% at 142.28)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 99.06,
+      "exit_date": "2026-12-15",
       "fill": 94.77,
       "fill_date": "2026-12-09",
-      "pnl_pct": null,
+      "pnl_pct": 4.53,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 87.19,
       "target": 108.99,
       "thesis": "Phase 2 MoMeNtum trial hit: claseprubart significantly improved grip strength vs placebo (p<0.0001) in multifocal motor neuropathy; Phase 3 planned for 2027. +30.8% premarket.",
       "ticker": "DNTH",
       "mark": 98.87,
       "mark_as_of": "2026-12-14 14:55 CT",
-      "mark_date": "2026-12-14"
+      "mark_date": "2026-12-14",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 99.06 (range 98.85\u2013103.78, stop 87.19 / target 108.99 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 447.22,
+      "exit_date": "2026-12-15",
       "fill": 451.0,
       "fill_date": "2026-12-09",
-      "pnl_pct": null,
+      "pnl_pct": -0.84,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 414.92,
       "target": 518.65,
       "thesis": "Q4 beat: adj EPS $4.42 vs $4.12 est, revenue $2.612B vs $2.56B, backlog ~$14B; Q1 revenue outlook $2.85B vs $2.64B est. +7.9% premarket.",
       "ticker": "SNPS",
       "mark": 453.42,
       "mark_as_of": "2026-12-14 14:55 CT",
-      "mark_date": "2026-12-14"
+      "mark_date": "2026-12-14",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 447.22 (range 439.79\u2013455.49, stop 414.92 / target 518.65 untouched)."
     },
     {
       "exit": 78.78,
@@ -115,26 +118,27 @@
       "exit_reason": "Target hit (+15% at 21.14)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 119.22,
+      "exit_date": "2026-12-15",
       "fill": 129.96,
       "fill_date": "2026-12-09",
-      "pnl_pct": null,
+      "pnl_pct": 8.26,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 140.36,
       "target": 110.47,
       "thesis": "Fifth straight down session (-17.1% over five sessions); today is the deadline to file its delayed 10-Q after material weaknesses in internal controls were disclosed Dec 4. -0.7% premarket.",
       "ticker": "NVDA",
       "mark": 123.55,
       "mark_as_of": "2026-12-14 14:55 CT",
-      "mark_date": "2026-12-14"
+      "mark_date": "2026-12-14",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 119.22 (range 119.11\u2013123.565, stop 140.36 / target 110.47 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 4,
-    "closed": 4,
-    "total_pnl_pct": 37.01
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 49.02
   }
 }

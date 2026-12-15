@@ -2865,12 +2865,52 @@
       "fill": 11.31,
       "exit": 10.41,
       "pnl": -7.96
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "MOD",
+      "side": "long",
+      "fill": 253.05,
+      "exit": 253.2,
+      "pnl": 0.06
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "DNTH",
+      "side": "long",
+      "fill": 94.77,
+      "exit": 99.06,
+      "pnl": 4.53
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "SNPS",
+      "side": "long",
+      "fill": 451.0,
+      "exit": 447.22,
+      "pnl": -0.84
+    },
+    {
+      "date": "2026-12-09",
+      "ticker": "NVDA",
+      "side": "short",
+      "fill": 129.96,
+      "exit": 119.22,
+      "pnl": 8.26
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KOD",
+      "side": "long",
+      "fill": 129.5,
+      "exit": 119.14,
+      "pnl": -8.0
     }
   ],
-  "total_pnl": -266.14,
-  "total_pnl_pct": -266.14,
-  "total_trades": 352,
-  "updated_at": "2026-12-15 14:52 UTC",
-  "win_rate": 38.35,
-  "wins": 135
+  "total_pnl": -262.13,
+  "total_pnl_pct": -262.13,
+  "total_trades": 357,
+  "updated_at": "2026-12-15 22:13 UTC",
+  "win_rate": 38.66,
+  "wins": 138
 }
