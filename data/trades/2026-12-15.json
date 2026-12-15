@@ -1,0 +1,118 @@
+{
+  "brief": "premarket brief 2026-12-15 07:13 CT",
+  "date": "2026-12-15",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 129.5,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 119.14,
+      "target": 148.93,
+      "thesis": "Phase 3 PEAK study of Keyzelody (KSI-101) in macular edema secondary to inflammation met primary and key secondary endpoints at both doses. Clean biotech data gap; +14.25% premarket.",
+      "ticker": "KOD"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 330.3,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 303.88,
+      "target": 379.85,
+      "thesis": "Signed a seven-year, >$8.6B agreement with an unnamed US AI company (largest contract ever) and raised Q4 revenue guidance to $875-876M. +5.8-7.2% premarket.",
+      "ticker": "NET"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 21.5,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 19.78,
+      "target": 24.73,
+      "thesis": "Updated Phase 2 ReInspire data for zovegalisib: volumetric response rate 75% (from 56% at 12 weeks), FDA confirmed potential accelerated-approval pathway. +6.2-7.0% premarket, near 52-week high.",
+      "ticker": "RLAY"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 103.03,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 94.79,
+      "target": 118.48,
+      "thesis": "Fiscal Q2 beat: revenue $22.09B +38%, cloud +80%, adjusted EPS $2.04 vs $1.89 expected; Q3 guide above consensus. +3.4-5.7% premarket.",
+      "ticker": "ORCL"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 375.69,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 345.63,
+      "target": 432.04,
+      "thesis": "Relative-strength / prior-day-high break after Monday's +3.84% close; EU member states backed Tesla Assisted Driving (supervised FSD). +2.0-2.4% premarket, call-heavy flow.",
+      "ticker": "TSLA"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 24.5,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 26.46,
+      "target": 20.83,
+      "thesis": "Fiscal Q2 revenue beat and FY27 guide raised, but GAAP net loss widened to $36.0M as opex outgrew gross profit - market selling the loss. -14.4 to -18.2% premarket.",
+      "ticker": "KMTS"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 63.39,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 68.46,
+      "target": 53.88,
+      "thesis": "Korean bank shares slumped ~7-8% overnight on yield-curve flattening / recession and loan-quality fears; ADR gap-down below 20- and 60-day averages. -7.0 to -7.2% premarket.",
+      "ticker": "WF"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 58.39,
+      "fill_date": "2026-12-15",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 63.06,
+      "target": 49.63,
+      "thesis": "Crypto complex lagging a green tape with Bitcoin ~$45,400 and below $46,000; ASST/BMNR confirm theme. -3.07% premarket.",
+      "ticker": "MSTR"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 8,
+    "total_pnl_pct": 0,
+    "total_trades": 8
+  }
+}
