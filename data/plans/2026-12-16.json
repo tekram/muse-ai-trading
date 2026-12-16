@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-16",
+ "label": "Wednesday, December 16, 2026",
+ "bias": "Cautious / defensive \u2014 a chip-led futures bounce into washed-out breadth and an elevated VIX; size for a fade until breadth confirms, and let the 7:30 AM CT retail print clear first.",
+ "health": [
+  "Tuesday: S&P 500 6,893.46 (-1.30%), Dow 47,713.51 (-1.62%, negative for 2026), Nasdaq 23,106.43 (-0.87%), Russell 2000 ~2,586 (-1.34%)",
+  "Futures: S&P +0.5-0.6%, Nasdaq-100 +1.0-1.15%, Dow flat to +0.14% \u2014 narrow, chip-led bounce",
+  "VIX closed 25.40 (+3.2%), easing to ~24.5 premarket \u2014 still elevated",
+  "10Y 4.84%, 2Y 4.67%; ~81-83% odds priced for a January Fed hike",
+  "WTI ~$76 / Brent ~$83 near four-month lows; gold ~$3,660-3,680; DXY ~105.8-106 near 21-month high",
+  "Breadth washed out: 27% above 20-day, 31% above 50-day, 37% above 200-day; A/D 642 vs 1,748; new highs vs lows 20 vs 219",
+  "Tuesday options defensive: put/call 1.02, put premium $43.0B vs call $23.1B",
+  "Today: retail sales 7:30 AM CT (consensus flat), Bowman 8:00 AM CT, flash PMIs 8:45 AM CT; Micron earnings Thursday"
+ ],
+ "longs": [
+  {
+   "ticker": "JBL",
+   "signal": "+13-17% premarket",
+   "catalyst": "FQ1 beat ($12.55B rev, $4.96 core EPS) and raised FY27 outlook to $50.4B / $22.25 on AI demand"
+  },
+  {
+   "ticker": "WOR",
+   "signal": "+16-17.5% premarket",
+   "catalyst": "Earnings beat: $0.90 EPS on $381.1M revenue vs ~$0.71 / ~$356M expected"
+  },
+  {
+   "ticker": "STM",
+   "signal": "+5.2-5.6% premarket",
+   "catalyst": "Expanded AWS partnership / multibillion-dollar laser-chip supply deal"
+  },
+  {
+   "ticker": "MU",
+   "signal": "+3.5-4.5% premarket",
+   "catalyst": "Chip rebound on Trump-Xi chip-export headline; earnings Thursday"
+  },
+  {
+   "ticker": "AMD",
+   "signal": "+3.2-4.2% premarket",
+   "catalyst": "Semiconductor bid on Trump-Xi chip cooperation report; SMH +3.1% premarket"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "PRAX",
+   "signal": "-14-15% premarket",
+   "catalyst": "FDA complete response letter rejecting relutrigine; quiet period into early 2027"
+  },
+  {
+   "ticker": "HEI",
+   "signal": "-4.6-5.2% premarket",
+   "catalyst": "Falling despite earnings beat \u2014 sell-the-news in a richly valued name"
+  },
+  {
+   "ticker": "LAES",
+   "signal": "-22-23% premarket on heavy volume",
+   "catalyst": "Momentum/liquidity unwind; no confirmed fundamental catalyst this morning"
+  }
+ ]
+}
