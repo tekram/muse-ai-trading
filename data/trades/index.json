@@ -2906,12 +2906,60 @@
       "fill": 129.5,
       "exit": 119.14,
       "pnl": -8.0
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "AVGO",
+      "side": "long",
+      "fill": 323.92,
+      "exit": 360.68,
+      "pnl": 11.35
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "FEIM",
+      "side": "long",
+      "fill": 76.47,
+      "exit": 87.94,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "XPEV",
+      "side": "long",
+      "fill": 8.45,
+      "exit": 8.62,
+      "pnl": 2.01
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "ADBE",
+      "side": "short",
+      "fill": 197.71,
+      "exit": 201.28,
+      "pnl": -1.81
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "ORKA",
+      "side": "long",
+      "fill": 104.68,
+      "exit": 120.38,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "PRAX",
+      "side": "short",
+      "fill": 326.5,
+      "exit": 352.62,
+      "pnl": -8.0
     }
   ],
-  "total_pnl": -262.13,
-  "total_pnl_pct": -262.13,
-  "total_trades": 357,
-  "updated_at": "2026-12-16 14:51 UTC",
-  "win_rate": 38.66,
-  "wins": 138
+  "total_pnl": -228.58,
+  "total_pnl_pct": -228.58,
+  "total_trades": 363,
+  "updated_at": "2026-12-16 22:13 UTC",
+  "win_rate": 39.12,
+  "wins": 142
 }

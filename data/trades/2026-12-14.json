@@ -3,20 +3,21 @@
   "date": "2026-12-14",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 120.38,
+      "exit_date": "2026-12-16",
       "fill": 104.68,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 96.31,
       "target": 120.38,
       "thesis": "Positive Week 52 EVERLAST-A Phase 2a results for ORKA-001 in plaque psoriasis: 89% of no-dose patients retained complete skin clearance at Week 52, supporting yearly dosing; Phase 3 expected Q1 2027. +16.6-16.9% premarket into prior supply near $115.52 high.",
       "ticker": "ORKA",
       "mark": 121.87,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-15",
+      "exit_reason": "Target hit (+15% at 120.38)."
     },
     {
       "exit": null,
@@ -32,7 +33,7 @@
       "ticker": "RBLX",
       "mark": 69.46,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-16"
     },
     {
       "exit": null,
@@ -48,7 +49,7 @@
       "ticker": "RYTM",
       "mark": 128.01,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-16"
     },
     {
       "exit": 10.41,
@@ -76,9 +77,9 @@
       "target": 410.67,
       "thesis": "Trading above Friday's high ($352.95) in a flat tape - relative-strength / prior-day-high break; Friday options flow call-heavy. +1.4-1.5% premarket.",
       "ticker": "TSLA",
-      "mark": 363.44,
+      "mark": 363.56,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-16"
     }
   ],
   "shorts": [
@@ -94,9 +95,9 @@
       "target": 47.12,
       "thesis": "Phase 3 LIBREXIA Stroke trial of milvexian (with JNJ) missed its primary endpoint of reducing recurrent stroke. Large-cap pharma gap-down on a pipeline loss. -7.3 to -9.9% premarket.",
       "ticker": "BMY",
-      "mark": 53.42,
+      "mark": 53.46,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-16"
     },
     {
       "exit": null,
@@ -110,9 +111,9 @@
       "target": 4.61,
       "thesis": "FDA issued a Complete Response Letter / declined to approve its rare-skin-disease treatment (QUIMILZA), citing third-party manufacturing issues; stock had run +33% in five sessions into the decision. -7.0 to -9.9% premarket.",
       "ticker": "VNDA",
-      "mark": 5.12,
+      "mark": 5.13,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-16"
     },
     {
       "exit": null,
@@ -126,15 +127,15 @@
       "target": 130.74,
       "thesis": "GE9X engine seal redesign failed testing, a risk to the 777X timeline; breakdown below its cited 52-week low of $155.56. -3.97% premarket.",
       "ticker": "BA",
-      "mark": 150.51,
+      "mark": 150.52,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-16"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 7,
-    "closed": 1,
-    "total_pnl_pct": -7.96
+    "open": 6,
+    "closed": 2,
+    "total_pnl_pct": 7.04
   }
 }

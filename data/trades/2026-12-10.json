@@ -3,36 +3,38 @@
   "date": "2026-12-10",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 360.68,
+      "exit_date": "2026-12-16",
       "fill": 323.92,
       "fill_date": "2026-12-10",
-      "pnl_pct": null,
+      "pnl_pct": 11.35,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 298.01,
       "target": 372.51,
       "thesis": "FQ4 beat on every line: revenue $35.44B (+97%), AI chip revenue $22.3B (+245%); FQ1 guide ~$38.7B, FY27 AI revenue outlook raised to $125B, $20B buyback authorized. Cleanest AI-infrastructure print of the night.",
       "ticker": "AVGO",
       "mark": 359.73,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-15",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 360.68 (range 352.065\u2013368.52, stop 298.01 / target 372.51 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 87.94,
+      "exit_date": "2026-12-16",
       "fill": 76.47,
       "fill_date": "2026-12-10",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 70.35,
       "target": 87.94,
       "thesis": "Q2 earnings report driving the gap; double-digit premarket leader on the day.",
       "ticker": "FEIM",
       "mark": 88.26,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-15",
+      "exit_reason": "Target hit (+15% at 87.94). Also day-5 max hold."
     },
     {
       "exit": 3.79,
@@ -66,38 +68,40 @@
       "exit_reason": "Stop hit \u2014 day low 3.15 <= stop 3.23."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 8.62,
+      "exit_date": "2026-12-16",
       "fill": 8.45,
       "fill_date": "2026-12-10",
-      "pnl_pct": null,
+      "pnl_pct": 2.01,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 7.77,
       "target": 9.72,
       "thesis": "EV name gapping up with the risk-on corner of the tape; no specific catalyst found in this morning's searches.",
       "ticker": "XPEV",
       "mark": 8.62,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-15",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 8.62 (range 8.52\u20138.805, stop 7.77 / target 9.72 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 201.28,
+      "exit_date": "2026-12-16",
       "fill": 197.71,
       "fill_date": "2026-12-10",
-      "pnl_pct": null,
+      "pnl_pct": -1.81,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 213.53,
       "target": 168.05,
       "thesis": "Beat the quarter (rev $6.87B, +11%; adj EPS $6.38) but guided FY27 revenue to $27.9\u201328.1B, ~$1B below consensus, with ARR growth slowing to ~3%. Breaking down on a fundamental reset.",
       "ticker": "ADBE",
       "mark": 201.32,
       "mark_as_of": "2026-12-16 14:55 CT",
-      "mark_date": "2026-12-15"
+      "mark_date": "2026-12-15",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 201.28 (range 194.8901\u2013201.85, stop 213.53 / target 168.05 untouched)."
     },
     {
       "exit": 6.5,
@@ -130,8 +134,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 4,
-    "closed": 4,
-    "total_pnl_pct": 14.0
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 40.55
   }
 }
