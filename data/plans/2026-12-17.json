@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-17",
+ "label": "Thursday, December 17, 2026",
+ "bias": "Selectively risk-on / cautious \u2014 chip-led futures strength into still-washed-out breadth, VIX ~22\u201324 and 10Y near 4.90%; trade the confirmed catalysts, respect the 7:30 AM CT data and 8:00 AM CT Lutnick headline risk, and do not chase extension into Micron's print tonight.",
+ "health": [
+  "Wednesday: S&P 500 6,974.08 (+1.17%), Dow 47,916.42 (+0.43%), Nasdaq 23,448.50 (+1.48%), Russell 2000 2,606.77 (+0.82%); SOX +~6%",
+  "Futures: S&P +1.2-1.3% (~7,120), Nasdaq-100 +1.8-1.9% (~27,030), Dow +0.5-0.7%, Russell +0.5-0.8% \u2014 chip-led day two",
+  "VIX closed 23.77 (-6.4%), marked ~21.9 early \u2014 easing but still elevated",
+  "10Y 4.89-4.90%, 2Y 4.71%, 30Y 5.29-5.30%; ~80-86% odds priced for a January Fed hike",
+  "WTI ~$78.9-79.9 / Brent ~$86.7-88.0 on tanker attacks; gold ~$3,660-3,680; DXY ~106.5 near 21-month high",
+  "Breadth washed out: S&P 21.9% above 20-day, 29.2% above 50-day, 44.9% above 200-day; market-wide A/D 2,596 vs 2,536, new highs vs lows 34 vs 604",
+  "Wednesday options chased chips: net call premium MU +$81.8M, NVDA +$55.7M, AMD +$45.4M; MSFT/TSLA net bearish",
+  "Today: BoE 6:00 AM CT, ECB 7:15 AM CT, jobless claims/Philly Fed 7:30 AM CT, Lutnick testimony 8:00 AM CT; Micron and Nike after close"
+ ],
+ "longs": [
+  {
+   "ticker": "MRNA",
+   "signal": "+25-30% premarket",
+   "catalyst": "Phase 2 intismeran + Keytruda bladder-cancer trial met interim DFS bar; MRK +4-5% (no efficacy numbers released)"
+  },
+  {
+   "ticker": "NVDA",
+   "signal": "+4.8-5.1% premarket, most active",
+   "catalyst": "Anthropic reportedly arranging ~$17B financing to buy Nvidia chips; Asian chip rally (Lutnick hearing 8:00 AM CT)"
+  },
+  {
+   "ticker": "ACN",
+   "signal": "+4.9-6.8% premarket",
+   "catalyst": "FQ1 beat: $4.06 EPS / ~$19.4B revenue vs ~$3.94 / ~$19.35B expected"
+  },
+  {
+   "ticker": "KMX",
+   "signal": "+4.2-7.5% premarket",
+   "catalyst": "Q3 blowout: adjusted EPS $0.76 vs ~$0.40-0.44, revenue $6.68B +15.3% y/y, units +13.4%"
+  },
+  {
+   "ticker": "MU",
+   "signal": "+2.7-2.8% premarket after +7.9% Wed",
+   "catalyst": "Apple $8.5B memory deal tailwind; earnings after today's close (~$38.3-38.5 EPS expected)"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "MLKN",
+   "signal": "-18.4% premarket",
+   "catalyst": "Q2 miss ($0.43 vs $0.46, $940M vs ~$987M) and cut FY27 guidance to $1.65-1.85 vs ~$2.00"
+  },
+  {
+   "ticker": "LEN",
+   "signal": "-6.2-7.7% premarket",
+   "catalyst": "FQ4 miss: $0.79 EPS vs ~$1.44, $7.65B vs ~$8.74B revenue, orders -20% y/y"
+  },
+  {
+   "ticker": "TKO",
+   "signal": "-6.1% premarket",
+   "catalyst": "Large-cap decliner with no confirmed fundamental catalyst this morning \u2014 avoid long"
+  }
+ ]
+}
