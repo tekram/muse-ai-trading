@@ -1,0 +1,118 @@
+{
+  "brief": "premarket brief 2026-12-17 07:13 CT",
+  "date": "2026-12-17",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 262.2,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 241.22,
+      "target": 301.53,
+      "thesis": "Merck/Moderna Phase 2 INTerpath-005 intismeran + Keytruda in resected high-risk muscle-invasive bladder cancer met interim disease-free-survival bar to support program expansion. +25-30% premarket, gap clears prior 52-week peak; extension/fade risk extreme.",
+      "ticker": "MRNA"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 130.41,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 119.98,
+      "target": 149.97,
+      "thesis": "Anthropic reportedly arranging ~$17B financing to buy Nvidia chips, plus Asian chip rally extending Wednesday's SOX +~6%. +4.8-5.1% premarket; Lutnick 8:00 AM CT testimony is binary headline overlay.",
+      "ticker": "NVDA"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 227.11,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 208.94,
+      "target": 261.18,
+      "thesis": "FQ1 beat: EPS $4.06 vs ~$3.94-3.95 expected, revenue ~$19.4B vs ~$19.35B; FY27 EPS guide low end below consensus is the caveat. +4.9-6.8% premarket.",
+      "ticker": "ACN"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 53.0,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 48.76,
+      "target": 60.95,
+      "thesis": "Fiscal Q3 adjusted EPS $0.76 vs ~$0.40-0.44 consensus, revenue $6.68B (+15.3% y/y), combined units +13.4%. +4.2-7.5% premarket, base-breakout attempt.",
+      "ticker": "KMX"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 816.65,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 751.32,
+      "target": 939.15,
+      "thesis": "Apple $8.5B memory deal / chip-export tailwind, +2.7-2.8% premarket after +7.9% Wednesday. Earnings after today's close, options pricing ~+-8.4-9.8%; event risk, not a clean swing.",
+      "ticker": "MU"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 14.15,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 15.28,
+      "target": 12.03,
+      "thesis": "Q2 EPS $0.43 vs $0.46 expected, revenue $940.1M vs ~$986.6M; cut FY27 adjusted EPS guidance to $1.65-1.85 vs ~$2.00 estimate. -18.4% premarket guidance-cut gap-down.",
+      "ticker": "MLKN"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 64.66,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 69.83,
+      "target": 54.96,
+      "thesis": "FQ4 EPS $0.79 vs ~$1.43-1.44 consensus, revenue $7.65B vs ~$8.74B (-18% y/y), new orders down ~20% y/y. -6.2-7.7% premarket, rate-sensitive housing drag.",
+      "ticker": "LEN"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 217.81,
+      "fill_date": "2026-12-17",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 235.23,
+      "target": 185.14,
+      "thesis": "-6.1% premarket among largest large-cap decliners, no confirmed fundamental catalyst in morning sources. Avoid-long / momentum unwind until catalyst verified.",
+      "ticker": "TKO"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 8,
+    "total_pnl_pct": 0,
+    "total_trades": 8
+  }
+}
