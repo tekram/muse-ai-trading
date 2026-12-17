@@ -2955,12 +2955,76 @@
       "fill": 326.5,
       "exit": 352.62,
       "pnl": -8.0
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "UAL",
+      "side": "long",
+      "fill": 107.27,
+      "exit": 105.2,
+      "pnl": -1.93
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "ABNB",
+      "side": "long",
+      "fill": 189.11,
+      "exit": 182.45,
+      "pnl": -3.52
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "MU",
+      "side": "long",
+      "fill": 727.78,
+      "exit": 836.95,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "GME",
+      "side": "short",
+      "fill": 21.67,
+      "exit": 21.23,
+      "pnl": 2.03
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "DELL",
+      "side": "short",
+      "fill": 302.23,
+      "exit": 326.41,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "RLAY",
+      "side": "long",
+      "fill": 21.5,
+      "exit": 24.73,
+      "pnl": 15.02
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "ORCL",
+      "side": "long",
+      "fill": 103.03,
+      "exit": 118.48,
+      "pnl": 15.0
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MRNA",
+      "side": "long",
+      "fill": 262.2,
+      "exit": 241.22,
+      "pnl": -8.0
     }
   ],
-  "total_pnl": -228.58,
-  "total_pnl_pct": -228.58,
-  "total_trades": 363,
-  "updated_at": "2026-12-17 14:52 UTC",
-  "win_rate": 39.12,
-  "wins": 142
+  "total_pnl": -202.98,
+  "total_pnl_pct": -202.98,
+  "total_trades": 371,
+  "updated_at": "2026-12-17 22:18 UTC",
+  "win_rate": 39.35,
+  "wins": 146
 }

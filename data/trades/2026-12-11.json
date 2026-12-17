@@ -3,36 +3,38 @@
   "date": "2026-12-11",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 105.2,
+      "exit_date": "2026-12-17",
       "fill": 107.27,
       "fill_date": "2026-12-11",
-      "pnl_pct": null,
+      "pnl_pct": -1.93,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 98.69,
       "target": 123.36,
       "thesis": "Airlines rallying as crude plunges ~6% on Iran de-escalation (fuel-cost tailwind); whole travel complex leading the morning. +4.97% premarket.",
       "ticker": "UAL",
       "mark": 105.24,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 105.2 (range 103.72\u2013105.4499, stop 98.69 / target 123.36 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 182.45,
+      "exit_date": "2026-12-17",
       "fill": 189.11,
       "fill_date": "2026-12-11",
-      "pnl_pct": null,
+      "pnl_pct": -3.52,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 173.98,
       "target": 217.48,
       "thesis": "JPMorgan upgraded to overweight from neutral; travel + upgrade catalyst into a tape where travel is already leading. +~4% premarket.",
       "ticker": "ABNB",
       "mark": 182.43,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 182.45 (range 180.675\u2013183.86, stop 173.98 / target 217.48 untouched)."
     },
     {
       "exit": 314.16,
@@ -63,38 +65,40 @@
       "exit_reason": "Target hit (+15% at 3.06)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 836.95,
+      "exit_date": "2026-12-17",
       "fill": 727.78,
       "fill_date": "2026-12-11",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 669.56,
       "target": 836.95,
       "thesis": "Chip rebound after Thursday's AI selloff (MU was among the hardest-hit flows); neocloud names also bouncing. +2.5-3.5% premarket.",
       "ticker": "MU",
       "mark": 862.47,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Target hit (+15% at 836.95). Also day-5 max hold."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 21.23,
+      "exit_date": "2026-12-17",
       "fill": 21.67,
       "fill_date": "2026-12-11",
-      "pnl_pct": null,
+      "pnl_pct": 2.03,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 23.4,
       "target": 18.42,
       "thesis": "Filed to sell up to 600M new shares - more than doubling the share count - to fund its non-binding eBay acquisition proposal. Massive dilution overhang. -14 to -15% premarket.",
       "ticker": "GME",
       "mark": 21.25,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 21.23 (range 20.78\u201321.675, stop 23.4 / target 18.42 untouched)."
     },
     {
       "exit": 65.65,
@@ -111,26 +115,27 @@
       "exit_reason": "Target hit (+15% at 65.65)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 326.41,
+      "exit_date": "2026-12-17",
       "fill": 302.23,
       "fill_date": "2026-12-11",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 326.41,
       "target": 256.9,
       "thesis": "Extending Thursday's -6.79% drop on neocloud spending cuts, a lower Bloomberg Intelligence spending forecast, and Nvidia's funding warning. -5 to -8.5% premarket.",
       "ticker": "DELL",
       "mark": 349.69,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Stop hit \u2014 day high 351.5799 >= stop 326.41. Also day-5 max hold."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": 22.03
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 25.61
   }
 }

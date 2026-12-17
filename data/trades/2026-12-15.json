@@ -28,41 +28,43 @@
       "target": 379.85,
       "thesis": "Signed a seven-year, >$8.6B agreement with an unnamed US AI company (largest contract ever) and raised Q4 revenue guidance to $875-876M. +5.8-7.2% premarket.",
       "ticker": "NET",
-      "mark": 366.23,
+      "mark": 366.05,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-17"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 24.73,
+      "exit_date": "2026-12-17",
       "fill": 21.5,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": 15.02,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 19.78,
       "target": 24.73,
       "thesis": "Updated Phase 2 ReInspire data for zovegalisib: volumetric response rate 75% (from 56% at 12 weeks), FDA confirmed potential accelerated-approval pathway. +6.2-7.0% premarket, near 52-week high.",
       "ticker": "RLAY",
       "mark": 24.5,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Target hit (+15% at 24.73)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 118.48,
+      "exit_date": "2026-12-17",
       "fill": 103.03,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 94.79,
       "target": 118.48,
       "thesis": "Fiscal Q2 beat: revenue $22.09B +38%, cloud +80%, adjusted EPS $2.04 vs $1.89 expected; Q3 guide above consensus. +3.4-5.7% premarket.",
       "ticker": "ORCL",
       "mark": 120.08,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-16",
+      "exit_reason": "Target hit (+15% at 118.48)."
     },
     {
       "exit": null,
@@ -76,9 +78,9 @@
       "target": 432.04,
       "thesis": "Relative-strength / prior-day-high break after Monday's +3.84% close; EU member states backed Tesla Assisted Driving (supervised FSD). +2.0-2.4% premarket, call-heavy flow.",
       "ticker": "TSLA",
-      "mark": 376.1,
+      "mark": 376.03,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-17"
     }
   ],
   "shorts": [
@@ -94,9 +96,9 @@
       "target": 20.83,
       "thesis": "Fiscal Q2 revenue beat and FY27 guide raised, but GAAP net loss widened to $36.0M as opex outgrew gross profit - market selling the loss. -14.4 to -18.2% premarket.",
       "ticker": "KMTS",
-      "mark": 23.38,
+      "mark": 23.375,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-17"
     },
     {
       "exit": null,
@@ -110,9 +112,9 @@
       "target": 53.88,
       "thesis": "Korean bank shares slumped ~7-8% overnight on yield-curve flattening / recession and loan-quality fears; ADR gap-down below 20- and 60-day averages. -7.0 to -7.2% premarket.",
       "ticker": "WF",
-      "mark": 65.34,
+      "mark": 65.29,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-17"
     },
     {
       "exit": null,
@@ -126,15 +128,15 @@
       "target": 49.63,
       "thesis": "Crypto complex lagging a green tape with Bitcoin ~$45,400 and below $46,000; ASST/BMNR confirm theme. -3.07% premarket.",
       "ticker": "MSTR",
-      "mark": 58.78,
+      "mark": 58.8,
       "mark_as_of": "2026-12-17 14:55 CT",
-      "mark_date": "2026-12-16"
+      "mark_date": "2026-12-17"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 7,
-    "closed": 1,
-    "total_pnl_pct": -8.0
+    "open": 5,
+    "closed": 3,
+    "total_pnl_pct": 22.02
   }
 }
