@@ -76,6 +76,15 @@
       "price": 3.41
     },
     {
+      "ticker": "FDN",
+      "name": "Internet",
+      "group": "subsector",
+      "weekly": -1.17,
+      "daily": 1.42,
+      "intraday": 0.68,
+      "price": 265.44
+    },
+    {
       "ticker": "BOTZ",
       "name": "Robotics & AI",
       "group": "subsector",
@@ -229,15 +238,6 @@
       "price": 176.35
     },
     {
-      "ticker": "BETZ",
-      "name": "Sports Betting & Gaming",
-      "group": "subsector",
-      "weekly": -4.06,
-      "daily": -0.16,
-      "intraday": 0.68,
-      "price": 15.48
-    },
-    {
       "ticker": "PEJ",
       "name": "Leisure & Entertainment",
       "group": "subsector",
@@ -245,6 +245,15 @@
       "daily": -0.87,
       "intraday": -0.39,
       "price": 66.88
+    },
+    {
+      "ticker": "BETZ",
+      "name": "Sports Betting & Gaming",
+      "group": "subsector",
+      "weekly": -4.35,
+      "daily": -0.47,
+      "intraday": 0.37,
+      "price": 15.44
     },
     {
       "ticker": "IWM",
