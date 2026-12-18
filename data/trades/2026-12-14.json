@@ -20,36 +20,38 @@
       "exit_reason": "Target hit (+15% at 120.38)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 71.85,
+      "exit_date": "2026-12-18",
       "fill": 73.53,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": -2.28,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 67.65,
       "target": 84.56,
       "thesis": "JPMorgan and Piper Sandler both upgraded to overweight from neutral Friday, raising targets to $80 and $86 on a 2027 bookings rebound and AI game creation. +3.8-4.2% premarket, prior-day-high break.",
       "ticker": "RBLX",
       "mark": 71.86,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 71.85 (range 70.4001\u201372.83, stop 67.65 / target 84.56 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 127.55,
+      "exit_date": "2026-12-18",
       "fill": 129.0,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": -1.12,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 118.68,
       "target": 148.35,
       "thesis": "FT/WSJ report AstraZeneca is nearing a ~$10-10.5B acquisition at ~$130/share plus a contingent value right; deal could be announced this week. Unconfirmed. +3.5% premarket.",
       "ticker": "RYTM",
       "mark": 127.56,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 127.55 (range 127.41\u2013128.1093, stop 118.68 / target 148.35 untouched)."
     },
     {
       "exit": 10.41,
@@ -66,76 +68,80 @@
       "exit_reason": "Stop hit \u2014 day low 9.9 <= stop 10.41."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 393.33,
+      "exit_date": "2026-12-18",
       "fill": 357.1,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": 10.15,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 328.53,
       "target": 410.67,
       "thesis": "Trading above Friday's high ($352.95) in a flat tape - relative-strength / prior-day-high break; Friday options flow call-heavy. +1.4-1.5% premarket.",
       "ticker": "TSLA",
       "mark": 393.42,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 393.33 (range 374.591\u2013393.82, stop 328.53 / target 410.67 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 54.98,
+      "exit_date": "2026-12-18",
       "fill": 55.44,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": 0.83,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 59.88,
       "target": 47.12,
       "thesis": "Phase 3 LIBREXIA Stroke trial of milvexian (with JNJ) missed its primary endpoint of reducing recurrent stroke. Large-cap pharma gap-down on a pipeline loss. -7.3 to -9.9% premarket.",
       "ticker": "BMY",
       "mark": 55.0,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 54.98 (range 53.8494\u201355.18, stop 59.88 / target 47.12 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 5.18,
+      "exit_date": "2026-12-18",
       "fill": 5.42,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": 4.43,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 5.85,
       "target": 4.61,
       "thesis": "FDA issued a Complete Response Letter / declined to approve its rare-skin-disease treatment (QUIMILZA), citing third-party manufacturing issues; stock had run +33% in five sessions into the decision. -7.0 to -9.9% premarket.",
       "ticker": "VNDA",
       "mark": 5.17,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 5.18 (range 4.955\u20135.18, stop 5.85 / target 4.61 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 156.34,
+      "exit_date": "2026-12-18",
       "fill": 153.81,
       "fill_date": "2026-12-14",
-      "pnl_pct": null,
+      "pnl_pct": -1.64,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 166.11,
       "target": 130.74,
       "thesis": "GE9X engine seal redesign failed testing, a risk to the 777X timeline; breakdown below its cited 52-week low of $155.56. -3.97% premarket.",
       "ticker": "BA",
       "mark": 156.34,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 156.34 (range 151.66\u2013156.84, stop 166.11 / target 130.74 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 6,
-    "closed": 2,
-    "total_pnl_pct": 7.04
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 17.41
   }
 }

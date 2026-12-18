@@ -23,7 +23,7 @@
       "exit_date": null,
       "fill": 130.41,
       "fill_date": "2026-12-17",
-      "mark": 141.23,
+      "mark": 141.22,
       "mark_as_of": "2026-12-18 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -32,14 +32,14 @@
       "target": 149.97,
       "thesis": "Anthropic reportedly arranging ~$17B financing to buy Nvidia chips, plus Asian chip rally extending Wednesday's SOX +~6%. +4.8-5.1% premarket; Lutnick 8:00 AM CT testimony is binary headline overlay.",
       "ticker": "NVDA",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 227.11,
       "fill_date": "2026-12-17",
-      "mark": 222.01,
+      "mark": 222.15,
       "mark_as_of": "2026-12-18 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -48,30 +48,31 @@
       "target": 261.18,
       "thesis": "FQ1 beat: EPS $4.06 vs ~$3.94-3.95 expected, revenue ~$19.4B vs ~$19.35B; FY27 EPS guide low end below consensus is the caveat. +4.9-6.8% premarket.",
       "ticker": "ACN",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 60.95,
+      "exit_date": "2026-12-18",
       "fill": 53.0,
       "fill_date": "2026-12-17",
       "mark": 60.26,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 48.76,
       "target": 60.95,
       "thesis": "Fiscal Q3 adjusted EPS $0.76 vs ~$0.40-0.44 consensus, revenue $6.68B (+15.3% y/y), combined units +13.4%. +4.2-7.5% premarket, base-breakout attempt.",
       "ticker": "KMX",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Target hit (+15% at 60.95)."
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 816.65,
       "fill_date": "2026-12-17",
-      "mark": 806.48,
+      "mark": 806.37,
       "mark_as_of": "2026-12-18 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -80,7 +81,7 @@
       "target": 939.15,
       "thesis": "Apple $8.5B memory deal / chip-export tailwind, +2.7-2.8% premarket after +7.9% Wednesday. Earnings after today's close, options pricing ~+-8.4-9.8%; event risk, not a clean swing.",
       "ticker": "MU",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     }
   ],
   "shorts": [
@@ -89,7 +90,7 @@
       "exit_date": null,
       "fill": 14.15,
       "fill_date": "2026-12-17",
-      "mark": 12.79,
+      "mark": 12.81,
       "mark_as_of": "2026-12-18 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -98,14 +99,14 @@
       "target": 12.03,
       "thesis": "Q2 EPS $0.43 vs $0.46 expected, revenue $940.1M vs ~$986.6M; cut FY27 adjusted EPS guidance to $1.65-1.85 vs ~$2.00 estimate. -18.4% premarket guidance-cut gap-down.",
       "ticker": "MLKN",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 64.66,
       "fill_date": "2026-12-17",
-      "mark": 64.03,
+      "mark": 64.02,
       "mark_as_of": "2026-12-18 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -114,14 +115,14 @@
       "target": 54.96,
       "thesis": "FQ4 EPS $0.79 vs ~$1.43-1.44 consensus, revenue $7.65B vs ~$8.74B (-18% y/y), new orders down ~20% y/y. -6.2-7.7% premarket, rate-sensitive housing drag.",
       "ticker": "LEN",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 217.81,
       "fill_date": "2026-12-17",
-      "mark": 212.89,
+      "mark": 212.88,
       "mark_as_of": "2026-12-18 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -130,13 +131,13 @@
       "target": 185.14,
       "thesis": "-6.1% premarket among largest large-cap decliners, no confirmed fundamental catalyst in morning sources. Avoid-long / momentum unwind until catalyst verified.",
       "ticker": "TKO",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 7,
-    "closed": 1,
-    "total_pnl_pct": -8.0
+    "open": 6,
+    "closed": 2,
+    "total_pnl_pct": 7.0
   }
 }

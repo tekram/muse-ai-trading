@@ -17,20 +17,21 @@
       "exit_reason": "Stop hit \u2014 day low 118.1 <= stop 119.14."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 379.85,
+      "exit_date": "2026-12-18",
       "fill": 330.3,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": 15.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 303.88,
       "target": 379.85,
       "thesis": "Signed a seven-year, >$8.6B agreement with an unnamed US AI company (largest contract ever) and raised Q4 revenue guidance to $875-876M. +5.8-7.2% premarket.",
       "ticker": "NET",
       "mark": 374.76,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-17",
+      "exit_reason": "Target hit (+15% at 379.85)."
     },
     {
       "exit": 24.73,
@@ -78,9 +79,9 @@
       "target": 432.04,
       "thesis": "Relative-strength / prior-day-high break after Monday's +3.84% close; EU member states backed Tesla Assisted Driving (supervised FSD). +2.0-2.4% premarket, call-heavy flow.",
       "ticker": "TSLA",
-      "mark": 393.42,
+      "mark": 393.33,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     }
   ],
   "shorts": [
@@ -96,9 +97,9 @@
       "target": 20.83,
       "thesis": "Fiscal Q2 revenue beat and FY27 guide raised, but GAAP net loss widened to $36.0M as opex outgrew gross profit - market selling the loss. -14.4 to -18.2% premarket.",
       "ticker": "KMTS",
-      "mark": 23.47,
+      "mark": 23.56,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     },
     {
       "exit": null,
@@ -112,9 +113,9 @@
       "target": 53.88,
       "thesis": "Korean bank shares slumped ~7-8% overnight on yield-curve flattening / recession and loan-quality fears; ADR gap-down below 20- and 60-day averages. -7.0 to -7.2% premarket.",
       "ticker": "WF",
-      "mark": 65.1,
+      "mark": 65.07,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     },
     {
       "exit": null,
@@ -128,15 +129,15 @@
       "target": 49.63,
       "thesis": "Crypto complex lagging a green tape with Bitcoin ~$45,400 and below $46,000; ASST/BMNR confirm theme. -3.07% premarket.",
       "ticker": "MSTR",
-      "mark": 59.12,
+      "mark": 59.15,
       "mark_as_of": "2026-12-18 14:55 CT",
-      "mark_date": "2026-12-17"
+      "mark_date": "2026-12-18"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": 22.02
+    "open": 4,
+    "closed": 4,
+    "total_pnl_pct": 37.02
   }
 }
