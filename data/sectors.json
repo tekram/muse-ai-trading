@@ -277,10 +277,10 @@
       "ticker": "BETZ",
       "name": "Sports Betting & Gaming",
       "group": "subsector",
-      "weekly": 0.67,
-      "daily": 0.8,
-      "intraday": 0.5,
-      "price": 15.83
+      "weekly": 0.42,
+      "daily": 0.54,
+      "intraday": 0.25,
+      "price": 15.79
     },
     {
       "ticker": "COPX",
@@ -335,15 +335,6 @@
       "daily": 0.12,
       "intraday": 0.16,
       "price": 57.02
-    },
-    {
-      "ticker": "IYT",
-      "name": "Transportation",
-      "group": "subsector",
-      "weekly": -1.59,
-      "daily": 1.04,
-      "intraday": 0.6,
-      "price": 78.37
     },
     {
       "ticker": "IBIT",
