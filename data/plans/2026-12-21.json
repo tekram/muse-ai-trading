@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-21",
+ "label": "Monday, December 21, 2026",
+ "bias": "Cautiously risk-on \u2014 momentum and breadth are improving into a holiday-shortened week, but a 10-year at 5%, $90+ Brent, and Wednesday PCE cap position size.",
+ "health": [
+  "Friday: S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Dow 49,574.63 (+1.23%), Russell 2000 2,687.17 (+0.72%)",
+  "Futures: S&P +0.41%, Nasdaq 100 +0.65%, Dow +0.12% \u2014 fourth straight gain in view, chips/megacaps leading",
+  "VIX 17.39 Friday (-14.67%), ~17.4-17.6 this morning",
+  "10-year yield ~4.98-5.00%, 30-year ~5.38-5.40%; ~83% odds of January Fed hike priced",
+  "Brent ~$90.50-90.77, WTI ~$81.19-81.74 on Middle East tanker attacks; gold ~$3,655-3,675; DXY ~106.2-106.4",
+  "Breadth (S&P, Fri): ~42-43% >20d, ~43-47% >50d, ~52-53% >200d; A/D ~4.2, highs/lows 13/5 \u2014 broad Friday, trend still repairing",
+  "No major US data/Fed speakers today; Wednesday PCE + Q3 GDP + durable goods is the week's test",
+  "Nasdaq-100 reconstitution effective today: ANT, GM, HLT, KMB, MDLN join; CRWV exits"
+ ],
+ "longs": [
+  {
+   "ticker": "XE",
+   "signal": "+14-15% premarket",
+   "catalyst": "X-energy/Vistra/Amazon 12-unit, up-to-960 MW SMR study at Beaver Valley, co-funded by Amazon"
+  },
+  {
+   "ticker": "VST",
+   "signal": "+5.6-6.2% premarket",
+   "catalyst": "20-year Amazon PPA for ~1,872 MW from Beaver Valley nuclear plus SMR study"
+  },
+  {
+   "ticker": "MLYS",
+   "signal": "+18-20% early premarket, fading toward +6-7%",
+   "catalyst": "FDA approved Lohypto (lorundrostat) for uncontrolled hypertension; launch expected early Jan 2027"
+  },
+  {
+   "ticker": "CSBR",
+   "signal": "+55-83% premarket across snapshots",
+   "catalyst": "Corellia AI licenses preclinical ADC to Ipsen, up to $880M plus royalties, upfront undisclosed"
+  },
+  {
+   "ticker": "GOOGL",
+   "signal": "+3.6-3.9% premarket",
+   "catalyst": "Gemini Helium lower-cost coding model launch; reported $395.9M Army cloud extension"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "ACEL",
+   "signal": "-15.3% premarket",
+   "catalyst": "No verified catalyst found in morning searches; unexplained gap down \u2014 avoid until confirmed"
+  },
+  {
+   "ticker": "ANT",
+   "signal": "-1.8 to -2.5% premarket",
+   "catalyst": "Sell-the-news on Nasdaq-100 inclusion after six-session run and +12-13% Friday"
+  },
+  {
+   "ticker": "CLYM",
+   "signal": "-7.0% premarket",
+   "catalyst": "No verified catalyst found; gap down after Friday fade from intraday high"
+  }
+ ]
+}
