@@ -6,7 +6,7 @@
       "ticker": "XE",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 10.38,
+      "mark": 10.39,
       "mark_as_of": "2026-12-21 14:55 CT",
       "fill": 10.57,
       "stop": 9.72,
@@ -15,13 +15,14 @@
       "exit": null,
       "exit_date": null,
       "pnl_pct": null,
-      "thesis": "X-energy / Vistra / Amazon agreement to study a 12-unit, up-to-960 MW Xe-100 small modular reactor project at Beaver Valley, co-funded by Amazon. +14-15% premarket clean gap on nuclear/AI-power theme."
+      "thesis": "X-energy / Vistra / Amazon agreement to study a 12-unit, up-to-960 MW Xe-100 small modular reactor project at Beaver Valley, co-funded by Amazon. +14-15% premarket clean gap on nuclear/AI-power theme.",
+      "mark_date": "2026-12-21"
     },
     {
       "ticker": "VST",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 148.88,
+      "mark": 148.9,
       "mark_as_of": "2026-12-21 14:55 CT",
       "fill": 146.49,
       "stop": 134.77,
@@ -30,7 +31,8 @@
       "exit": null,
       "exit_date": null,
       "pnl_pct": null,
-      "thesis": "20-year PPA to supply Amazon ~1,872 MW from Beaver Valley nuclear, plus the SMR study. +5.6-6.2% premarket, large-cap leader of power theme gapping toward late-October resistance."
+      "thesis": "20-year PPA to supply Amazon ~1,872 MW from Beaver Valley nuclear, plus the SMR study. +5.6-6.2% premarket, large-cap leader of power theme gapping toward late-October resistance.",
+      "mark_date": "2026-12-21"
     },
     {
       "ticker": "MLYS",
@@ -41,11 +43,12 @@
       "fill": 14.35,
       "stop": 13.2,
       "target": 16.5,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
-      "thesis": "FDA approved Lohypto (lorundrostat) 25/50 mg for hypertension not adequately controlled on other drugs; US launch expected early January 2027. +18-20% early premarket binary-event gap, faded off highs."
+      "status": "closed",
+      "exit": 13.2,
+      "exit_date": "2026-12-21",
+      "pnl_pct": -8.01,
+      "thesis": "FDA approved Lohypto (lorundrostat) 25/50 mg for hypertension not adequately controlled on other drugs; US launch expected early January 2027. +18-20% early premarket binary-event gap, faded off highs.",
+      "exit_reason": "Stop hit \u2014 day low 12.41 <= stop 13.2."
     },
     {
       "ticker": "CSBR",
@@ -56,17 +59,18 @@
       "fill": 12.16,
       "stop": 11.19,
       "target": 13.98,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
-      "thesis": "Corellia AI exclusive worldwide license to Ipsen for a preclinical ADC, up to $880M in upfront/milestones plus royalties. +55-83% premarket extreme gap vs ~$94-96M market cap; momentum/liquidity name only."
+      "status": "closed",
+      "exit": 13.98,
+      "exit_date": "2026-12-21",
+      "pnl_pct": 14.97,
+      "thesis": "Corellia AI exclusive worldwide license to Ipsen for a preclinical ADC, up to $880M in upfront/milestones plus royalties. +55-83% premarket extreme gap vs ~$94-96M market cap; momentum/liquidity name only.",
+      "exit_reason": "Target hit (+15% at 13.98)."
     },
     {
       "ticker": "GOOGL",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 290.11,
+      "mark": 290.16,
       "mark_as_of": "2026-12-21 14:55 CT",
       "fill": 294.53,
       "stop": 270.97,
@@ -75,7 +79,8 @@
       "exit": null,
       "exit_date": null,
       "pnl_pct": null,
-      "thesis": "Gemini Helium lower-cost coding model launch Friday, plus reported $395.9M US Army cloud contract extension. +3.6-3.9% premarket megacap leadership confirming futures bid."
+      "thesis": "Gemini Helium lower-cost coding model launch Friday, plus reported $395.9M US Army cloud contract extension. +3.6-3.9% premarket megacap leadership confirming futures bid.",
+      "mark_date": "2026-12-21"
     }
   ],
   "shorts": [
@@ -83,7 +88,7 @@
       "ticker": "ACEL",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 13.1,
+      "mark": 13.09,
       "mark_as_of": "2026-12-21 14:55 CT",
       "fill": 13.2,
       "stop": 14.26,
@@ -92,13 +97,14 @@
       "exit": null,
       "exit_date": null,
       "pnl_pct": null,
-      "thesis": "No verified company catalyst found; -15.3% premarket unexplained gap down through Friday's range is an avoid until a reason is confirmed."
+      "thesis": "No verified company catalyst found; -15.3% premarket unexplained gap down through Friday's range is an avoid until a reason is confirmed.",
+      "mark_date": "2026-12-21"
     },
     {
       "ticker": "ANT",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 148.3,
+      "mark": 148.5,
       "mark_as_of": "2026-12-21 14:55 CT",
       "fill": 150.56,
       "stop": 162.6,
@@ -107,13 +113,14 @@
       "exit": null,
       "exit_date": null,
       "pnl_pct": null,
-      "thesis": "Sell-the-news on Nasdaq-100 inclusion taking effect today after six-session run and +12-13% Friday to post-IPO high. -1.8 to -2.5% premarket on heavy volume = relative weakness."
+      "thesis": "Sell-the-news on Nasdaq-100 inclusion taking effect today after six-session run and +12-13% Friday to post-IPO high. -1.8 to -2.5% premarket on heavy volume = relative weakness.",
+      "mark_date": "2026-12-21"
     },
     {
       "ticker": "CLYM",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 12.28,
+      "mark": 12.24,
       "mark_as_of": "2026-12-21 14:55 CT",
       "fill": 12.09,
       "stop": 13.06,
@@ -122,13 +129,14 @@
       "exit": null,
       "exit_date": null,
       "pnl_pct": null,
-      "thesis": "No verified catalyst found; -7.0% premarket gap down after Friday's fade from $13.06 intraday high \u2014 avoid/short-side only with confirmation."
+      "thesis": "No verified catalyst found; -7.0% premarket gap down after Friday's fade from $13.06 intraday high \u2014 avoid/short-side only with confirmation.",
+      "mark_date": "2026-12-21"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 8,
-    "closed": 0,
-    "total_pnl_pct": 0
+    "open": 6,
+    "closed": 2,
+    "total_pnl_pct": 6.96
   }
 }

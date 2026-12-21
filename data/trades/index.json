@@ -3117,12 +3117,60 @@
       "fill": 21.28,
       "exit": 22.98,
       "pnl": -7.99
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "TSLA",
+      "side": "long",
+      "fill": 375.69,
+      "exit": 391.54,
+      "pnl": 4.22
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "KMTS",
+      "side": "short",
+      "fill": 24.5,
+      "exit": 23.06,
+      "pnl": 5.88
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "WF",
+      "side": "short",
+      "fill": 63.39,
+      "exit": 66.18,
+      "pnl": -4.4
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "MSTR",
+      "side": "short",
+      "fill": 58.39,
+      "exit": 57.98,
+      "pnl": 0.7
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "MLYS",
+      "side": "long",
+      "fill": 14.35,
+      "exit": 13.2,
+      "pnl": -8.01
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "CSBR",
+      "side": "long",
+      "fill": 12.16,
+      "exit": 13.98,
+      "pnl": 14.97
     }
   ],
-  "total_pnl": -171.51,
-  "total_pnl_pct": -171.51,
-  "total_trades": 383,
-  "updated_at": "2026-12-21 14:51 UTC",
-  "win_rate": 39.69,
-  "wins": 152
+  "total_pnl": -158.15,
+  "total_pnl_pct": -158.15,
+  "total_trades": 389,
+  "updated_at": "2026-12-21 22:14 UTC",
+  "win_rate": 40.1,
+  "wins": 156
 }

@@ -68,76 +68,80 @@
       "exit_reason": "Target hit (+15% at 118.48)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 391.54,
+      "exit_date": "2026-12-21",
       "fill": 375.69,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": 4.22,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 345.63,
       "target": 432.04,
       "thesis": "Relative-strength / prior-day-high break after Monday's +3.84% close; EU member states backed Tesla Assisted Driving (supervised FSD). +2.0-2.4% premarket, call-heavy flow.",
       "ticker": "TSLA",
       "mark": 391.4,
       "mark_as_of": "2026-12-21 14:55 CT",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-18",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 391.54 (range 391.31\u2013406.2, stop 345.63 / target 432.04 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 23.06,
+      "exit_date": "2026-12-21",
       "fill": 24.5,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": 5.88,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 26.46,
       "target": 20.83,
       "thesis": "Fiscal Q2 revenue beat and FY27 guide raised, but GAAP net loss widened to $36.0M as opex outgrew gross profit - market selling the loss. -14.4 to -18.2% premarket.",
       "ticker": "KMTS",
       "mark": 23.02,
       "mark_as_of": "2026-12-21 14:55 CT",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-18",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 23.06 (range 22.56\u201324.2245, stop 26.46 / target 20.83 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 66.18,
+      "exit_date": "2026-12-21",
       "fill": 63.39,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": -4.4,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 68.46,
       "target": 53.88,
       "thesis": "Korean bank shares slumped ~7-8% overnight on yield-curve flattening / recession and loan-quality fears; ADR gap-down below 20- and 60-day averages. -7.0 to -7.2% premarket.",
       "ticker": "WF",
       "mark": 66.21,
       "mark_as_of": "2026-12-21 14:55 CT",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-18",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 66.18 (range 65.7001\u201366.39, stop 68.46 / target 53.88 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 57.98,
+      "exit_date": "2026-12-21",
       "fill": 58.39,
       "fill_date": "2026-12-15",
-      "pnl_pct": null,
+      "pnl_pct": 0.7,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 63.06,
       "target": 49.63,
       "thesis": "Crypto complex lagging a green tape with Bitcoin ~$45,400 and below $46,000; ASST/BMNR confirm theme. -3.07% premarket.",
       "ticker": "MSTR",
       "mark": 57.97,
       "mark_as_of": "2026-12-21 14:55 CT",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-18",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 57.98 (range 57.515\u201360.25, stop 63.06 / target 49.63 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 4,
-    "closed": 4,
-    "total_pnl_pct": 37.02
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 43.42
   }
 }

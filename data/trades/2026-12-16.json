@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 287.08,
       "fill_date": "2026-12-16",
-      "mark": 311.41,
+      "mark": 311.46,
       "mark_as_of": "2026-12-21 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -16,14 +16,14 @@
       "target": 330.14,
       "thesis": "FQ1 beat-and-raise: revenue $12.55B and core EPS $4.96 vs ~$11.0B / $4.05 consensus; raised FY27 outlook to $50.4B revenue / $22.25 core EPS. +13-17% premarket.",
       "ticker": "JBL",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-21"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 62.48,
       "fill_date": "2026-12-16",
-      "mark": 66.55,
+      "mark": 66.61,
       "mark_as_of": "2026-12-21 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -32,14 +32,14 @@
       "target": 71.85,
       "thesis": "Adjusted EPS $0.90 on $381.1M revenue vs ~$0.71-0.72 / ~$356-360M expected. Gap reclaims most of recent slide toward $67.54 52-week high; +16-17.5% premarket.",
       "ticker": "WOR",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-21"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 43.09,
       "fill_date": "2026-12-16",
-      "mark": 47.12,
+      "mark": 47.11,
       "mark_as_of": "2026-12-21 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -48,14 +48,14 @@
       "target": 49.55,
       "thesis": "Expanded Amazon Web Services partnership / multibillion-dollar laser-chip supply deal for AWS cloud. +5.2-5.6% premarket.",
       "ticker": "STM",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-21"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 788.44,
       "fill_date": "2026-12-16",
-      "mark": 800.83,
+      "mark": 800.0,
       "mark_as_of": "2026-12-21 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -64,7 +64,7 @@
       "target": 906.71,
       "thesis": "Chip rebound after Beijing said Trump told Xi the US is willing to export more chips to China; memory peers confirming. +3.5-4.5% premarket; earnings Thursday.",
       "ticker": "MU",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-21"
     },
     {
       "exit": 511.42,
@@ -106,7 +106,7 @@
       "exit_date": null,
       "fill": 335.39,
       "fill_date": "2026-12-16",
-      "mark": 351.7,
+      "mark": 351.81,
       "mark_as_of": "2026-12-21 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -115,7 +115,7 @@
       "target": 285.08,
       "thesis": "Earnings beat but sell-the-news reaction in richly valued name (~50x trailing P/E), breaking below Tuesday's $356.87 low. -4.6-5.2% premarket.",
       "ticker": "HEI",
-      "mark_date": "2026-12-18"
+      "mark_date": "2026-12-21"
     },
     {
       "exit": 3.32,
