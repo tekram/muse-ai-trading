@@ -11,18 +11,19 @@
       "fill": 10.57,
       "stop": 9.72,
       "target": 12.16,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
+      "status": "closed",
+      "exit": 9.72,
+      "exit_date": "2026-12-22",
+      "pnl_pct": -8.04,
       "thesis": "X-energy / Vistra / Amazon agreement to study a 12-unit, up-to-960 MW Xe-100 small modular reactor project at Beaver Valley, co-funded by Amazon. +14-15% premarket clean gap on nuclear/AI-power theme.",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-21",
+      "exit_reason": "Stop hit \u2014 day low 9.645 <= stop 9.72."
     },
     {
       "ticker": "VST",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 147.79,
+      "mark": 148.22,
       "mark_as_of": "2026-12-22 13:45 CT",
       "fill": 146.49,
       "stop": 134.77,
@@ -32,7 +33,7 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "20-year PPA to supply Amazon ~1,872 MW from Beaver Valley nuclear, plus the SMR study. +5.6-6.2% premarket, large-cap leader of power theme gapping toward late-October resistance.",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "ticker": "MLYS",
@@ -70,7 +71,7 @@
       "ticker": "GOOGL",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 289.45,
+      "mark": 289.92,
       "mark_as_of": "2026-12-22 13:45 CT",
       "fill": 294.53,
       "stop": 270.97,
@@ -80,7 +81,7 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "Gemini Helium lower-cost coding model launch Friday, plus reported $395.9M US Army cloud contract extension. +3.6-3.9% premarket megacap leadership confirming futures bid.",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     }
   ],
   "shorts": [
@@ -88,7 +89,7 @@
       "ticker": "ACEL",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 12.94,
+      "mark": 12.98,
       "mark_as_of": "2026-12-22 13:40 CT",
       "fill": 13.2,
       "stop": 14.26,
@@ -98,13 +99,13 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "No verified company catalyst found; -15.3% premarket unexplained gap down through Friday's range is an avoid until a reason is confirmed.",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "ticker": "ANT",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 137.21,
+      "mark": 137.85,
       "mark_as_of": "2026-12-22 13:45 CT",
       "fill": 150.56,
       "stop": 162.6,
@@ -114,13 +115,13 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "Sell-the-news on Nasdaq-100 inclusion taking effect today after six-session run and +12-13% Friday to post-IPO high. -1.8 to -2.5% premarket on heavy volume = relative weakness.",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "ticker": "CLYM",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 11.74,
+      "mark": 11.5,
       "mark_as_of": "2026-12-22 13:40 CT",
       "fill": 12.09,
       "stop": 13.06,
@@ -130,13 +131,13 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "No verified catalyst found; -7.0% premarket gap down after Friday's fade from $13.06 intraday high \u2014 avoid/short-side only with confirmation.",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 6,
-    "closed": 2,
-    "total_pnl_pct": 6.96
+    "open": 5,
+    "closed": 3,
+    "total_pnl_pct": -1.08
   }
 }

@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 246.8,
       "fill_date": "2026-12-18",
-      "mark": 243.07,
+      "mark": 243.49,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -16,7 +16,7 @@
       "target": 283.82,
       "thesis": "Fiscal Q2 sales +6.0% to $3.29B (vs ~$3.27B expected), FY27 EPS guide raised at the low end to $11.20-11.35, Olive Garden joining Uber Eats in early 2027. +3.2-5.1% premarket, gap toward $246.83 52-week high.",
       "ticker": "DRI",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "exit": 1.78,
@@ -39,7 +39,7 @@
       "exit_date": null,
       "fill": 58.5,
       "fill_date": "2026-12-18",
-      "mark": 59.38,
+      "mark": 59.06,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -48,14 +48,14 @@
       "target": 67.28,
       "thesis": "Follow-through on Thursday's +13.9% post-earnings surge after fiscal Q3 EPS blowout ($0.76 vs ~$0.40-0.44 expected), gapping above Thursday's range. +3.0-3.2% premarket; extension after a two-day run is the risk.",
       "ticker": "KMX",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 479.69,
       "fill_date": "2026-12-18",
-      "mark": 492.36,
+      "mark": 492.88,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -64,14 +64,14 @@
       "target": 551.64,
       "thesis": "Cybersecurity bid on WSJ reporting of AI-driven attacks on US banks, plus Thursday's Clutch Security acquisition for AI-agent identity. +1.7-2.5% premarket, pressing the $481.24 52-week high.",
       "ticker": "PANW",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 219.0,
       "fill_date": "2026-12-18",
-      "mark": 220.15,
+      "mark": 223.75,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -80,7 +80,7 @@
       "target": 251.85,
       "thesis": "Recovering after surrendering early gains Thursday (-3.1% close) despite the FQ1 beat ($19.4B revenue); William Blair upgraded to outperform from market perform this morning. +1.8% premarket reclaim setup.",
       "ticker": "ACN",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     }
   ],
   "shorts": [
@@ -89,7 +89,7 @@
       "exit_date": null,
       "fill": 33.0,
       "fill_date": "2026-12-18",
-      "mark": 30.1,
+      "mark": 30.6,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "short",
@@ -98,14 +98,14 @@
       "target": 28.05,
       "thesis": "Preliminary Q4 revenue ~$288M vs $297-305M guidance on late-quarter deal slippage into FY27, lower close rates and FX headwinds; FY26 revenue ~$1,035M also below guide. -12.9-15.6% premarket guidance-miss gap-down.",
       "ticker": "PRGS",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 797.88,
       "fill_date": "2026-12-18",
-      "mark": 772.19,
+      "mark": 773.915,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "short",
@@ -114,7 +114,7 @@
       "target": 678.2,
       "thesis": "Sell-the-news: fiscal Q1 adjusted EPS $39.93 vs ~$38.3 expected and revenue $63.61B (+366% y/y), but flagged export controls, weak Chinese demand and slowing PC/smartphone shipments. -5.1-5.5% premarket after +7.2% Thursday.",
       "ticker": "MU",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-22"
     },
     {
       "exit": 22.98,

@@ -3,68 +3,72 @@
   "date": "2026-12-16",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 298.54,
+      "exit_date": "2026-12-22",
       "fill": 287.08,
       "fill_date": "2026-12-16",
       "mark": 298.59,
       "mark_as_of": "2026-12-22 13:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": 3.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 264.11,
       "target": 330.14,
       "thesis": "FQ1 beat-and-raise: revenue $12.55B and core EPS $4.96 vs ~$11.0B / $4.05 consensus; raised FY27 outlook to $50.4B revenue / $22.25 core EPS. +13-17% premarket.",
       "ticker": "JBL",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-21",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 298.54 (range 295\u2013305.41, stop 264.11 / target 330.14 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 66.19,
+      "exit_date": "2026-12-22",
       "fill": 62.48,
       "fill_date": "2026-12-16",
       "mark": 65.86,
       "mark_as_of": "2026-12-22 13:40 CT",
-      "pnl_pct": null,
+      "pnl_pct": 5.94,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 57.48,
       "target": 71.85,
       "thesis": "Adjusted EPS $0.90 on $381.1M revenue vs ~$0.71-0.72 / ~$356-360M expected. Gap reclaims most of recent slide toward $67.54 52-week high; +16-17.5% premarket.",
       "ticker": "WOR",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-21",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 66.19 (range 65.76\u201367.2399, stop 57.48 / target 71.85 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 45.31,
+      "exit_date": "2026-12-22",
       "fill": 43.09,
       "fill_date": "2026-12-16",
       "mark": 45.19,
       "mark_as_of": "2026-12-22 13:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": 5.15,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 39.64,
       "target": 49.55,
       "thesis": "Expanded Amazon Web Services partnership / multibillion-dollar laser-chip supply deal for AWS cloud. +5.2-5.6% premarket.",
       "ticker": "STM",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-21",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 45.31 (range 44.49\u201345.34, stop 39.64 / target 49.55 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 773.915,
+      "exit_date": "2026-12-22",
       "fill": 788.44,
       "fill_date": "2026-12-16",
       "mark": 772.19,
       "mark_as_of": "2026-12-22 13:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": -1.84,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 725.36,
       "target": 906.71,
       "thesis": "Chip rebound after Beijing said Trump told Xi the US is willing to export more chips to China; memory peers confirming. +3.5-4.5% premarket; earnings Thursday.",
       "ticker": "MU",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-21",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 773.915 (range 747.85\u2013777.4, stop 725.36 / target 906.71 untouched)."
     },
     {
       "exit": 511.42,
@@ -102,20 +106,21 @@
       "exit_reason": "Stop hit \u2014 day high 366 >= stop 352.62."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 346.01,
+      "exit_date": "2026-12-22",
       "fill": 335.39,
       "fill_date": "2026-12-16",
       "mark": 346.58,
       "mark_as_of": "2026-12-22 13:40 CT",
-      "pnl_pct": null,
+      "pnl_pct": -3.17,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 362.22,
       "target": 285.08,
       "thesis": "Earnings beat but sell-the-news reaction in richly valued name (~50x trailing P/E), breaking below Tuesday's $356.87 low. -4.6-5.2% premarket.",
       "ticker": "HEI",
-      "mark_date": "2026-12-21"
+      "mark_date": "2026-12-21",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 346.01 (range 345.35\u2013354.27, stop 362.22 / target 285.08 untouched)."
     },
     {
       "exit": 3.32,
@@ -137,8 +142,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": -1.14
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 8.93
   }
 }

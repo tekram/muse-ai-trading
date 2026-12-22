@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 160.61,
       "fill_date": "2026-12-22",
-      "mark": 161.52,
+      "mark": 161.51,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -15,14 +15,15 @@
       "stop": 147.76,
       "target": 184.7,
       "thesis": "FDA granted accelerated approval to Zenddmya (anito-cel), one-time CAR T for relapsed/refractory multiple myeloma after at least three prior treatments, a day ahead of goal date. +4.6-4.9% premarket, largest $10B+ premarket gainer, gap above Monday's high.",
-      "ticker": "GILD"
+      "ticker": "GILD",
+      "mark_date": "2026-12-22"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 45.44,
       "fill_date": "2026-12-22",
-      "mark": 45.16,
+      "mark": 45.22,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -30,29 +31,31 @@
       "stop": 41.8,
       "target": 52.26,
       "thesis": "Elliott Investment Management disclosed a significant stake (reported 3.26%, fifth-largest holder) and will engage the board, calling the Holcim spin-off undervalued after a >19% YTD fall. +4.8-5.6% premarket, gap through $44.30-44.65 month-long cap.",
-      "ticker": "AMRZ"
+      "ticker": "AMRZ",
+      "mark_date": "2026-12-22"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 5.87,
+      "exit_date": "2026-12-22",
       "fill": 6.38,
       "fill_date": "2026-12-22",
       "mark": 5.12,
       "mark_as_of": "2026-12-22 13:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 5.87,
       "target": 7.34,
       "thesis": "Positive Phase 2 QUELL-CV topline for oral NLRP3 inhibitor BGE-102: all three doses met primary endpoint, median hsCRP down 71-78% at Week 12 vs 10% placebo, no serious/severe AEs. +16.2% premarket; biomarker data, not clinical outcomes.",
-      "ticker": "BIOA"
+      "ticker": "BIOA",
+      "exit_reason": "Stop hit \u2014 day low 4.855 <= stop 5.87."
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 7.3,
       "fill_date": "2026-12-22",
-      "mark": 7.62,
+      "mark": 7.47,
       "mark_as_of": "2026-12-22 13:40 CT",
       "pnl_pct": null,
       "side": "long",
@@ -60,22 +63,24 @@
       "stop": 6.72,
       "target": 8.4,
       "thesis": "Preliminary Phase 1 CLN-978 (CD19 T cell engager) data across lupus, RA and Sjogren's, including 3/3 complete renal responses in small lupus nephritis cohort. +17-18% premarket; small cohorts and one resolved Grade 3 ICANS event keep fade risk high.",
-      "ticker": "CGEM"
+      "ticker": "CGEM",
+      "mark_date": "2026-12-22"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 2.09,
+      "exit_date": "2026-12-22",
       "fill": 2.27,
       "fill_date": "2026-12-22",
       "mark": 2.17,
       "mark_as_of": "2026-12-22 13:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": -7.93,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 2.09,
       "target": 2.61,
       "thesis": "Advancing divestiture of Velocity Bioworks CDMO unit, on-site due diligence by prospective strategic acquirer scheduled early Jan 2027, no definitive agreement or terms. +35-57% premarket on huge relative volume; momentum/liquidity name, sharp fade risk.",
-      "ticker": "VBIO"
+      "ticker": "VBIO",
+      "exit_reason": "Stop hit \u2014 day low 1.86 <= stop 2.09."
     }
   ],
   "shorts": [
@@ -84,7 +89,7 @@
       "exit_date": null,
       "fill": 134.9,
       "fill_date": "2026-12-22",
-      "mark": 135.52,
+      "mark": 134.93,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "short",
@@ -92,14 +97,15 @@
       "stop": 145.69,
       "target": 114.67,
       "thesis": "House passed chip export controls 331-0 restricting China's access to advanced AI chips/equipment, awaiting President's signature. -4.3-5.3% premarket, gap down after heavily call-bid options positioning Monday; sector-wide break.",
-      "ticker": "NVDA"
+      "ticker": "NVDA",
+      "mark_date": "2026-12-22"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 256.38,
       "fill_date": "2026-12-22",
-      "mark": 246.2,
+      "mark": 248.63,
       "mark_as_of": "2026-12-22 13:45 CT",
       "pnl_pct": null,
       "side": "short",
@@ -107,14 +113,15 @@
       "stop": 276.89,
       "target": 217.92,
       "thesis": "Chip/optics complex selling off on export-control vote as recent optics rally cools; weakest $10B+ name premarket. -7.4-7.9% premarket, relative weakness vs still-green Dow futures.",
-      "ticker": "COHR"
+      "ticker": "COHR",
+      "mark_date": "2026-12-22"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 1.88,
       "fill_date": "2026-12-22",
-      "mark": 1.92,
+      "mark": 1.825,
       "mark_as_of": "2026-12-22 13:40 CT",
       "pnl_pct": null,
       "side": "short",
@@ -122,13 +129,14 @@
       "stop": 2.03,
       "target": 1.6,
       "thesis": "Discontinuing lorigerlimab in clear cell gynecologic cancer after serious adverse events including two Grade 4 immune-mediated events; FDA placed LINNET study on partial clinical hold. -5.9% premarket, first full session after halt-and-drop.",
-      "ticker": "MGNX"
+      "ticker": "MGNX",
+      "mark_date": "2026-12-22"
     }
   ],
   "summary": {
-    "closed": 0,
-    "open": 8,
-    "total_pnl_pct": 0,
-    "total_trades": 8
+    "total_trades": 8,
+    "open": 6,
+    "closed": 2,
+    "total_pnl_pct": -15.92
   }
 }

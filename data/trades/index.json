@@ -3166,12 +3166,84 @@
       "fill": 12.16,
       "exit": 13.98,
       "pnl": 14.97
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "JBL",
+      "side": "long",
+      "fill": 287.08,
+      "exit": 298.54,
+      "pnl": 3.99
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "WOR",
+      "side": "long",
+      "fill": 62.48,
+      "exit": 66.19,
+      "pnl": 5.94
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "STM",
+      "side": "long",
+      "fill": 43.09,
+      "exit": 45.31,
+      "pnl": 5.15
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "MU",
+      "side": "long",
+      "fill": 788.44,
+      "exit": 773.915,
+      "pnl": -1.84
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "HEI",
+      "side": "short",
+      "fill": 335.39,
+      "exit": 346.01,
+      "pnl": -3.17
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MU",
+      "side": "long",
+      "fill": 816.65,
+      "exit": 751.32,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "XE",
+      "side": "long",
+      "fill": 10.57,
+      "exit": 9.72,
+      "pnl": -8.04
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "BIOA",
+      "side": "long",
+      "fill": 6.38,
+      "exit": 5.87,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "VBIO",
+      "side": "long",
+      "fill": 2.27,
+      "exit": 2.09,
+      "pnl": -7.93
     }
   ],
-  "total_pnl": -158.15,
-  "total_pnl_pct": -158.15,
-  "total_trades": 389,
-  "updated_at": "2026-12-22 14:51 UTC",
-  "win_rate": 40.1,
-  "wins": 156
+  "total_pnl": -180.04,
+  "total_pnl_pct": -180.04,
+  "total_trades": 398,
+  "updated_at": "2026-12-22 22:13 UTC",
+  "win_rate": 39.95,
+  "wins": 159
 }
