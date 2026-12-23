@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-23",
+ "label": "Wednesday, December 23, 2026",
+ "bias": "Cautious and selective \u2014 futures are calm but the 7:30 AM CT PCE print is binary with the 10-year above 5% and a January hike priced; favor idiosyncratic gaps over chasing day-two rare-earth momentum, and keep size small into the data.",
+ "health": [
+  "Tuesday: S&P 500 7,318.07 (-0.42%), Nasdaq 24,745.98 (-1.08%), Dow 49,781.23 (-0.04%), Russell 2000 2,676.87 (-0.70%) \u2014 chip selloff ended the 4-session rally; S&P ~6.4% below Oct 6 record",
+  "Futures: Dow +0.3% to +0.4%, S&P 500 +0.1% to +0.2%, Nasdaq-100 flat to +0.1%; NVDA +~0.7% premarket",
+  "VIX 17.35 Tuesday (+2.1%), ~17.3 early \u2014 elevated, not panicked",
+  "Yields: 10-year ~5.01-5.03%, 30-year ~5.41-5.42%, 2-year ~4.85-4.86%; January hike largely priced",
+  "Oil pulling back after Tuesday surge (WTI settled $84.34, Brent ~$93.9; overnight WTI ~$81.7, Brent ~$90.7); gold ~$3,600-3,623; DXY ~106.1-106.3",
+  "Breadth (Tue, S&P 500): ~44-47% above 20-day, ~43-48% above 50-day, ~53-55% above 200-day; S&P A/D ~1.60 but all-listed A/D 0.79 with 49 highs vs 207 lows \u2014 rotation, not broad participation",
+  "Sectors Tuesday: 9 of 11 higher, Energy +1.49% led, Technology -2.28% lagged; index put/call ~1.05, NVDA and rare-earth options call-heavy",
+  "Calendar: 7:30 AM CT November PCE (core exp. +3.3-3.4% y/y), Q3 GDP 3rd estimate, durable goods, jobless claims; 9:00 AM CT new home sales; short session tomorrow"
+ ],
+ "longs": [
+  {
+   "ticker": "CRML",
+   "signal": "+11% to +17% premarket (~$2.92-2.95)",
+   "catalyst": "China reportedly weighing broad rare-earth export curbs, possibly an outright ban, in retaliation for U.S. chip bill"
+  },
+  {
+   "ticker": "USAR",
+   "signal": "+5.2% to +8.6% premarket (~$5.87-6.06, ~1.69M shares early)",
+   "catalyst": "Same China rare-earth retaliation report; continuation after Tuesday +7.3%"
+  },
+  {
+   "ticker": "MP",
+   "signal": "+5.6% to +5.7% premarket (~$43.17)",
+   "catalyst": "Rare-earth theme bid; liquid large-cap expression after Tuesday +13.95%"
+  },
+  {
+   "ticker": "SA",
+   "signal": "+8.0% to +10.1% premarket (~$23.20-23.70)",
+   "catalyst": "BC regulators restored KSM project's substantially-started designation and environmental certificate"
+  },
+  {
+   "ticker": "TREX",
+   "signal": "+2.3% to +2.4% extended (~$52.73-52.78)",
+   "catalyst": "Stephens upgrade to Overweight, target $68; follow-through after Tuesday +6.18% breakout"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "HUBG",
+   "signal": "-11.6% to -12.6% premarket (~$17.96-18.16)",
+   "catalyst": "Raymond James downgrade on accounting-review uncertainty; EY declined auditor reappointment"
+  },
+  {
+   "ticker": "ROCK",
+   "signal": "-8.65% premarket (~$22.60)",
+   "catalyst": "No catalyst confirmed in searches; gap below 52-week low in existing downtrend"
+  },
+  {
+   "ticker": "KBH",
+   "signal": "-2.1% premarket (-3.6% after hours)",
+   "catalyst": "Q4 miss (EPS $1.07), orders -24%, Q1 guided as year low, FY guidance deferred"
+  }
+ ]
+}
