@@ -19,36 +19,38 @@
       "exit_reason": "Stop hit \u2014 day low 239.25 <= stop 241.22."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 140.81,
+      "exit_date": "2026-12-23",
       "fill": 130.41,
       "fill_date": "2026-12-17",
       "mark": 138.62,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": 7.97,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 119.98,
       "target": 149.97,
       "thesis": "Anthropic reportedly arranging ~$17B financing to buy Nvidia chips, plus Asian chip rally extending Wednesday's SOX +~6%. +4.8-5.1% premarket; Lutnick 8:00 AM CT testimony is binary headline overlay.",
       "ticker": "NVDA",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-22",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 140.81 (range 133.6065\u2013141.33, stop 119.98 / target 149.97 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 223.89,
+      "exit_date": "2026-12-23",
       "fill": 227.11,
       "fill_date": "2026-12-17",
       "mark": 225.34,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": -1.42,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 208.94,
       "target": 261.18,
       "thesis": "FQ1 beat: EPS $4.06 vs ~$3.94-3.95 expected, revenue ~$19.4B vs ~$19.35B; FY27 EPS guide low end below consensus is the caveat. +4.9-6.8% premarket.",
       "ticker": "ACN",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-22",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 223.89 (range 222.0301\u2013227.21, stop 208.94 / target 261.18 untouched)."
     },
     {
       "exit": 60.95,
@@ -87,58 +89,61 @@
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 13.6,
+      "exit_date": "2026-12-23",
       "fill": 14.15,
       "fill_date": "2026-12-17",
       "mark": 13.58,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": 3.89,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 15.28,
       "target": 12.03,
       "thesis": "Q2 EPS $0.43 vs $0.46 expected, revenue $940.1M vs ~$986.6M; cut FY27 adjusted EPS guidance to $1.65-1.85 vs ~$2.00 estimate. -18.4% premarket guidance-cut gap-down.",
       "ticker": "MLKN",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-22",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 13.6 (range 13.05\u201313.67, stop 15.28 / target 12.03 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 63.32,
+      "exit_date": "2026-12-23",
       "fill": 64.66,
       "fill_date": "2026-12-17",
       "mark": 62.75,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": 2.07,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 69.83,
       "target": 54.96,
       "thesis": "FQ4 EPS $0.79 vs ~$1.43-1.44 consensus, revenue $7.65B vs ~$8.74B (-18% y/y), new orders down ~20% y/y. -6.2-7.7% premarket, rate-sensitive housing drag.",
       "ticker": "LEN",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-22",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 63.32 (range 61.955\u201363.32, stop 69.83 / target 54.96 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 223.87,
+      "exit_date": "2026-12-23",
       "fill": 217.81,
       "fill_date": "2026-12-17",
       "mark": 224.36,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": -2.78,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 235.23,
       "target": 185.14,
       "thesis": "-6.1% premarket among largest large-cap decliners, no confirmed fundamental catalyst in morning sources. Avoid-long / momentum unwind until catalyst verified.",
       "ticker": "TKO",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-22",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 223.87 (range 223.4401\u2013226.94, stop 235.23 / target 185.14 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": -1.0
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 8.73
   }
 }

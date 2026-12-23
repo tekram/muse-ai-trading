@@ -3239,12 +3239,76 @@
       "fill": 2.27,
       "exit": 2.09,
       "pnl": -7.93
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "NVDA",
+      "side": "long",
+      "fill": 130.41,
+      "exit": 140.81,
+      "pnl": 7.97
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "ACN",
+      "side": "long",
+      "fill": 227.11,
+      "exit": 223.89,
+      "pnl": -1.42
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "MLKN",
+      "side": "short",
+      "fill": 14.15,
+      "exit": 13.6,
+      "pnl": 3.89
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "LEN",
+      "side": "short",
+      "fill": 64.66,
+      "exit": 63.32,
+      "pnl": 2.07
+    },
+    {
+      "date": "2026-12-17",
+      "ticker": "TKO",
+      "side": "short",
+      "fill": 217.81,
+      "exit": 223.87,
+      "pnl": -2.78
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "CRML",
+      "side": "long",
+      "fill": 2.91,
+      "exit": 3.35,
+      "pnl": 15.12
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "USAR",
+      "side": "long",
+      "fill": 5.98,
+      "exit": 6.88,
+      "pnl": 15.05
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "MP",
+      "side": "long",
+      "fill": 43.01,
+      "exit": 39.57,
+      "pnl": -8.0
     }
   ],
-  "total_pnl": -180.04,
-  "total_pnl_pct": -180.04,
-  "total_trades": 398,
-  "updated_at": "2026-12-23 14:51 UTC",
-  "win_rate": 39.95,
-  "wins": 159
+  "total_pnl": -148.14,
+  "total_pnl_pct": -148.14,
+  "total_trades": 406,
+  "updated_at": "2026-12-23 22:12 UTC",
+  "win_rate": 40.39,
+  "wins": 164
 }

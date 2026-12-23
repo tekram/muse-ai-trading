@@ -3,56 +3,59 @@
   "date": "2026-12-23",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 3.35,
+      "exit_date": "2026-12-23",
       "fill": 2.91,
       "fill_date": "2026-12-23",
       "mark": 3.45,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": 15.12,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 2.68,
       "target": 3.35,
       "thesis": "Reuters reports China is weighing broad new rare-earth export restrictions, possibly an outright ban, in retaliation for the U.S. chip bill. +11-17% premarket, gapping above Tuesday's $2.88 high; day two of the theme, fade risk rises fast.",
-      "ticker": "CRML"
+      "ticker": "CRML",
+      "exit_reason": "Target hit (+15% at 3.35)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 6.88,
+      "exit_date": "2026-12-23",
       "fill": 5.98,
       "fill_date": "2026-12-23",
       "mark": 6.8,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": 15.05,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 5.5,
       "target": 6.88,
       "thesis": "Same China rare-earth retaliation report; continuation gap after Tuesday's +7.3% close. +5.2-8.6% premarket with Tuesday options flow extremely call-heavy (put/call 0.11) \u2014 momentum name, crowded.",
-      "ticker": "USAR"
+      "ticker": "USAR",
+      "exit_reason": "Target hit (+15% at 6.88)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 39.57,
+      "exit_date": "2026-12-23",
       "fill": 43.01,
       "fill_date": "2026-12-23",
       "mark": 45.08,
       "mark_as_of": "2026-12-23 13:20 CT",
-      "pnl_pct": null,
+      "pnl_pct": -8.0,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 39.57,
       "target": 49.46,
       "thesis": "Same rare-earth headline; MP is the liquid large-cap expression of the theme. +5.6-5.7% premarket after Tuesday's +13.95% surge to $40.83 \u2014 extended two-day momentum/liquidity play.",
-      "ticker": "MP"
+      "ticker": "MP",
+      "exit_reason": "Stop hit \u2014 day low 38.79 <= stop 39.57."
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 22.62,
       "fill_date": "2026-12-23",
-      "mark": 24.15,
+      "mark": 24.65,
       "mark_as_of": "2026-12-23 13:20 CT",
       "pnl_pct": null,
       "side": "long",
@@ -60,14 +63,15 @@
       "stop": 20.81,
       "target": 26.01,
       "thesis": "British Columbia's Environmental Assessment Office again designated Seabridge's KSM gold-copper project 'substantially started,' restoring the environmental certificate lost in court and clearing the way for joint-venture talks. +8.0-10.1% premarket, idiosyncratic regulatory catalyst.",
-      "ticker": "SA"
+      "ticker": "SA",
+      "mark_date": "2026-12-23"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 51.95,
       "fill_date": "2026-12-23",
-      "mark": 50.95,
+      "mark": 51.07,
       "mark_as_of": "2026-12-23 13:20 CT",
       "pnl_pct": null,
       "side": "long",
@@ -75,7 +79,8 @@
       "stop": 47.79,
       "target": 59.74,
       "thesis": "Stephens upgraded to Overweight from Equal-Weight Tuesday, target raised to $68. +2.3-2.4% extended after Tuesday's +6.18% breakout close near the session high \u2014 cleaner trend-continuation setup if it holds above $51.64.",
-      "ticker": "TREX"
+      "ticker": "TREX",
+      "mark_date": "2026-12-23"
     }
   ],
   "shorts": [
@@ -84,7 +89,7 @@
       "exit_date": null,
       "fill": 16.89,
       "fill_date": "2026-12-23",
-      "mark": 17.75,
+      "mark": 18.16,
       "mark_as_of": "2026-12-23 13:20 CT",
       "pnl_pct": null,
       "side": "short",
@@ -92,14 +97,15 @@
       "stop": 18.24,
       "target": 14.36,
       "thesis": "Raymond James cut to Market Perform from Outperform and dropped its $40 target, citing accounting-review uncertainty; auditor EY declined reappointment over governance/restatement concerns. -11.6-12.6% premarket, gap well below the $19.31 52-week low.",
-      "ticker": "HUBG"
+      "ticker": "HUBG",
+      "mark_date": "2026-12-23"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 24.76,
       "fill_date": "2026-12-23",
-      "mark": 25.05,
+      "mark": 25.03,
       "mark_as_of": "2026-12-23 13:15 CT",
       "pnl_pct": null,
       "side": "short",
@@ -107,14 +113,15 @@
       "stop": 26.74,
       "target": 21.05,
       "thesis": "No catalyst confirmed this morning \u2014 no downgrade or guidance found; already in a death-cross downtrend below all major MAs with ~11% short interest. -8.65% premarket below the $23.01 52-week low on an unexplained move; snap-back risk flagged.",
-      "ticker": "ROCK"
+      "ticker": "ROCK",
+      "mark_date": "2026-12-23"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 39.01,
       "fill_date": "2026-12-23",
-      "mark": 39.35,
+      "mark": 39.59,
       "mark_as_of": "2026-12-23 13:20 CT",
       "pnl_pct": null,
       "side": "short",
@@ -122,13 +129,14 @@
       "stop": 42.13,
       "target": 33.16,
       "thesis": "Q4 miss \u2014 EPS $1.07 vs ~$1.17-1.22 consensus, revenue $1.54B (-10% y/y), net orders -24%, cancellations 25% of gross orders; Q1 FY2027 guided as the year's low point, full-year guidance deferred. -2.1% premarket, below the 52-week low after hours.",
-      "ticker": "KBH"
+      "ticker": "KBH",
+      "mark_date": "2026-12-23"
     }
   ],
   "summary": {
-    "closed": 0,
-    "open": 8,
-    "total_pnl_pct": 0,
-    "total_trades": 8
+    "total_trades": 8,
+    "open": 5,
+    "closed": 3,
+    "total_pnl_pct": 22.17
   }
 }

@@ -23,7 +23,7 @@
       "ticker": "VST",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 148.81,
+      "mark": 147.92,
       "mark_as_of": "2026-12-23 13:20 CT",
       "fill": 146.49,
       "stop": 134.77,
@@ -33,7 +33,7 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "20-year PPA to supply Amazon ~1,872 MW from Beaver Valley nuclear, plus the SMR study. +5.6-6.2% premarket, large-cap leader of power theme gapping toward late-October resistance.",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-23"
     },
     {
       "ticker": "MLYS",
@@ -71,7 +71,7 @@
       "ticker": "GOOGL",
       "side": "long",
       "fill_date": "2026-12-21",
-      "mark": 288.79,
+      "mark": 289.42,
       "mark_as_of": "2026-12-23 13:20 CT",
       "fill": 294.53,
       "stop": 270.97,
@@ -81,7 +81,7 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "Gemini Helium lower-cost coding model launch Friday, plus reported $395.9M US Army cloud contract extension. +3.6-3.9% premarket megacap leadership confirming futures bid.",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-23"
     }
   ],
   "shorts": [
@@ -89,7 +89,7 @@
       "ticker": "ACEL",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 12.99,
+      "mark": 13.08,
       "mark_as_of": "2026-12-23 13:15 CT",
       "fill": 13.2,
       "stop": 14.26,
@@ -99,13 +99,13 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "No verified company catalyst found; -15.3% premarket unexplained gap down through Friday's range is an avoid until a reason is confirmed.",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-23"
     },
     {
       "ticker": "ANT",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 151.73,
+      "mark": 152.91,
       "mark_as_of": "2026-12-23 13:20 CT",
       "fill": 150.56,
       "stop": 162.6,
@@ -115,13 +115,13 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "Sell-the-news on Nasdaq-100 inclusion taking effect today after six-session run and +12-13% Friday to post-IPO high. -1.8 to -2.5% premarket on heavy volume = relative weakness.",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-23"
     },
     {
       "ticker": "CLYM",
       "side": "short",
       "fill_date": "2026-12-21",
-      "mark": 11.39,
+      "mark": 11.24,
       "mark_as_of": "2026-12-23 13:20 CT",
       "fill": 12.09,
       "stop": 13.06,
@@ -131,7 +131,7 @@
       "exit_date": null,
       "pnl_pct": null,
       "thesis": "No verified catalyst found; -7.0% premarket gap down after Friday's fade from $13.06 intraday high \u2014 avoid/short-side only with confirmation.",
-      "mark_date": "2026-12-22"
+      "mark_date": "2026-12-23"
     }
   ],
   "summary": {
