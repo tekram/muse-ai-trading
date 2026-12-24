@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-24",
+ "label": "Thursday, December 24, 2026",
+ "bias": "Cautiously risk-on but thin \u2014 truce tailwind, VIX at 15.68, and a Santa-rally tape argue for staying with liquid momentum (crypto/HOOD) and fading yesterday's crowded rare-earth longs, but 10-year above 5%, 3.4% core PCE, and a noon CT close argue for small size and no chasing extended gaps.",
+ "health": [
+  "Wednesday: S&P 500 7,378.44 (+0.82%, highest since Dec 3), Nasdaq 25,028.96 (+1.14%), Dow 50,106.46 (+0.65%, above 50,000), Russell 2000 2,688.78 (+0.44%); all 11 sectors rose",
+  "Futures: Dow +0.25% to +0.30%, S&P 500 +0.20% to +0.26%, Nasdaq-100 +0.15% to +0.45% \u2014 modestly green, thin Christmas Eve trade, close 12:00 PM CT",
+  "VIX 15.68 Wednesday (-9.6%), lowest since mid-October \u2014 complacent",
+  "Yields: 10-year ~5.02-5.03%, 30-year ~5.42%, 2-year ~4.86%; Nov core PCE +3.4% y/y (3-year high), January hike odds ~85%",
+  "Oil soft: WTI ~$81.1 (Wed settle $81.29, -3.6%), Brent ~$88-90 after Trump ruled out immediate Iran strike + inventory build; gold ~$3,624-3,655; DXY ~106.2-106.35",
+  "Breadth (Wed, S&P 500): 49.5% above 20-day, 45.1% above 50-day, 54.7% above 200-day; all-listed A/D 1.36, up volume 66.8%, highs/lows 44/172 \u2014 improving but still narrow/large-cap-led",
+  "Themes: crypto, cybersecurity, cloud leading premarket; rare earths lagging on truce extension to July 10, 2027; Wed options call-heavy in NVDA/TSLA/MU, unusual calls in FSLR/OXY/NFLX",
+  "Calendar: half session today, closed Friday; PCE/GDP/claims already out Wednesday; chip-export bill Jan 1 deadline is the headline overhang"
+ ],
+ "longs": [
+  {
+   "ticker": "HOOD",
+   "signal": "+2.9% to +3.6% premarket (~$77.43-78.50)",
+   "catalyst": "Tenev performance award up to ~$17.3B tied to $278-$834 stock targets; crypto-complex bid"
+  },
+  {
+   "ticker": "MSTR",
+   "signal": "+3.5% to +3.8% premarket (~$63.71)",
+   "catalyst": "Bitcoin +~2.6% overnight to ~$48,256; COIN/CRCL confirm crypto group bid"
+  },
+  {
+   "ticker": "CRCL",
+   "signal": "+2.9% to +3.3% premarket (~$48.36)",
+   "catalyst": "Crypto theme strength; group-confirmation name alongside MSTR/HOOD"
+  },
+  {
+   "ticker": "SPCX",
+   "signal": "+0.7% to +1.0% premarket (~$156.01-156.47)",
+   "catalyst": "Erste Group upgrade to Buy on AI cloud agreements; follow-through after Wednesday +3.03%"
+  },
+  {
+   "ticker": "EHGO",
+   "signal": "+38% to +44% premarket (~$3.94-4.10, ~5.5M shares)",
+   "catalyst": "No news confirmed \u2014 thin-float momentum after Wednesday +95%; extreme fade risk"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "USAR",
+   "signal": "-8.6% to -9.5% premarket (~$5.31-5.32, ~2.66M shares)",
+   "catalyst": "U.S.-China trade truce extended to July 10, 2027, easing rare-earth restriction fears"
+  },
+  {
+   "ticker": "MP",
+   "signal": "-5.2% to -5.7% premarket (~$38.00)",
+   "catalyst": "Same truce extension unwinding rare-earth premium after extended run"
+  },
+  {
+   "ticker": "WYFI",
+   "signal": "-11.7% to -14.1% premarket (~$7.88-8.10)",
+   "catalyst": "$500M shelf/$200M ATM, Bit Digital resale registration, Cloud Services revenue guided substantially below prior forecast"
+  }
+ ]
+}
