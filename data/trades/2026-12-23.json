@@ -55,7 +55,7 @@
       "exit_date": null,
       "fill": 22.62,
       "fill_date": "2026-12-23",
-      "mark": 23.91,
+      "mark": 23.88,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -64,14 +64,14 @@
       "target": 26.01,
       "thesis": "British Columbia's Environmental Assessment Office again designated Seabridge's KSM gold-copper project 'substantially started,' restoring the environmental certificate lost in court and clearing the way for joint-venture talks. +8.0-10.1% premarket, idiosyncratic regulatory catalyst.",
       "ticker": "SA",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 51.95,
       "fill_date": "2026-12-23",
-      "mark": 50.97,
+      "mark": 51.0,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -80,32 +80,33 @@
       "target": 59.74,
       "thesis": "Stephens upgraded to Overweight from Equal-Weight Tuesday, target raised to $68. +2.3-2.4% extended after Tuesday's +6.18% breakout close near the session high \u2014 cleaner trend-continuation setup if it holds above $51.64.",
       "ticker": "TREX",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 18.24,
+      "exit_date": "2026-12-24",
       "fill": 16.89,
       "fill_date": "2026-12-23",
       "mark": 18.74,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 18.24,
       "target": 14.36,
       "thesis": "Raymond James cut to Market Perform from Outperform and dropped its $40 target, citing accounting-review uncertainty; auditor EY declined reappointment over governance/restatement concerns. -11.6-12.6% premarket, gap well below the $19.31 52-week low.",
       "ticker": "HUBG",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Stop hit \u2014 day high 19.07 >= stop 18.24."
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 24.76,
       "fill_date": "2026-12-23",
-      "mark": 24.87,
+      "mark": 24.99,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -114,14 +115,14 @@
       "target": 21.05,
       "thesis": "No catalyst confirmed this morning \u2014 no downgrade or guidance found; already in a death-cross downtrend below all major MAs with ~11% short interest. -8.65% premarket below the $23.01 52-week low on an unexplained move; snap-back risk flagged.",
       "ticker": "ROCK",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 39.01,
       "fill_date": "2026-12-23",
-      "mark": 39.97,
+      "mark": 39.9,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "short",
@@ -130,13 +131,13 @@
       "target": 33.16,
       "thesis": "Q4 miss \u2014 EPS $1.07 vs ~$1.17-1.22 consensus, revenue $1.54B (-10% y/y), net orders -24%, cancellations 25% of gross orders; Q1 FY2027 guided as the year's low point, full-year guidance deferred. -2.1% premarket, below the 52-week low after hours.",
       "ticker": "KBH",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": 22.17
+    "open": 4,
+    "closed": 4,
+    "total_pnl_pct": 14.18
   }
 }

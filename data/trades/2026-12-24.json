@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 79.16,
       "fill_date": "2026-12-24",
-      "mark": 76.62,
+      "mark": 76.64,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -15,14 +15,15 @@
       "stop": 72.83,
       "target": 91.03,
       "thesis": "Robinhood disclosed a performance award of 20.75M PSUs for CEO Vlad Tenev worth up to ~$17.3B, vesting only if the stock reaches $278-$834 plus financial targets by end-2038. +2.9-3.6% premarket, gap above prior session high, riding the crypto-complex bid.",
-      "ticker": "HOOD"
+      "ticker": "HOOD",
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 63.86,
       "fill_date": "2026-12-24",
-      "mark": 65.76,
+      "mark": 65.9,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -30,14 +31,15 @@
       "stop": 58.75,
       "target": 73.44,
       "thesis": "Crypto complex bid with Bitcoin up ~+2.6% overnight ahead of a large Christmas options expiry; COIN and CRCL confirm the group move. +3.5-3.8% premarket, leading the liquid crypto proxies.",
-      "ticker": "MSTR"
+      "ticker": "MSTR",
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 48.45,
       "fill_date": "2026-12-24",
-      "mark": 47.85,
+      "mark": 47.91,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -45,14 +47,15 @@
       "stop": 44.57,
       "target": 55.72,
       "thesis": "Same crypto bid as MSTR/HOOD. +2.9-3.3% premarket; group-confirmation name on theme strength and relative premarket leadership among large caps rather than an idiosyncratic headline.",
-      "ticker": "CRCL"
+      "ticker": "CRCL",
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 156.47,
       "fill_date": "2026-12-24",
-      "mark": 155.1,
+      "mark": 155.15,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -60,75 +63,80 @@
       "stop": 143.95,
       "target": 179.94,
       "thesis": "Erste Group upgraded SpaceX to Buy from Hold, citing AI cloud agreements. +0.7-1.0% premarket, follow-through after Wednesday's +3.03% gain, still below Wednesday's $159.90 intraday high.",
-      "ticker": "SPCX"
+      "ticker": "SPCX",
+      "mark_date": "2026-12-24"
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 3.47,
+      "exit_date": "2026-12-24",
       "fill": 3.77,
       "fill_date": "2026-12-24",
       "mark": 3.39,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -7.96,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 3.47,
       "target": 4.34,
       "thesis": "No catalyst confirmed \u2014 no news, filing, or announcement; thin-float momentum recycling Wednesday's +95% move. +38-44% premarket, biggest gapper on the board; purely speculative, extreme fade/dilution risk.",
-      "ticker": "EHGO"
+      "ticker": "EHGO",
+      "exit_reason": "Stop hit \u2014 day low 3.1886 <= stop 3.47."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 5.75,
+      "exit_date": "2026-12-24",
       "fill": 5.32,
       "fill_date": "2026-12-24",
       "mark": 6.09,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -8.08,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 5.75,
       "target": 4.52,
       "thesis": "U.S. and China extended the trade truce six months to July 10, 2027, easing rare-earth export-restriction fears that drove the prior rally. -8.6-9.5% premarket on heavy volume, full unwind of yesterday's long setup.",
-      "ticker": "USAR"
+      "ticker": "USAR",
+      "exit_reason": "Stop hit \u2014 day high 6.18 >= stop 5.75."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 40.66,
+      "exit_date": "2026-12-24",
       "fill": 37.65,
       "fill_date": "2026-12-24",
       "mark": 40.85,
       "mark_as_of": "2026-12-24 11:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": -7.99,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 40.66,
       "target": 32.0,
       "thesis": "Same truce extension removing the rare-earth supply-cutoff premium. -5.2-5.7% premarket; liquid large-cap expression of the rare-earth fade after an extended multi-session run.",
-      "ticker": "MP"
+      "ticker": "MP",
+      "exit_reason": "Stop hit \u2014 day high 41.9 >= stop 40.66."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 7.65,
+      "exit_date": "2026-12-24",
       "fill": 7.08,
       "fill_date": "2026-12-24",
       "mark": 8.14,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -8.05,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 7.65,
       "target": 6.02,
       "thesis": "Dec 23 filings \u2014 $500M shelf including a $200M at-the-market program, resale registration for parent Bit Digital's 27.0M shares, and guidance that Cloud Services revenue will be substantially below the prior ~$365M forecast. -11.7-14.1% premarket, gap below Wednesday's $8.50 low.",
-      "ticker": "WYFI"
+      "ticker": "WYFI",
+      "exit_reason": "Stop hit \u2014 day high 8.35 >= stop 7.65."
     }
   ],
   "summary": {
-    "closed": 0,
-    "open": 8,
-    "total_pnl_pct": 0,
-    "total_trades": 8
+    "total_trades": 8,
+    "open": 4,
+    "closed": 4,
+    "total_pnl_pct": -32.08
   }
 }

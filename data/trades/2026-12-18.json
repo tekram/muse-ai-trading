@@ -3,20 +3,21 @@
   "date": "2026-12-18",
   "longs": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 244.86,
+      "exit_date": "2026-12-24",
       "fill": 246.8,
       "fill_date": "2026-12-18",
       "mark": 244.87,
       "mark_as_of": "2026-12-24 11:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": -0.79,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 227.06,
       "target": 283.82,
       "thesis": "Fiscal Q2 sales +6.0% to $3.29B (vs ~$3.27B expected), FY27 EPS guide raised at the low end to $11.20-11.35, Olive Garden joining Uber Eats in early 2027. +3.2-5.1% premarket, gap toward $246.83 52-week high.",
       "ticker": "DRI",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 244.86 (range 241.76\u2013245.87, stop 227.06 / target 283.82 untouched)."
     },
     {
       "exit": 1.78,
@@ -35,86 +36,91 @@
       "exit_reason": "Stop hit \u2014 day low 1.78 <= stop 1.78."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 60.6,
+      "exit_date": "2026-12-24",
       "fill": 58.5,
       "fill_date": "2026-12-18",
       "mark": 60.83,
       "mark_as_of": "2026-12-24 11:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": 3.59,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 53.82,
       "target": 67.28,
       "thesis": "Follow-through on Thursday's +13.9% post-earnings surge after fiscal Q3 EPS blowout ($0.76 vs ~$0.40-0.44 expected), gapping above Thursday's range. +3.0-3.2% premarket; extension after a two-day run is the risk.",
       "ticker": "KMX",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 60.6 (range 59.54\u201360.97, stop 53.82 / target 67.28 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 500.95,
+      "exit_date": "2026-12-24",
       "fill": 479.69,
       "fill_date": "2026-12-18",
       "mark": 500.94,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 4.43,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 441.31,
       "target": 551.64,
       "thesis": "Cybersecurity bid on WSJ reporting of AI-driven attacks on US banks, plus Thursday's Clutch Security acquisition for AI-agent identity. +1.7-2.5% premarket, pressing the $481.24 52-week high.",
       "ticker": "PANW",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 500.95 (range 496.8\u2013506.91, stop 441.31 / target 551.64 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 225.76,
+      "exit_date": "2026-12-24",
       "fill": 219.0,
       "fill_date": "2026-12-18",
       "mark": 224.72,
       "mark_as_of": "2026-12-24 11:45 CT",
-      "pnl_pct": null,
+      "pnl_pct": 3.09,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 201.48,
       "target": 251.85,
       "thesis": "Recovering after surrendering early gains Thursday (-3.1% close) despite the FQ1 beat ($19.4B revenue); William Blair upgraded to outperform from market perform this morning. +1.8% premarket reclaim setup.",
       "ticker": "ACN",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 225.76 (range 223.0249\u2013227.09, stop 201.48 / target 251.85 untouched)."
     }
   ],
   "shorts": [
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 30.25,
+      "exit_date": "2026-12-24",
       "fill": 33.0,
       "fill_date": "2026-12-18",
       "mark": 30.25,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 8.33,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 35.64,
       "target": 28.05,
       "thesis": "Preliminary Q4 revenue ~$288M vs $297-305M guidance on late-quarter deal slippage into FY27, lower close rates and FX headwinds; FY26 revenue ~$1,035M also below guide. -12.9-15.6% premarket guidance-miss gap-down.",
       "ticker": "PRGS",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 30.25 (range 29.94\u201330.515, stop 35.64 / target 28.05 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 760.19,
+      "exit_date": "2026-12-24",
       "fill": 797.88,
       "fill_date": "2026-12-18",
       "mark": 760.88,
       "mark_as_of": "2026-12-24 11:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 4.72,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 861.71,
       "target": 678.2,
       "thesis": "Sell-the-news: fiscal Q1 adjusted EPS $39.93 vs ~$38.3 expected and revenue $63.61B (+366% y/y), but flagged export controls, weak Chinese demand and slowing PC/smartphone shipments. -5.1-5.5% premarket after +7.2% Thursday.",
       "ticker": "MU",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-23",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 760.19 (range 755.28\u2013783.35, stop 861.71 / target 678.2 untouched)."
     },
     {
       "exit": 22.98,
@@ -135,8 +141,8 @@
   ],
   "summary": {
     "total_trades": 8,
-    "open": 6,
-    "closed": 2,
-    "total_pnl_pct": -15.76
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 7.61
   }
 }

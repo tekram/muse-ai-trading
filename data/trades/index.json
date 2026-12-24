@@ -3304,12 +3304,100 @@
       "fill": 43.01,
       "exit": 39.57,
       "pnl": -8.0
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "DRI",
+      "side": "long",
+      "fill": 246.8,
+      "exit": 244.86,
+      "pnl": -0.79
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "KMX",
+      "side": "long",
+      "fill": 58.5,
+      "exit": 60.6,
+      "pnl": 3.59
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "PANW",
+      "side": "long",
+      "fill": 479.69,
+      "exit": 500.95,
+      "pnl": 4.43
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "ACN",
+      "side": "long",
+      "fill": 219.0,
+      "exit": 225.76,
+      "pnl": 3.09
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "PRGS",
+      "side": "short",
+      "fill": 33.0,
+      "exit": 30.25,
+      "pnl": 8.33
+    },
+    {
+      "date": "2026-12-18",
+      "ticker": "MU",
+      "side": "short",
+      "fill": 797.88,
+      "exit": 760.19,
+      "pnl": 4.72
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "HUBG",
+      "side": "short",
+      "fill": 16.89,
+      "exit": 18.24,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "EHGO",
+      "side": "long",
+      "fill": 3.77,
+      "exit": 3.47,
+      "pnl": -7.96
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "USAR",
+      "side": "short",
+      "fill": 5.32,
+      "exit": 5.75,
+      "pnl": -8.08
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "MP",
+      "side": "short",
+      "fill": 37.65,
+      "exit": 40.66,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "WYFI",
+      "side": "short",
+      "fill": 7.08,
+      "exit": 7.65,
+      "pnl": -8.05
     }
   ],
-  "total_pnl": -148.14,
-  "total_pnl_pct": -148.14,
-  "total_trades": 406,
-  "updated_at": "2026-12-24 14:51 UTC",
-  "win_rate": 40.39,
-  "wins": 164
+  "total_pnl": -164.84,
+  "total_pnl_pct": -164.84,
+  "total_trades": 417,
+  "updated_at": "2026-12-24 22:12 UTC",
+  "win_rate": 40.53,
+  "wins": 169
 }

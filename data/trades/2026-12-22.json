@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 160.61,
       "fill_date": "2026-12-22",
-      "mark": 163.41,
+      "mark": 163.33,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -16,14 +16,14 @@
       "target": 184.7,
       "thesis": "FDA granted accelerated approval to Zenddmya (anito-cel), one-time CAR T for relapsed/refractory multiple myeloma after at least three prior treatments, a day ahead of goal date. +4.6-4.9% premarket, largest $10B+ premarket gainer, gap above Monday's high.",
       "ticker": "GILD",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 45.44,
       "fill_date": "2026-12-22",
-      "mark": 45.72,
+      "mark": 45.77,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -32,7 +32,7 @@
       "target": 52.26,
       "thesis": "Elliott Investment Management disclosed a significant stake (reported 3.26%, fifth-largest holder) and will engage the board, calling the Holcim spin-off undervalued after a >19% YTD fall. +4.8-5.6% premarket, gap through $44.30-44.65 month-long cap.",
       "ticker": "AMRZ",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": 5.87,
@@ -55,7 +55,7 @@
       "exit_date": null,
       "fill": 7.3,
       "fill_date": "2026-12-22",
-      "mark": 7.56,
+      "mark": 7.58,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -64,7 +64,7 @@
       "target": 8.4,
       "thesis": "Preliminary Phase 1 CLN-978 (CD19 T cell engager) data across lupus, RA and Sjogren's, including 3/3 complete renal responses in small lupus nephritis cohort. +17-18% premarket; small cohorts and one resolved Grade 3 ICANS event keep fade risk high.",
       "ticker": "CGEM",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": 2.09,
@@ -98,14 +98,14 @@
       "target": 114.67,
       "thesis": "House passed chip export controls 331-0 restricting China's access to advanced AI chips/equipment, awaiting President's signature. -4.3-5.3% premarket, gap down after heavily call-bid options positioning Monday; sector-wide break.",
       "ticker": "NVDA",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 256.38,
       "fill_date": "2026-12-22",
-      "mark": 257.89,
+      "mark": 257.4,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "short",
@@ -114,7 +114,7 @@
       "target": 217.92,
       "thesis": "Chip/optics complex selling off on export-control vote as recent optics rally cools; weakest $10B+ name premarket. -7.4-7.9% premarket, relative weakness vs still-green Dow futures.",
       "ticker": "COHR",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     },
     {
       "exit": null,
@@ -130,7 +130,7 @@
       "target": 1.6,
       "thesis": "Discontinuing lorigerlimab in clear cell gynecologic cancer after serious adverse events including two Grade 4 immune-mediated events; FDA placed LINNET study on partial clinical hold. -5.9% premarket, first full session after halt-and-drop.",
       "ticker": "MGNX",
-      "mark_date": "2026-12-23"
+      "mark_date": "2026-12-24"
     }
   ],
   "summary": {
