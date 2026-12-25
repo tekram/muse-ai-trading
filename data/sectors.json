@@ -319,15 +319,6 @@
       "price": 104.73
     },
     {
-      "ticker": "XHB",
-      "name": "Homebuilders",
-      "group": "subsector",
-      "weekly": 0.21,
-      "daily": 0.13,
-      "intraday": 0.28,
-      "price": 95.94
-    },
-    {
       "ticker": "XPH",
       "name": "Pharma",
       "group": "subsector",
@@ -407,6 +398,15 @@
       "daily": 0.06,
       "intraday": 0.41,
       "price": 128.76
+    },
+    {
+      "ticker": "SMH",
+      "name": "Semiconductors",
+      "group": "subsector",
+      "weekly": -4.41,
+      "daily": 0.0,
+      "intraday": -0.3,
+      "price": 448.66
     },
     {
       "ticker": "SOXX",
