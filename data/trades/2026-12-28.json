@@ -14,7 +14,8 @@
       "target": 7.71,
       "thesis": "Trump letting the China chip-export bill become law raises odds Beijing retaliates with rare-earth export limits. +8.3-10.7% premarket on the heaviest liquid volume, gapping above Thursday's $6.18 high; pure headline beta.",
       "ticker": "USAR",
-      "mark": 6.895,
+      "mark": 6.89,
+      "mark_as_of": "2026-12-28 14:55 CT",
       "mark_date": "2026-12-28"
     },
     {
@@ -43,7 +44,8 @@
       "target": 49.45,
       "thesis": "Same chip-law/rare-earth theme, but the producing, liquid expression (California mine). +3.5-4.8% premarket, gap above Thursday's $41.90 high, still below Dec 23's $45.39 high.",
       "ticker": "MP",
-      "mark": 42.09,
+      "mark": 42.1,
+      "mark_as_of": "2026-12-28 14:55 CT",
       "mark_date": "2026-12-28"
     },
     {
@@ -58,7 +60,8 @@
       "target": 39.22,
       "thesis": "Defense bid after the Cuba strikes (drone/missile targets) plus reported plans for another large Thanatos tactical-drone facility; AVAV/LMT/RTX also green. +1.9-4.0% premarket, reclaiming Thursday's $34.02 high.",
       "ticker": "KTOS",
-      "mark": 32.87,
+      "mark": 32.88,
+      "mark_as_of": "2026-12-28 14:55 CT",
       "mark_date": "2026-12-28"
     },
     {
@@ -89,7 +92,8 @@
       "target": 22.54,
       "thesis": "AI-server name caught in the chip-export-law selloff with Nasdaq futures down ~1%. -5.8-6% premarket, leading liquid AI-infrastructure decliners on real volume.",
       "ticker": "SMCI",
-      "mark": 26.73,
+      "mark": 26.74,
+      "mark_as_of": "2026-12-28 14:55 CT",
       "mark_date": "2026-12-28"
     },
     {
@@ -104,7 +108,8 @@
       "target": 46.67,
       "thesis": "Same AI-infrastructure de-risking; Nebius also down confirms group distribution. -4.9-5.4% premarket on heavy volume; rallies into premarket VWAP are the fade tell.",
       "ticker": "CRWV",
-      "mark": 57.79,
+      "mark": 57.77,
+      "mark_as_of": "2026-12-28 14:55 CT",
       "mark_date": "2026-12-28"
     },
     {
@@ -119,7 +124,8 @@
       "target": 616.91,
       "thesis": "Memory/chip name at the center of export-control and possible rare-earth retaliation exposure; down ~8% since Dec 21 House vote with heavy put flow Thursday. -3.3-3.5% premarket, cleanest liquid expression of sector distribution.",
       "ticker": "MU",
-      "mark": 746.26,
+      "mark": 745.63,
+      "mark_as_of": "2026-12-28 14:55 CT",
       "mark_date": "2026-12-28"
     }
   ],
