@@ -3393,12 +3393,68 @@
       "fill": 7.08,
       "exit": 7.65,
       "pnl": -8.05
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "VST",
+      "side": "long",
+      "fill": 146.49,
+      "exit": 147.99,
+      "pnl": 1.02
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "GOOGL",
+      "side": "long",
+      "fill": 294.53,
+      "exit": 290.16,
+      "pnl": -1.48
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "ACEL",
+      "side": "short",
+      "fill": 13.2,
+      "exit": 13.26,
+      "pnl": -0.45
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "ANT",
+      "side": "short",
+      "fill": 150.56,
+      "exit": 154.16,
+      "pnl": -2.39
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "CLYM",
+      "side": "short",
+      "fill": 12.09,
+      "exit": 10.89,
+      "pnl": 9.93
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "CRML",
+      "side": "long",
+      "fill": 3.34,
+      "exit": 3.07,
+      "pnl": -8.08
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "SPPL",
+      "side": "long",
+      "fill": 3.02,
+      "exit": 2.78,
+      "pnl": -7.95
     }
   ],
-  "total_pnl": -164.84,
-  "total_pnl_pct": -164.84,
-  "total_trades": 417,
-  "updated_at": "2026-12-28 14:52 UTC",
-  "win_rate": 40.53,
-  "wins": 169
+  "total_pnl": -174.24,
+  "total_pnl_pct": -174.24,
+  "total_trades": 424,
+  "updated_at": "2026-12-28 22:14 UTC",
+  "win_rate": 40.33,
+  "wins": 171
 }

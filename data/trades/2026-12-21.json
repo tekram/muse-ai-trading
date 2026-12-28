@@ -28,12 +28,13 @@
       "fill": 146.49,
       "stop": 134.77,
       "target": 168.46,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
+      "status": "closed",
+      "exit": 147.99,
+      "exit_date": "2026-12-28",
+      "pnl_pct": 1.02,
       "thesis": "20-year PPA to supply Amazon ~1,872 MW from Beaver Valley nuclear, plus the SMR study. +5.6-6.2% premarket, large-cap leader of power theme gapping toward late-October resistance.",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-24",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 147.99 (range 145.76\u2013148.185, stop 134.77 / target 168.46 untouched)."
     },
     {
       "ticker": "MLYS",
@@ -76,12 +77,13 @@
       "fill": 294.53,
       "stop": 270.97,
       "target": 338.71,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
+      "status": "closed",
+      "exit": 290.16,
+      "exit_date": "2026-12-28",
+      "pnl_pct": -1.48,
       "thesis": "Gemini Helium lower-cost coding model launch Friday, plus reported $395.9M US Army cloud contract extension. +3.6-3.9% premarket megacap leadership confirming futures bid.",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-24",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 290.16 (range 287.11\u2013291.13, stop 270.97 / target 338.71 untouched)."
     }
   ],
   "shorts": [
@@ -94,12 +96,13 @@
       "fill": 13.2,
       "stop": 14.26,
       "target": 11.22,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
+      "status": "closed",
+      "exit": 13.26,
+      "exit_date": "2026-12-28",
+      "pnl_pct": -0.45,
       "thesis": "No verified company catalyst found; -15.3% premarket unexplained gap down through Friday's range is an avoid until a reason is confirmed.",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-24",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 13.26 (range 13.15\u201313.38, stop 14.26 / target 11.22 untouched)."
     },
     {
       "ticker": "ANT",
@@ -110,12 +113,13 @@
       "fill": 150.56,
       "stop": 162.6,
       "target": 127.98,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
+      "status": "closed",
+      "exit": 154.16,
+      "exit_date": "2026-12-28",
+      "pnl_pct": -2.39,
       "thesis": "Sell-the-news on Nasdaq-100 inclusion taking effect today after six-session run and +12-13% Friday to post-IPO high. -1.8 to -2.5% premarket on heavy volume = relative weakness.",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-24",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 154.16 (range 152.41\u2013157.79, stop 162.6 / target 127.98 untouched)."
     },
     {
       "ticker": "CLYM",
@@ -126,18 +130,19 @@
       "fill": 12.09,
       "stop": 13.06,
       "target": 10.28,
-      "status": "open",
-      "exit": null,
-      "exit_date": null,
-      "pnl_pct": null,
+      "status": "closed",
+      "exit": 10.89,
+      "exit_date": "2026-12-28",
+      "pnl_pct": 9.93,
       "thesis": "No verified catalyst found; -7.0% premarket gap down after Friday's fade from $13.06 intraday high \u2014 avoid/short-side only with confirmation.",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-24",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 10.89 (range 10.8\u201311.372, stop 13.06 / target 10.28 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 5,
-    "closed": 3,
-    "total_pnl_pct": -1.08
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 5.55
   }
 }

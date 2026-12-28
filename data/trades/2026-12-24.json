@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 79.16,
       "fill_date": "2026-12-24",
-      "mark": 76.62,
+      "mark": 73.83,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -16,14 +16,14 @@
       "target": 91.03,
       "thesis": "Robinhood disclosed a performance award of 20.75M PSUs for CEO Vlad Tenev worth up to ~$17.3B, vesting only if the stock reaches $278-$834 plus financial targets by end-2038. +2.9-3.6% premarket, gap above prior session high, riding the crypto-complex bid.",
       "ticker": "HOOD",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-28"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 63.86,
       "fill_date": "2026-12-24",
-      "mark": 65.76,
+      "mark": 63.6,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -32,14 +32,14 @@
       "target": 73.44,
       "thesis": "Crypto complex bid with Bitcoin up ~+2.6% overnight ahead of a large Christmas options expiry; COIN and CRCL confirm the group move. +3.5-3.8% premarket, leading the liquid crypto proxies.",
       "ticker": "MSTR",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-28"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 48.45,
       "fill_date": "2026-12-24",
-      "mark": 47.85,
+      "mark": 46.28,
       "mark_as_of": "2026-12-24 11:45 CT",
       "pnl_pct": null,
       "side": "long",
@@ -48,14 +48,14 @@
       "target": 55.72,
       "thesis": "Same crypto bid as MSTR/HOOD. +2.9-3.3% premarket; group-confirmation name on theme strength and relative premarket leadership among large caps rather than an idiosyncratic headline.",
       "ticker": "CRCL",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-28"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 156.47,
       "fill_date": "2026-12-24",
-      "mark": 155.1,
+      "mark": 154.47,
       "mark_as_of": "2026-12-24 11:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -64,7 +64,7 @@
       "target": 179.94,
       "thesis": "Erste Group upgraded SpaceX to Buy from Hold, citing AI cloud agreements. +0.7-1.0% premarket, follow-through after Wednesday's +3.03% gain, still below Wednesday's $159.90 intraday high.",
       "ticker": "SPCX",
-      "mark_date": "2026-12-24"
+      "mark_date": "2026-12-28"
     },
     {
       "exit": 3.47,
