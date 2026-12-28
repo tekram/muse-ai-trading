@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-28",
+ "label": "Monday, December 28, 2026",
+ "bias": "Defensive/cautious \u2014 Thursday's broad Santa-rally breadth collides with a Cuba strike, a chip-export law taking effect Jan 1, VIX jumping off 14.82, and the 10-year pinned above 5%; favor the rare-earth/defense relative-strength theme and fade crowded AI-chip longs rather than chasing index beta in thin year-end liquidity.",
+ "health": [
+  "Thursday close: S&P 500 7,430.93 (+0.71%), Nasdaq 25,187.15 (+0.63%), Dow 50,539.15 (+0.86%), Russell 2000 2,701.40 (+0.47%); all 11 sectors up, S&P reclaimed 50/200-day MAs",
+  "Futures red: Dow -0.3% to -0.4%, S&P -0.45% to -0.57%, Nasdaq-100 -0.9% to -1.1% on Cuba strikes + chip-export law",
+  "VIX 14.82 Thursday (lowest since Sep 22), quoted ~17.17 premarket (+~16%)",
+  "Yields: 10Y ~5.02%, 30Y ~5.42-5.43%, 2Y ~4.85%; ~85% odds of January Fed hike priced",
+  "Oil: WTI ~$81, Brent ~$90.7-91.1; gold ~$3,590-3,601 (-~1%); DXY ~106.1-106.4 near 21-month high",
+  "Breadth Thursday: S&P 63.6% above 20-day MA, 54.7% above 50-day, 59.4% above 200-day; A/D 443/60, advancing volume 84.8%, near-highs vs lows 21/0 \u2014 broad, but thin half session",
+  "Themes: rare earths + defense leading; semis/AI infra lagging (NVDA -2.5% to -3%, MU -3.3% to -3.5%, SMCI ~-6%)",
+  "Calendar: goods trade/inventories 7:30 AM CT, Dallas Fed 9:30 AM CT, $69B 2Y + $70B 5Y auctions; no Fed speakers; FOMC minutes Wed"
+ ],
+ "longs": [
+  {
+   "ticker": "USAR",
+   "signal": "+8-11% premarket (~$6.60-6.75, ~8.7M shares)",
+   "catalyst": "Chip-export law becoming law Jan 1 raises odds of Chinese rare-earth export retaliation"
+  },
+  {
+   "ticker": "CRML",
+   "signal": "+10-15% premarket (~$3.25-3.37)",
+   "catalyst": "Rare-earth group leader on expected Chinese retaliation to chip curbs"
+  },
+  {
+   "ticker": "MP",
+   "signal": "+3.5-4.8% premarket (~$43.00-43.56)",
+   "catalyst": "Liquid producing rare-earth name bid on chip-law/China retaliation theme"
+  },
+  {
+   "ticker": "KTOS",
+   "signal": "+1.9-4.0% premarket (~$34.25-34.96)",
+   "catalyst": "Defense bid after U.S. Cuba strikes; Thanatos drone facility plans reported"
+  },
+  {
+   "ticker": "SPPL",
+   "signal": "+38-50% premarket (~$2.94-3.20, ~14.8M shares)",
+   "catalyst": "Announced AI model-as-a-service platform via U.S. subsidiary VectNex"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "SMCI",
+   "signal": "-5.8% to -6% premarket (~$26.07, ~1.35M shares)",
+   "catalyst": "AI-server name hit by China chip-export law selloff"
+  },
+  {
+   "ticker": "CRWV",
+   "signal": "-4.9% to -5.4% premarket (~$54.27, ~1.5M shares)",
+   "catalyst": "AI-infrastructure de-risking; group-wide distribution with NBIS"
+  },
+  {
+   "ticker": "MU",
+   "signal": "-3.3% to -3.5% premarket",
+   "catalyst": "Export-control/rare-earth retaliation exposure; down ~8% since Dec 21 House vote"
+  }
+ ]
+}
