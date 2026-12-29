@@ -3450,12 +3450,108 @@
       "fill": 3.02,
       "exit": 2.78,
       "pnl": -7.95
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "GILD",
+      "side": "long",
+      "fill": 160.61,
+      "exit": 165.89,
+      "pnl": 3.29
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "AMRZ",
+      "side": "long",
+      "fill": 45.44,
+      "exit": 45.36,
+      "pnl": -0.18
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "CGEM",
+      "side": "long",
+      "fill": 7.3,
+      "exit": 7.23,
+      "pnl": -0.96
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "NVDA",
+      "side": "short",
+      "fill": 134.9,
+      "exit": 140.11,
+      "pnl": -3.86
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "COHR",
+      "side": "short",
+      "fill": 256.38,
+      "exit": 248.2,
+      "pnl": 3.19
+    },
+    {
+      "date": "2026-12-22",
+      "ticker": "MGNX",
+      "side": "short",
+      "fill": 1.88,
+      "exit": 1.73,
+      "pnl": 7.98
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "HOOD",
+      "side": "long",
+      "fill": 79.16,
+      "exit": 72.83,
+      "pnl": -8.0
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "CRCL",
+      "side": "long",
+      "fill": 48.45,
+      "exit": 44.57,
+      "pnl": -8.01
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "USAR",
+      "side": "long",
+      "fill": 6.7,
+      "exit": 7.71,
+      "pnl": 15.07
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "CRWV",
+      "side": "short",
+      "fill": 54.91,
+      "exit": 59.3,
+      "pnl": -7.99
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "XRX",
+      "side": "long",
+      "fill": 1.9,
+      "exit": 1.75,
+      "pnl": -7.89
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "SNTI",
+      "side": "long",
+      "fill": 1.68,
+      "exit": 1.93,
+      "pnl": 14.88
     }
   ],
-  "total_pnl": -174.24,
-  "total_pnl_pct": -174.24,
-  "total_trades": 424,
-  "updated_at": "2026-12-29 14:53 UTC",
-  "win_rate": 40.33,
-  "wins": 171
+  "total_pnl": -166.72,
+  "total_pnl_pct": -166.72,
+  "total_trades": 436,
+  "updated_at": "2026-12-29 22:12 UTC",
+  "win_rate": 40.37,
+  "wins": 176
 }
