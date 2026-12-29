@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-29",
+ "label": "Tuesday, December 29, 2026",
+ "bias": "Cautious / selective \u2014 index trend intact but ~5% off highs, 10-year yield above 5% and rising, breadth narrow outside large caps; favor catalyst-driven names, size down in thin holiday liquidity.",
+ "health": [
+  "Mon close: S&P 500 7,418.97 (-0.16%, ~5.1% below Oct 6 high 7,818.93), Nasdaq 25,090.63 (-0.38%), Dow 50,481.92 (-0.11%), Russell 2000 2,692.19 (-0.34%); SOX +0.84%",
+  "Futures slightly lower: S&P 500 about -0.1% to -0.2%, Nasdaq-100 about -0.2% to -0.4%, Russell 2000 about -0.3% to -0.5%",
+  "VIX closed 15.43 (+4.1%), ~15.9-16.0 premarket \u2014 calm but rising",
+  "10-year Treasury 5.04% close, ~5.06-5.10% premarket (highest since Dec 4); 30-year ~5.44% toward 5.5%; 2-year ~4.85-4.89%",
+  "WTI ~$80-81 and Brent ~$90-91 after U.S. strike on Cuba / Hormuz tanker reports; gold ~$3,605-3,626; dollar index ~106.4",
+  "Breadth Mon: S&P 500 ~66-67% above 20-day MA, ~52-54% above 50-day, ~58-61% above 200-day; S&P A/D 246/256 (0.96), highs/lows 10/0",
+  "All listed stocks much weaker: A/D 2,052/3,070 (0.67), 49 new highs vs 185 lows, only 34.8% above 50-day \u2014 narrow large-cap participation",
+  "Mon sectors: Energy +0.35%, Staples +0.31%, Materials +0.28% led; Communication Services -0.87%, Discretionary -0.42% lagged; chip equipment +2.7%",
+  "Options Mon: 52.9M contracts (-25% vs avg), put/call 0.75 up from 0.54; MU/LSCC put-heavy, CRML call-only, AVGO calls 91% of 5-day premium",
+  "Today: Case-Shiller/FHFA 9:00 AM ET, Dallas Fed services 10:30 AM ET, $44B 7-year auction 1:00 PM ET; FOMC minutes Wed 2:00 PM ET is the week's catalyst"
+ ],
+ "longs": [
+  {
+   "ticker": "IONQ",
+   "signal": "+5.6% to +6.2% premarket (~$31.21-31.40)",
+   "catalyst": "Joining S&P MidCap 400 before open Jan 4, 2027 \u2014 mechanical passive buying; gap reclaims pre-Christmas close"
+  },
+  {
+   "ticker": "AVAH",
+   "signal": "+5.6% to +6.2% premarket (~$14.04-14.08)",
+   "catalyst": "Joining S&P SmallCap 600 before open Jan 5 \u2014 passive-flow demand into effective date"
+  },
+  {
+   "ticker": "XRX",
+   "signal": "+17.5% to +18% premarket (~$2.08-2.09) after +35.1% Monday",
+   "catalyst": "Paper-recordkeeping speculation on AI-cyberattack fears + ~43-47.5% short interest squeeze; no company confirmation"
+  },
+  {
+   "ticker": "SNTI",
+   "signal": "+43% to +51% premarket (~$1.69-1.78), ~4.8-6.3M shares vs <30K avg",
+   "catalyst": "No news/filing found \u2014 momentum/relative-volume gap only, high reversal risk"
+  },
+  {
+   "ticker": "DNLI",
+   "signal": "+6.02% premarket to $23.78",
+   "catalyst": "No fresh catalyst confirmed; gap extends uptrend above 50-day (~$20.49) and 200-day (~$21.35) MAs"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "UNFI",
+   "signal": "-15.0% premarket to $46.12 vs $54.25 close",
+   "catalyst": "No catalyst confirmed in search \u2014 verify thin print; if real, gap breaks 50-day (~$50.08) and 200-day (~$48.18) MAs"
+  },
+  {
+   "ticker": "IOND",
+   "signal": "-11.2% premarket to $52.45 vs $59.03 close",
+   "catalyst": "No catalyst confirmed; gap down toward 52-week low $48.80"
+  },
+  {
+   "ticker": "NEWP",
+   "signal": "-11.0% to -11.4% premarket to ~$3.74 vs $4.22 close",
+   "catalyst": "No catalyst confirmed; extends downtrend below 20-day and 200-day averages"
+  }
+ ]
+}
