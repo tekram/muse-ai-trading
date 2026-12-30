@@ -1,0 +1,118 @@
+{
+  "brief": "premarket brief 2026-12-30 07:13 CT",
+  "date": "2026-12-30",
+  "longs": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 31.05,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 28.57,
+      "target": 35.71,
+      "thesis": "Oversubscribed $330M strategic financing priced at $38.14/unit, about 25% above Tuesday's close (Oaktree-led), for the first 80 MW at Albury Technology Park, plus a reported $920M GPU contract; total contracted value cited at $8.9B. +8.95-9.4% premarket, top liquid gainer; catalyst repricing toward the $38.14 financing price, warrant dilution the offset.",
+      "ticker": "SHAZ"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 87.46,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 80.46,
+      "target": 100.58,
+      "thesis": "+7.79% premarket to $94.06 in the brief with no fresh company announcement confirmed \u2014 verify before acting; a thin holiday print is possible. If real, the gap would clear the 52-week high of $93.42, but unconfirmed-catalyst breakouts in thin trade fade often.",
+      "ticker": "BBIO"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 517.0,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 475.64,
+      "target": 594.55,
+      "thesis": "Cybersecurity theme bid after Alphabet disclosed theft of Gemini AI code, plus Tuesday's heavily call-skewed options flow; StoneX's Buy to Hold downgrade being ignored. +3.0-3.4% premarket into new 52-week-high territory with group confirmation; extended after +25.7% in a month, chase risk.",
+      "ticker": "PANW"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 13.67,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 12.58,
+      "target": 15.72,
+      "thesis": "Cybersecurity theme bid, no fresh company-specific news confirmed. +4.9% premarket, gap above Tuesday's $13.18 high with the Dec 24 high ($13.62) the next level; already +35.6% in a month \u2014 momentum continuation, not a base breakout.",
+      "ticker": "BB"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 349.74,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "long",
+      "status": "open",
+      "stop": 321.76,
+      "target": 402.2,
+      "thesis": "Reports it plans to raise advanced chip manufacturing prices 5-10% in Q1 2027 on strong AI demand and tight capacity, plus a relief bounce after a three-session slump. +2.05-2.4% premarket reclaiming Tuesday's $347.70 high while memory names lag \u2014 relative strength within semis.",
+      "ticker": "TSM"
+    }
+  ],
+  "shorts": [
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 8.09,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 8.74,
+      "target": 6.88,
+      "thesis": "-5.50% premarket in the brief with no earnings, guidance, or downgrade found \u2014 verify before acting. Gap below the 50-day MA (~$7.98) toward the 52-week low of $6.78, extending a -60% year; shorting an unexplained gap in a thin name is chasing.",
+      "ticker": "OCS"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 9.36,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 10.11,
+      "target": 7.96,
+      "thesis": "-4.05% premarket in the brief, no catalyst confirmed. Gap to new lows for the move, already -22.4% year to date and below its prior 52-week low area; weak relative strength with no bid found.",
+      "ticker": "LSPD"
+    },
+    {
+      "exit": null,
+      "exit_date": null,
+      "fill": 64.26,
+      "fill_date": "2026-12-30",
+      "pnl_pct": null,
+      "side": "short",
+      "status": "open",
+      "stop": 69.4,
+      "target": 54.62,
+      "thesis": "-3.41% premarket in the brief, no catalyst confirmed. Gap below Tuesday's $62.35 low extending a five-session slide from near its Dec 11 52-week high ($73.31) \u2014 profit-taking in an extended name (+63.7% YTD); short only on a failed reclaim.",
+      "ticker": "GCT"
+    }
+  ],
+  "summary": {
+    "closed": 0,
+    "open": 8,
+    "total_pnl_pct": 0,
+    "total_trades": 8
+  }
+}
