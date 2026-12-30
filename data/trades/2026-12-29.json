@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 31.99,
       "fill_date": "2026-12-29",
-      "mark": 32.09,
+      "mark": 33.92,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -16,14 +16,14 @@
       "target": 36.79,
       "thesis": "S&P Dow Jones Indices will add IonQ to the S&P MidCap 400 before the open Jan 4, 2027 (replacing Equitable Holdings), creating mechanical passive buying. +5.6-6.2% premarket after -4.67% Monday, gap reclaiming the pre-Christmas close; reversal/mechanical-flow setup, not a breakout.",
       "ticker": "IONQ",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 14.0,
       "fill_date": "2026-12-29",
-      "mark": 13.52,
+      "mark": 13.39,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -32,7 +32,7 @@
       "target": 16.1,
       "thesis": "Joining the S&P SmallCap 600 before the open Jan 5, replacing Centerspace \u2014 same passive-flow logic as IONQ. +5.6-6.2% premarket; clean gap on a dated, non-discretionary demand event.",
       "ticker": "AVAH",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     },
     {
       "exit": 1.75,
@@ -71,7 +71,7 @@
       "exit_date": null,
       "fill": 22.39,
       "fill_date": "2026-12-29",
-      "mark": 22.53,
+      "mark": 22.05,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -80,7 +80,7 @@
       "target": 25.75,
       "thesis": "+6.02% premarket among the top liquid gainers, no fresh company news confirmed. Trading above its 50-day MA (~$20.49) and 200-day MA (~$21.35) with the gap extending that uptrend; 52-week high $27.30.",
       "ticker": "DNLI",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     }
   ],
   "shorts": [
@@ -89,7 +89,7 @@
       "exit_date": null,
       "fill": 54.24,
       "fill_date": "2026-12-29",
-      "mark": 54.05,
+      "mark": 53.17,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -98,14 +98,14 @@
       "target": 46.1,
       "thesis": "-15.0% premarket in the brief with no earnings, guidance, or downgrade found \u2014 verify before acting, a thin premarket print is possible. If real, the gap slices through the 50-day and 200-day MAs after a +60% year; shorting an unexplained gap is chasing.",
       "ticker": "UNFI",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 58.91,
       "fill_date": "2026-12-29",
-      "mark": 56.96,
+      "mark": 55.28,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -114,14 +114,14 @@
       "target": 50.07,
       "thesis": "-11.2% premarket in the brief, no catalyst confirmed. Gap down toward its 52-week low of $48.80, well below the $89.36 high; weak relative strength in a crypto/AI-infrastructure name with no bid found.",
       "ticker": "IOND",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 4.2,
       "fill_date": "2026-12-29",
-      "mark": 4.09,
+      "mark": 3.93,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "short",
@@ -130,7 +130,7 @@
       "target": 3.57,
       "thesis": "-11.0-11.4% premarket in the brief, no catalyst confirmed. Already below its 20-day and 200-day averages and ~44% below its 52-week high; the gap extends an existing downtrend rather than starting one.",
       "ticker": "NEWP",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     }
   ],
   "summary": {

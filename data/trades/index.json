@@ -3547,12 +3547,52 @@
       "fill": 1.68,
       "exit": 1.93,
       "pnl": 14.88
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "SA",
+      "side": "long",
+      "fill": 22.62,
+      "exit": 21.59,
+      "pnl": -4.55
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "TREX",
+      "side": "long",
+      "fill": 51.95,
+      "exit": 50.35,
+      "pnl": -3.08
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "ROCK",
+      "side": "short",
+      "fill": 24.76,
+      "exit": 23.31,
+      "pnl": 5.86
+    },
+    {
+      "date": "2026-12-23",
+      "ticker": "KBH",
+      "side": "short",
+      "fill": 39.01,
+      "exit": 39.52,
+      "pnl": -1.31
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "SHAZ",
+      "side": "long",
+      "fill": 31.05,
+      "exit": 28.57,
+      "pnl": -7.99
     }
   ],
-  "total_pnl": -166.72,
-  "total_pnl_pct": -166.72,
-  "total_trades": 436,
-  "updated_at": "2026-12-30 14:51 UTC",
-  "win_rate": 40.37,
-  "wins": 176
+  "total_pnl": -177.79,
+  "total_pnl_pct": -177.79,
+  "total_trades": 441,
+  "updated_at": "2026-12-30 22:12 UTC",
+  "win_rate": 40.14,
+  "wins": 177
 }

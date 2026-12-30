@@ -24,7 +24,7 @@
       "exit_date": null,
       "fill": 63.86,
       "fill_date": "2026-12-24",
-      "mark": 62.61,
+      "mark": 62.42,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -33,7 +33,7 @@
       "target": 73.44,
       "thesis": "Crypto complex bid with Bitcoin up ~+2.6% overnight ahead of a large Christmas options expiry; COIN and CRCL confirm the group move. +3.5-3.8% premarket, leading the liquid crypto proxies.",
       "ticker": "MSTR",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     },
     {
       "exit": 44.57,
@@ -57,7 +57,7 @@
       "exit_date": null,
       "fill": 156.47,
       "fill_date": "2026-12-24",
-      "mark": 154.51,
+      "mark": 151,
       "mark_as_of": "2026-12-29 14:55 CT",
       "pnl_pct": null,
       "side": "long",
@@ -66,7 +66,7 @@
       "target": 179.94,
       "thesis": "Erste Group upgraded SpaceX to Buy from Hold, citing AI cloud agreements. +0.7-1.0% premarket, follow-through after Wednesday's +3.03% gain, still below Wednesday's $159.90 intraday high.",
       "ticker": "SPCX",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-30"
     },
     {
       "exit": 3.47,

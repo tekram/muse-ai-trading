@@ -51,36 +51,38 @@
       "exit_reason": "Stop hit \u2014 day low 38.79 <= stop 39.57."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 21.59,
+      "exit_date": "2026-12-30",
       "fill": 22.62,
       "fill_date": "2026-12-23",
       "mark": 22.43,
       "mark_as_of": "2026-12-29 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -4.55,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 20.81,
       "target": 26.01,
       "thesis": "British Columbia's Environmental Assessment Office again designated Seabridge's KSM gold-copper project 'substantially started,' restoring the environmental certificate lost in court and clearing the way for joint-venture talks. +8.0-10.1% premarket, idiosyncratic regulatory catalyst.",
       "ticker": "SA",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-29",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 21.59 (range 21.54\u201322.7371, stop 20.81 / target 26.01 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 50.35,
+      "exit_date": "2026-12-30",
       "fill": 51.95,
       "fill_date": "2026-12-23",
       "mark": 51.08,
       "mark_as_of": "2026-12-29 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -3.08,
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "stop": 47.79,
       "target": 59.74,
       "thesis": "Stephens upgraded to Overweight from Equal-Weight Tuesday, target raised to $68. +2.3-2.4% extended after Tuesday's +6.18% breakout close near the session high \u2014 cleaner trend-continuation setup if it holds above $51.64.",
       "ticker": "TREX",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-29",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 50.35 (range 50.2\u201351.45, stop 47.79 / target 59.74 untouched)."
     }
   ],
   "shorts": [
@@ -102,42 +104,44 @@
       "exit_reason": "Stop hit \u2014 day high 19.07 >= stop 18.24."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 23.31,
+      "exit_date": "2026-12-30",
       "fill": 24.76,
       "fill_date": "2026-12-23",
       "mark": 24.25,
       "mark_as_of": "2026-12-29 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": 5.86,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 26.74,
       "target": 21.05,
       "thesis": "No catalyst confirmed this morning \u2014 no downgrade or guidance found; already in a death-cross downtrend below all major MAs with ~11% short interest. -8.65% premarket below the $23.01 52-week low on an unexplained move; snap-back risk flagged.",
       "ticker": "ROCK",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-29",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 23.31 (range 23.255\u201324.24, stop 26.74 / target 21.05 untouched)."
     },
     {
-      "exit": null,
-      "exit_date": null,
+      "exit": 39.52,
+      "exit_date": "2026-12-30",
       "fill": 39.01,
       "fill_date": "2026-12-23",
       "mark": 39.94,
       "mark_as_of": "2026-12-29 14:55 CT",
-      "pnl_pct": null,
+      "pnl_pct": -1.31,
       "side": "short",
-      "status": "open",
+      "status": "closed",
       "stop": 42.13,
       "target": 33.16,
       "thesis": "Q4 miss \u2014 EPS $1.07 vs ~$1.17-1.22 consensus, revenue $1.54B (-10% y/y), net orders -24%, cancellations 25% of gross orders; Q1 FY2027 guided as the year's low point, full-year guidance deferred. -2.1% premarket, below the 52-week low after hours.",
       "ticker": "KBH",
-      "mark_date": "2026-12-29"
+      "mark_date": "2026-12-29",
+      "exit_reason": "Day-5 max hold \u2014 exit at close 39.52 (range 39.44\u201340.18, stop 42.13 / target 33.16 untouched)."
     }
   ],
   "summary": {
     "total_trades": 8,
-    "open": 4,
-    "closed": 4,
-    "total_pnl_pct": 14.18
+    "open": 0,
+    "closed": 8,
+    "total_pnl_pct": 11.1
   }
 }
