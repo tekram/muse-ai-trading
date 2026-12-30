@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-30",
+ "label": "Wednesday, December 30, 2026",
+ "bias": "Cautious / selective \u2014 futures stabilizing and cybersecurity bid, but 10-year yield above 5%, strong dollar, narrow breadth and 2:00 PM ET FOMC minutes; catalyst-driven names only, size down in thin holiday liquidity.",
+ "health": [
+  "Tue close: S&P 500 7,393.40 (-0.34%, ~5.4-5.8% below Oct high), Nasdaq 24,936.33 (-0.61%), Dow 50,455.94 (-0.05%), Russell 2000 2,686.33 (-0.22%); SOX -1.94%, MU -4.54%",
+  "Futures flat to slightly higher: S&P 500 about +0.1% to +0.2%, Nasdaq-100 about +0.3% to +0.5%, Dow flat to +0.1%, Russell 2000 flat to +0.2%",
+  "VIX closed 15.55 (+0.78%), ~15.6 premarket \u2014 calm, not panicked",
+  "10-year Treasury ~5.06-5.07% close (5.103% intraday high), holding ~5.07-5.08% premarket; 30-year ~5.47% nearing 5.50%; 2-year ~4.86-4.87%",
+  "WTI settled $78.93, down ~1-2.3% premarket to ~$76.4-77.9 on API +8.5M-barrel build; Brent settled $89.37, ~$87.4 premarket; gold ~$3,538-3,556; dollar index ~106.8-106.9 near 22-month high",
+  "Breadth Tue: S&P 500 ~66-71% above 20-day MA, ~52-56% above 50-day, ~58-59% above 200-day; S&P A/D 207/292 (0.71), advancing volume 26.4%, highs/lows 18-24 vs 1",
+  "All listed stocks much weaker: A/D 2,127/2,985 (0.71), 54 new highs vs 176 lows, only 34.5% above 50-day \u2014 narrow large-cap participation",
+  "Tue sectors: Energy +1.30% led (refiners over crude), Communication Services -0.84%, Real Estate -0.69%, Info Tech -0.62% lagged; memory chips weakest",
+  "This morning cybersecurity leads (CIBR ~+2.5%) after Gemini code theft disclosure; PANW/FTNT call-heavy options flow Tuesday, AAPL put-heavy on one scan",
+  "Today: Chicago PMI 9:45 AM ET, EIA crude inventories 10:30 AM ET, FOMC minutes 2:00 PM ET \u2014 the day's main catalyst"
+ ],
+ "longs": [
+  {
+   "ticker": "SHAZ",
+   "signal": "+8.95% to +9.4% premarket (~$33.24-33.38)",
+   "catalyst": "Oversubscribed $330M strategic financing at $38.14/unit (~25% premium, Oaktree-led) for Albury 80 MW + reported $920M GPU contract"
+  },
+  {
+   "ticker": "BBIO",
+   "signal": "+7.79% premarket to $94.06",
+   "catalyst": "No fresh catalyst confirmed \u2014 verify thin print; if real, gap above 52-week high $93.42"
+  },
+  {
+   "ticker": "PANW",
+   "signal": "+3.0% to +3.4% premarket (~$523-525)",
+   "catalyst": "Cybersecurity theme bid after Gemini code theft + call-heavy options flow; gap above prior high $513.68 into new-high territory"
+  },
+  {
+   "ticker": "BB",
+   "signal": "+4.9% premarket (~$13.59)",
+   "catalyst": "Cybersecurity theme bid, no company-specific news confirmed; gap above Tuesday's $13.18 high"
+  },
+  {
+   "ticker": "TSM",
+   "signal": "+2.05% to +2.4% premarket (~$349.60-350.36)",
+   "catalyst": "Reports of 5-10% advanced chip price hikes in Q1 2027 on AI demand; relief bounce reclaiming Tuesday's $347.70 high"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "OCS",
+   "signal": "-5.50% premarket to $7.56 vs $8.00 close",
+   "catalyst": "No catalyst confirmed \u2014 verify; gap below 50-day MA (~$7.98) toward 52-week low $6.78"
+  },
+  {
+   "ticker": "LSPD",
+   "signal": "-4.05% premarket to $9.00 vs $9.38 close",
+   "catalyst": "No catalyst confirmed; gap to new lows, -22.4% YTD, weak relative strength"
+  },
+  {
+   "ticker": "GCT",
+   "signal": "-3.41% premarket to $62.11 vs $64.30 close",
+   "catalyst": "No catalyst confirmed; gap below Tuesday's $62.35 low, profit-taking from Dec 11 high $73.31"
+  }
+ ]
+}
