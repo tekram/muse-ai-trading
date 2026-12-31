@@ -7,7 +7,7 @@
       "exit_date": null,
       "fill": 55.8,
       "fill_date": "2026-12-31",
-      "mark": 56.69,
+      "mark": 56.3,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "long",
@@ -15,14 +15,15 @@
       "stop": 51.34,
       "target": 64.17,
       "thesis": "New 15% Section 232 tariff on refined copper imports effective Jan 1, 2027 (30% from 2028); NY copper futures +~14% to ~$6.23/lb. +11% premarket (~$55.80 vs $50.02 close) \u2014 largest US copper producer gapping on a policy repricing of its core metal, whole mining complex confirming; gap-and-go if it holds, fade risk if copper futures cool.",
-      "ticker": "FCX"
+      "ticker": "FCX",
+      "mark_date": "2026-12-31"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 6.1,
       "fill_date": "2026-12-31",
-      "mark": 6.22,
+      "mark": 6.16,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "long",
@@ -30,14 +31,15 @@
       "stop": 5.61,
       "target": 7.02,
       "thesis": "Same copper tariff; Ivanhoe Electric named in the White House fact sheet among companies expanding US copper capacity. +15-16% premarket (~$6.07-6.08) \u2014 strongest percentage mover among liquid copper names, gapping clear of prior levels on real premarket volume.",
-      "ticker": "IE"
+      "ticker": "IE",
+      "mark_date": "2026-12-31"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 6.86,
       "fill_date": "2026-12-31",
-      "mark": 7.2,
+      "mark": 7.19,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "long",
@@ -45,14 +47,15 @@
       "stop": 6.31,
       "target": 7.89,
       "thesis": "Copper-miner sympathy with the tariff-driven metal spike. +14.7-16.2% premarket (~$6.64-6.73) on the heaviest premarket volume of the copper group relative to its size \u2014 theme confirmation, but extended; watch for a hold above the open.",
-      "ticker": "TGB"
+      "ticker": "TGB",
+      "mark_date": "2026-12-31"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 148.23,
       "fill_date": "2026-12-31",
-      "mark": 146.35,
+      "mark": 145.92,
       "mark_as_of": "2026-12-31 14:15 CT",
       "pnl_pct": null,
       "side": "long",
@@ -60,14 +63,15 @@
       "stop": 136.37,
       "target": 170.46,
       "thesis": "Copper tariff; Southern Copper +8.9% premarket alongside FCX/IE, with Rio Tinto and BHP also bid. Large-cap, liquid way to play the theme with a smaller gap than the small-cap miners.",
-      "ticker": "SCCO"
+      "ticker": "SCCO",
+      "mark_date": "2026-12-31"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 253.54,
       "fill_date": "2026-12-31",
-      "mark": 248.37,
+      "mark": 248.97,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "long",
@@ -75,7 +79,8 @@
       "stop": 233.26,
       "target": 291.57,
       "thesis": "Cybersecurity bid after Alphabet disclosed Gemini model code was stolen Dec 24-25 (FBI reportedly investigating); BofA reinstated Buy with a $250 target. +2.8% premarket early after a fresh 52-week high of $264 Wednesday \u2014 new-high breakout with sector confirmation, extended after two strong sessions.",
-      "ticker": "OKTA"
+      "ticker": "OKTA",
+      "mark_date": "2026-12-31"
     }
   ],
   "shorts": [
@@ -84,7 +89,7 @@
       "exit_date": null,
       "fill": 27.74,
       "fill_date": "2026-12-31",
-      "mark": 27.21,
+      "mark": 26.82,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "short",
@@ -92,14 +97,15 @@
       "stop": 29.96,
       "target": 23.58,
       "thesis": "-4.1 to -4.5% premarket after closing -6.95% Wednesday. Dec 30 disclosures cut both ways \u2014 $920M GPU contract and $330M Oaktree-led financing, but US export rules forced termination of customers covering ~27 MW and total contract value fell to $8.9B from $9.6B. Failed breakout: spiked to $33.13 Wednesday, closed near the low, now gapping below Wednesday's low.",
-      "ticker": "SHAZ"
+      "ticker": "SHAZ",
+      "mark_date": "2026-12-31"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 685.67,
       "fill_date": "2026-12-31",
-      "mark": 682.9,
+      "mark": 680.03,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "short",
@@ -107,14 +113,15 @@
       "stop": 740.52,
       "target": 582.82,
       "thesis": "Chip complex under pressure from hawkish Fed minutes, new US-China chip export restrictions effective Jan 1, and AI-spending scrutiny. -1.4% premarket, -12.7% over five sessions making lower lows; heavy put premium Wednesday \u2014 avoid catching it until the complex stabilizes.",
-      "ticker": "MU"
+      "ticker": "MU",
+      "mark_date": "2026-12-31"
     },
     {
       "exit": null,
       "exit_date": null,
       "fill": 469.51,
       "fill_date": "2026-12-31",
-      "mark": 466.13,
+      "mark": 466.37,
       "mark_as_of": "2026-12-31 14:20 CT",
       "pnl_pct": null,
       "side": "short",
@@ -122,13 +129,14 @@
       "stop": 507.07,
       "target": 399.08,
       "thesis": "Same export-control/AI-capex overhang hitting semis, with NVDA/META each down over 2% Wednesday. -1% premarket; AI-infrastructure leadership breaking down as a group \u2014 short-the-rally candidate only, given the small gap.",
-      "ticker": "AMD"
+      "ticker": "AMD",
+      "mark_date": "2026-12-31"
     }
   ],
   "summary": {
-    "closed": 0,
+    "total_trades": 8,
     "open": 8,
-    "total_pnl_pct": 0,
-    "total_trades": 8
+    "closed": 0,
+    "total_pnl_pct": 0
   }
 }

@@ -3588,12 +3588,44 @@
       "fill": 31.05,
       "exit": 28.57,
       "pnl": -7.99
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "MSTR",
+      "side": "long",
+      "fill": 63.86,
+      "exit": 64.1,
+      "pnl": 0.38
+    },
+    {
+      "date": "2026-12-24",
+      "ticker": "SPCX",
+      "side": "long",
+      "fill": 156.47,
+      "exit": 152.34,
+      "pnl": -2.64
+    },
+    {
+      "date": "2026-12-28",
+      "ticker": "KTOS",
+      "side": "long",
+      "fill": 34.1,
+      "exit": 31.37,
+      "pnl": -8.01
+    },
+    {
+      "date": "2026-12-29",
+      "ticker": "AVAH",
+      "side": "long",
+      "fill": 14.0,
+      "exit": 12.88,
+      "pnl": -8.0
     }
   ],
-  "total_pnl": -177.79,
-  "total_pnl_pct": -177.79,
-  "total_trades": 441,
-  "updated_at": "2026-12-31 14:51 UTC",
-  "win_rate": 40.14,
-  "wins": 177
+  "total_pnl": -196.06,
+  "total_pnl_pct": -196.06,
+  "total_trades": 445,
+  "updated_at": "2026-12-31 22:12 UTC",
+  "win_rate": 40.0,
+  "wins": 178
 }
