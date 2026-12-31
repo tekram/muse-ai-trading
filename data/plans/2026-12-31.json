@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-31",
+ "label": "Thursday, December 31, 2026",
+ "bias": "Defensive / cautious \u2014 risk-off into year-end with oil spiking, yields above 5.1%, and breadth deteriorating; only catalyst-driven, theme-confirmed names (copper, cybersecurity, energy) are working, and thin holiday liquidity argues for smaller size.",
+ "health": [
+  "Wed close, 3rd straight decline: S&P 500 7,331.44 (-0.84%, ~6.2% below Oct 6 record), Nasdaq 24,729.82 (-0.83%), Dow 49,962.51 (-0.98%), Russell 2000 2,645.17 (-1.53%); all 11 sectors down",
+  "Futures down ~0.4-0.5% across S&P 500, Nasdaq-100, Dow and Russell 2000 \u2014 4th down session on deck for final trading day of 2026",
+  "VIX closed 16.82 (+8.2%), ~17.6 premarket \u2014 rising, not panicked",
+  "10-year Treasury ~5.14% premarket (closed 5.06%), 30-year ~5.54-5.55%; FOMC minutes: almost all officials see further 2027 hikes likely, ~85% odds of January hike",
+  "WTI ~$80.6-81 (+5.5%+) and Brent ~$88.9-89.3 on reports Trump weighing new Iran strikes; gold ~$3,567 (+1.2%); dollar index ~107.3, 22-month high",
+  "Breadth Wed: S&P 500 50.9% above 20-day MA, 44.1% above 50-day, 56.1% above 200-day; A/D 68/435 (0.16), advancing volume 14.4%, S&P highs/lows 12 vs 1, Nasdaq 51 vs 218 \u2014 broad downside participation",
+  "Options flow Wed put-heavy: ~88% of flagged premium in puts (SPY/QQQ/NVDA); cybersecurity unusual volume RBRK 4.5x, BUG 3.8x, S 3.6x",
+  "Copper tariff shock: 15% Section 232 tariff on refined copper imports from Jan 1, 2027 (30% in 2028); NY copper +~14% to ~$6.23/lb, miners gapping double digits",
+  "Today: jobless claims 8:30 AM ET (consensus ~187-190K vs 181K prior), EIA natural gas 10:30 AM ET; no Fed speakers, no major earnings; bonds early close, markets shut Friday"
+ ],
+ "longs": [
+  {
+   "ticker": "FCX",
+   "signal": "+11% premarket (~$55.80 vs $50.02 close)",
+   "catalyst": "15% refined-copper import tariff from Jan 1, 2027; NY copper +~14% \u2014 largest US copper producer repricing"
+  },
+  {
+   "ticker": "IE",
+   "signal": "+15-16% premarket (~$6.07-6.08, ~229K shares)",
+   "catalyst": "Copper tariff; named in White House fact sheet for expanding US copper capacity"
+  },
+  {
+   "ticker": "TGB",
+   "signal": "+14.7-16.2% premarket (~$6.64-6.73, ~478K shares)",
+   "catalyst": "Copper-miner sympathy with tariff-driven metal spike; heaviest premarket volume in the group"
+  },
+  {
+   "ticker": "SCCO",
+   "signal": "+8.9% premarket",
+   "catalyst": "Copper tariff theme; large-cap liquid miner gapping with FCX/IE"
+  },
+  {
+   "ticker": "OKTA",
+   "signal": "+2.8% premarket early (~$261.10) after 52-week high $264 Wed",
+   "catalyst": "Cybersecurity bid after Alphabet Gemini code theft disclosure; BofA reinstated Buy, $250 target"
+  }
+ ],
+ "shorts": [
+  {
+   "ticker": "SHAZ",
+   "signal": "-4.1 to -4.5% premarket (~$27.10-27.23) after -6.95% Wed close",
+   "catalyst": "Export-rule customer terminations (~27 MW) cut contract book to $8.9B from $9.6B despite $920M deal; failed breakout gapping below Wed low"
+  },
+  {
+   "ticker": "MU",
+   "signal": "-1.4% premarket, -12.7% over 5 sessions",
+   "catalyst": "Chip complex pressured by hawkish Fed minutes, Jan 1 US-China chip export restrictions, AI-spending scrutiny; heavy put flow Wed"
+  },
+  {
+   "ticker": "AMD",
+   "signal": "-1% premarket (NVDA -0.7%, MRVL -1%+)",
+   "catalyst": "Same export-control/AI-capex overhang; AI-infrastructure leadership breaking down as a group"
+  }
+ ]
+}
