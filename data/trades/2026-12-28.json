@@ -45,8 +45,8 @@
       "target": 49.45,
       "thesis": "Same chip-law/rare-earth theme, but the producing, liquid expression (California mine). +3.5-4.8% premarket, gap above Thursday's $41.90 high, still below Dec 23's $45.39 high.",
       "ticker": "MP",
-      "mark": 42.14,
-      "mark_as_of": "2026-12-31 14:20 CT",
+      "mark": 42.12,
+      "mark_as_of": "2026-12-31 14:55 CT",
       "mark_date": "2026-12-31"
     },
     {
@@ -94,8 +94,8 @@
       "target": 22.54,
       "thesis": "AI-server name caught in the chip-export-law selloff with Nasdaq futures down ~1%. -5.8-6% premarket, leading liquid AI-infrastructure decliners on real volume.",
       "ticker": "SMCI",
-      "mark": 25.65,
-      "mark_as_of": "2026-12-31 14:20 CT",
+      "mark": 25.64,
+      "mark_as_of": "2026-12-31 14:55 CT",
       "mark_date": "2026-12-31"
     },
     {
@@ -127,8 +127,8 @@
       "target": 616.91,
       "thesis": "Memory/chip name at the center of export-control and possible rare-earth retaliation exposure; down ~8% since Dec 21 House vote with heavy put flow Thursday. -3.3-3.5% premarket, cleanest liquid expression of sector distribution.",
       "ticker": "MU",
-      "mark": 680.03,
-      "mark_as_of": "2026-12-31 14:20 CT",
+      "mark": 680.21,
+      "mark_as_of": "2026-12-31 14:55 CT",
       "mark_date": "2026-12-31"
     }
   ],
