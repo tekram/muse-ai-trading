@@ -85,6 +85,15 @@
       "price": 38.03
     },
     {
+      "ticker": "IBIT",
+      "name": "Bitcoin (spot)",
+      "group": "subsector",
+      "weekly": -0.89,
+      "daily": -0.04,
+      "intraday": -2.99,
+      "price": 27.85
+    },
+    {
       "ticker": "XLV",
       "name": "Health Care",
       "group": "sector",
